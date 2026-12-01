@@ -1364,6 +1364,16 @@ const DECKS = {
     "🧠",
     "Emotibismoa",
     "Judizio moralek sentimenduak adierazten dituzte, ez egitateak (Hume)."
+   ],
+   [
+    "🧠",
+    "Behin-behineko morala",
+    "Descartesen arauak zalantzan dagoen bitartean: legeak eta ohiturak betetzea, irmo jokatzea eta mundua baino lehen norberaren desioak aldatzea."
+   ],
+   [
+    "🧠",
+    "Metafisikaren kritika (Hume)",
+    "Zenbakiei edo esperientziako egitateei buruz arrazoitzen ez duen liburu batek sofisteria besterik ez du: «Bota ezazue sutara!»."
    ]
   ]
  },
@@ -1902,6 +1912,11 @@ const DECKS = {
     "🏠",
     "Barrentasuna",
     "Egia gizakiaren barnean bizi da."
+   ],
+   [
+    "❤️",
+    "Maita ezazu, eta egin nahi duzuna",
+    "Maitasunak borondatea gidatzen badu, egiten dena ona da (Agustin)."
    ]
   ]
  },
@@ -2263,6 +2278,11 @@ const DECKS = {
     "🧠",
     "Hura / Nia / Gain-nia",
     "Sen-bulkadak / arrazoia / arau moralak (Freud)."
+   ],
+   [
+    "🛠️",
+    "Mundua eraldatzea",
+    "«Filosofoek mundua modu askotan interpretatu besterik ez dute egin; kontua, ordea, mundua eraldatzea da» (Marx, Feuerbachi buruzko tesiak)."
    ]
   ]
  },
@@ -2305,6 +2325,21 @@ const DECKS = {
     "📈",
     "Maximin",
     "Okerren dagoenaren egoera maximizatzea."
+   ],
+   [
+    "👁️",
+    "Izatea eta agertzea bat datoz",
+    "Erreala da agertzen dena eta beste batzuek gurekin batera mundu komun batean ikusten dutena (Arendt)."
+   ],
+   [
+    "💭",
+    "Pentsatzea eta ezagutzea",
+    "Ezagutzeak egia bilatzen du; pentsatzeak, berriz, zentzua, norberarekin isilean elkarrizketan (Arendt)."
+   ],
+   [
+    "🏗️",
+    "Nekea, lana eta ekintza",
+    "Vita activaren hiru jarduerak: bizia mantentzea, mundu bat fabrikatzea eta besteekin batera jardutea (Arendt)."
    ]
   ]
  },
@@ -2441,6 +2476,16 @@ const DECKS = {
     "⚔️",
     "Agonia",
     "Arrazoiaren eta fedearen arteko barne-borroka (Unamuno)."
+   ],
+   [
+    "🌳",
+    "Bizitza, errealitate erradikala",
+    "Bizitza da gainerako guztia agertzen den eremua (Ortega)."
+   ],
+   [
+    "🧱",
+    "Bizitza egiteko gisa",
+    "Bizitza ematen digute, baina ez eginda: zer izango garen erabaki behar dugu (Ortega)."
    ]
   ]
  },
@@ -2483,6 +2528,11 @@ const DECKS = {
     "🌊",
     "Bigarren olatua",
     "60-80ko feminismoa: kritika estrukturala."
+   ],
+   [
+    "🌗",
+    "Anbiguotasuna",
+    "Gizakia aldi berean da subjektua eta objektua, askatasuna eta gauza (Anbiguotasunaren moral baterako)."
    ]
   ]
  },

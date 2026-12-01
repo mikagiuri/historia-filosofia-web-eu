@@ -2,6 +2,9 @@
 const MITOS = [
  {
   "id": "prometeo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/prometeo.jpg",
+  "pie": "Prometeok sua dakarkie gizakiei, Heinrich Friedrich Fügerrena (1817 inguruan)",
   "t": "Prometeo eta Epimeteoren banaketa",
   "nom": "Προμηθεύς, «aurretik pentsatzen duena»; Ἐπιμηθεύς, «ondoren pentsatzen duena»",
   "rel": "Jainkoek bi anaia titani agintzen diete izaki bizidunen artean ezaugarriak banatzeko. Epimeteok berak bakarrik egitea eskatzen du: batzuei atzaparrak ematen dizkie, beste batzuei hegoak, ile lodia edo abiadura, espezie bat ere desager ez dadin. Gizakiarengana iristen denean, ez zaio ezer geratzen: biluzik, oinutsik eta babesik gabe uzten du. Prometeok, hori konpontzeko, Hefestori eta Ateneari sua eta lanbideen jakintza lapurtzen dizkie, eta gizakiei ematen dizkie. Horri esker, gizakiek etxeak eraikitzen dituzte eta lurra lantzen dute, baina sakabanatuta bizi dira eta, elkartzen direnean, elkarri kalte egiten diote. Orduan, Zeusek Hermes bidaltzen du beste bi dohainekin, lotsa eta justizia, eta denen artean banatzeko agintzen dio, ez gutxi batzuen artean bakarrik.",
@@ -19,6 +22,8 @@ const MITOS = [
  },
  {
   "id": "giges",
+  "img": "media/galeria_museo/mitos/giges.jpg",
+  "pie": "Gigesen eraztuna, Ferrarako eskolako egile ezezagun batena (XVI. mendea)",
   "t": "Gigesen eraztuna",
   "nom": "Γύγης, Lidiako erregearen artzaina",
   "rel": "Lidiako erregearen zerbitzuko artzain bat artaldearekin dago, ekaitz batek eta lurrikara batek lurrean arrakala bat irekitzen dutenean. Behera jaisten da eta brontzezko zaldi huts bat aurkitzen du, barruan gorpu bat duela; gorpuak urrezko eraztun bat besterik ez darama. Eraztuna hatzean jartzen du. Egun batzuk geroago, artzainen bileran, ustekabean eraztunaren harria esku-ahurrerantz biratzen du, eta ohartzen da besteak bera joana balitz bezala ari direla hari buruz hizketan: ikusezin bihurtu da. Hainbat aldiz probatzen du, eta beti ateratzen zaio ondo. Orduan, mezulari gisa jauregira bidal dezaten lortzen du, erregina limurtzen du, haren laguntzaz erregea hiltzen du eta tronuaz jabetzen da.",
@@ -35,6 +40,8 @@ const MITOS = [
  },
  {
   "id": "narciso",
+  "img": "media/lecturas/lec_narciso.jpg",
+  "pie": "Narziso, Caravaggiori egotzia (1597-1599 inguruan)",
   "t": "Narziso eta Eko",
   "nom": "Νάρκισσος, Ἠχώ; latinez, Narcissus eta Echo",
   "rel": "Narziso jaiotzen denean, amak Tiresias igarleari galdetzen dio ea haurrak urte asko biziko dituen. Erantzuna bitxia da: bai, «bere burua ezagutzera iristen ez bada». Narziso hain eder hazten da, ezen askok maitemintzen baitira harekin, eta hark denak mespretxatzen ditu. Haien artean dago Eko ninfa, Junok zigortu duena bere kabuz hitz egin ezin izatera: entzuten dituen azken hitzak baino ez ditu errepikatzen. Ekok basoan zehar jarraitzen dio, hark baztertu egiten du eta bera higatzen joaten da, ahots hutsa geratu arte. Egun batean, Narziso iturri batera makurtzen da edatera, bere isla ikusten du eta harekin maitemintzen da, bera dela jakin gabe. Ulertzen duenean, ezin da handik aldendu. Uraren ondoan itzaltzen joaten da eta, haren lekuan, lore bat ernetzen da.",
@@ -51,6 +58,8 @@ const MITOS = [
  },
  {
   "id": "pandora",
+  "img": "media/galeria_museo/mitos/pandora.jpg",
+  "pie": "Pandora, John William Waterhouserena (1896): margolariak «kutxaren» tradizioari jarraitzen dio, ez Hesiodoren pitxerrari",
   "t": "Pandora eta pitxerra",
   "nom": "Πανδώρα, «dohain guztiak dituena»",
   "rel": "Prometeori suaren lapurretagatik mendeku hartzeko, Zeusek Hefestori agintzen dio emakume eder-eder bat buztinez moldatzeko, eta jainko bakoitzak dohain bat ematen dio: Ateneak ehuten irakasten dio, Afroditak grazia ematen dio, eta Hermesek, maltzurkeria eta hitz engainagarria. Pandora deitzen diote eta Epimeteori bidaltzen diote; honek, anaiak Zeusen oparirik ez onartzeko ohartarazi bazion ere, onartu egiten du. Pandorak pitxer handi baten tapa altxatzen du, eta handik gaitz, neke eta gaixotasun guztiak ateratzen dira, harrezkero lurra zeharkatzen dutenak. Berriro ixten duenean, barruan itxaropena bakarrik geratzen da.",
@@ -67,6 +76,8 @@ const MITOS = [
  },
  {
   "id": "sisifo",
+  "img": "media/galeria_museo/mitos/sisifo.jpg",
+  "pie": "Sisifo, Tizianorena (1548-1549; Prado Museoa)",
   "t": "Sisifo eta harria",
   "nom": "Σίσυφος, Korintoko erregea",
   "rel": "Sisifo, Korintoko erregea, hilkorren artean maltzurrena zen. Behin baino gehiagotan engainatu zituen jainkoak: bertsio baten arabera, Heriotza kateatu zuen inor hil ez zedin; beste baten arabera, ibai-jainko bati kontatu zion nork eraman zion alaba, eta Zeus izan zen. Azkenean hil zenean, hildakoen munduan zigortu zuten harri izugarri bat aldapan gora bultzatzera. Gailurrera iristear dagoen bakoitzean, harria ihes egiten zaio eta beheraino jaisten da itzulikoka, eta berriro hasi behar du. Betiko.",
@@ -82,6 +93,9 @@ const MITOS = [
  },
  {
   "id": "edipo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/edipo.jpg",
+  "pie": "Edipo esfingearen aurrean, Ediporen Margolariaren kopa atiko batean (K.a. 470-460; Vatikanoko Museoak)",
   "t": "Edipo eta esfingea",
   "nom": "Οἰδίπους, «oin hantuak dituena»; Σφίγξ",
   "rel": "Laiori, Tebako erregeari, orakulu batek iragartzen dio semeak hil egingo duela eta amarekin ezkonduko dela. Horregatik, jaioberria mendian abandonatzen du, oinak lotuta. Artzain batzuek salbatzen dute, eta Korinton hazten da, hango erregeen seme gisa. Heldua denean, orakulu bera entzuten du eta ihes egiten du hura ez betetzeko; bidegurutze batean ezezagun bat hiltzen du, eta Laio da. Tebara iristen da, esfingeak mehatxatuta baitago; esfingeak bere igarkizuna asmatzen ez duena irensten du: «Zer izaki dabil lau hankatan goizean, bitan eguerdian eta hirutan arratsaldean?». Edipok erantzuten du: gizakia. Esfingea amildegitik behera botatzen da, Tebak errege egiten du Edipo, eta hura erregina alargunarekin ezkontzen da, Jokastarekin, bere amarekin. Urte batzuk geroago, Laioren hiltzailearen bila dabilela, egia ezagutzen du.",
@@ -98,6 +112,8 @@ const MITOS = [
  },
  {
   "id": "icaro",
+  "img": "media/galeria_museo/adagios/nequid.jpg",
+  "pie": "Ikaroren erorketa duen paisaia, Pieter Bruegel Zaharrari egotzia (1560 inguruan): Ikarok gorakoegi hegan egin zuen",
   "t": "Ikaro eta Dedalo",
   "nom": "Ἴκαρος, Δαίδαλος",
   "rel": "Dedalo, Atenasko asmatzailerik handiena, bere seme Ikarorekin batera dago giltzapetuta Kretan, Minos erregearen aginduz. Itsasoa eta lurra zainduta daudenez, airetik ihes egitea erabakitzen du: lumak biltzen ditu, hariz josten ditu eta argizariz itsasten ditu, bi hego pare egin arte. Aireratu aurretik, semeari ohartarazten dio erditik hegan egin behar duela: ez beheegi, urak lumak bustiko lituzkeelako, ez goiegi, eguzkiak argizaria urtuko lukeelako. Ikarok ondo hasten du hegaldia, baina hegan egiteak liluratu egiten du eta zerurantz igotzen da. Argizaria biguntzen da, lumak askatzen dira eta itsasora erortzen da; itsaso horrek haren izena darama harrezkero.",
@@ -114,6 +130,8 @@ const MITOS = [
  },
  {
   "id": "er",
+  "img": "media/galeria_museo/mitos/er.jpg",
+  "pie": "Atropos edo Parkak, Goyarena (1820-1823; Prado Museoa): Erren kontakizunean patua irutzen duten Moirak",
   "t": "Erren mitoa",
   "nom": "Ἤρ, Panfiliako soldadua",
   "rel": "Er soldadua gudu batean hiltzen da. Hamar egun geroago gorpuak jasotzen dituzte, eta harena osorik dago; bi egun geroago, erretzeko egur-pilaren gainean dagoela, berpiztu egiten da eta beste munduan ikusitakoa kontatzen du. Hildakoen arimak larre batera iristen dira, eta han epaile batzuek zuzenak zerura bidaltzen dituzte eta bidegabeak lur azpira, beren hutsegiteak hamar aldiz ordaintzera. Mila urte igarotakoan, itzuli egiten dira eta hurrengo bizitza aukeratzen dute eredu askoren artean: animalienak, tiranoenak, jende ospetsuarenak edo arruntarenak. Txandaka aukeratzen dute, zozketa baten arabera, eta askok presaka aukeratzen dute eta oker egiten dute. Azkena Odiseo da: anbizioaz nekatuta, gizon arrunt baten bizitza lasaia bilatzen du, aurkitu arte. Ondoren, arima guztiek ahanzturaren ibaitik edaten dute eta berriro jaiotzen dira.",
@@ -146,6 +164,9 @@ const MITOS = [
  },
  {
   "id": "teseo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/teseo.jpg",
+  "pie": "Dioniso bere ontzian, Exekiasen kopa batean (K.a. 530 inguruan; Munich): garai hartako ontzi greziar bat, ez Teseorena",
   "t": "Teseoren ontzia",
   "nom": "Θησεύς, Atenasko erregea",
   "rel": "Teseo Atenasera itzultzen da, Kretan Minotauroa hil ondoren, hogeita hamar arraunetako ontzi batean. Ateniarrek, hura ohoratzeko, ontzi hori mendeetan zehar gordetzen dute. Ohol bat usteltzen denean, kendu eta berri bat jartzen dute. Denborarekin, jatorrizko ontziaren ohol bakar bat ere ez da geratzen. Teseoren ontzia da oraindik?",
@@ -162,6 +183,8 @@ const MITOS = [
  },
  {
   "id": "orfeo",
+  "img": "media/galeria_museo/mitos/orfeo.jpg",
+  "pie": "Orfeok Euridize infernutik ateratzen du, Camille Corotena (1861)",
   "t": "Orfeo eta Euridize",
   "nom": "Ὀρφεύς, Εὐρυδίκη; latinez, Orpheus eta Eurydice",
   "rel": "Orfeok hain ondo abesten du bere lirarekin, ezen piztiak otzantzen baitira eta zuhaitzak mugitzen baitira hura entzuteko. Ezteien egunean, suge batek bere emazte Euridizeri hozka egiten dio, eta Euridize hil egiten da. Orfeo hildakoen mundura jaisten da eta haren erregeen aurrean abesten du, Hades eta Persefoneren aurrean; hunkitu egiten dira eta emaztea berarekin eramaten uzten diote, baldintza batekin: ez dezala atzera begiratu hura ikusteko, irten arte. Irteeratik oso gertu, Orfeok, haren urratsak entzuten ez dituelako kezkatuta, buelta ematen du. Euridize betiko desagertzen da.",
@@ -177,6 +200,8 @@ const MITOS = [
  },
  {
   "id": "antigona",
+  "img": "media/galeria_museo/adagios/duralex.jpg",
+  "pie": "Antigona Polinikesen gorpuaren aurrean, Nikiforos Lytrasena (1865)",
   "t": "Antigona",
   "nom": "Ἀντιγόνη, Ediporen alaba",
   "rel": "Antigonaren bi anaiak elkar hiltzen dira Tebako tronuaren aldeko gerra batean. Errege berriak, Kreontek, haien osabak, bata ohorez lurperatzeko agintzen du, eta bestearen gorpua, hiriari eraso egin ziona, ehorzketarik gabe uzteko, txakurren eta hegaztien esku. Hura lurperatzen duena hil egingo dute. Antigonak desobeditu egiten du: anaiaren gorpua lurrez estaltzen du. Kreonteren aurrera eramaten dutenean, ez du ukatzen, eta dio jainkoen lege idatzi gabeak daudela, hilkor baten dekretu batek ezin dituenak indargabetu. Kreontek kobazulo batean bizirik giltzapetzera kondenatzen du.",
@@ -209,6 +234,8 @@ const MITOS = [
  },
  {
   "id": "midas",
+  "img": "media/galeria_museo/mitos/midas.jpg",
+  "pie": "Midasen alaba urre bihurtua, Walter Cranerena (1893), Nathaniel Hawthorneren liburu baterako",
   "t": "Midas eta urrea",
   "nom": "Μίδας; latinez, Midas, Frigiako erregea",
   "rel": "Midas erregeak ondo tratatzen du Sileno, Bakoren maisu zaharra, eta jainkoak, eskertuta, desio bat betetzea eskaintzen dio. Midasek eskatzen du ukitzen duen guztia urre bihur dadila. Hasieran gozatu egiten du: adar bat, harri bat, sagar bat, dena distiratsu. Baina mahaian esertzen denean, ogia urre bihurtzen zaio eskuan, eta ardoa, urre likido ahoan. Aberats eta goseak hiltzen, Bakori erregutzen dio dohaina kentzeko. Jainkoak Paktolo ibaian garbitzeko agintzen dio, eta harrezkero ibai horren hareek urrea daramate.",
@@ -226,6 +253,8 @@ const MITOS = [
  },
  {
   "id": "sirenas",
+  "img": "media/galeria_museo/bloque_a/ulises_sirenas.jpg",
+  "pie": "Odiseo eta sirenak, John William Waterhouserena (1891)",
   "t": "Odiseo eta sirenak",
   "nom": "Ὀδυσσεύς, Σειρῆνες; latinez, Ulixes",
   "rel": "Zirze aztiak ohartarazten dio Odiseori: itzulerako bidean sirenen uhartearen ondotik igaroko da, eta haien kantua hain da ederra, ezen entzuten duena kostaldera hurbildu eta han hiltzen baita. Odiseok argizariz estaltzen dizkie belarriak arraunlariei, baina berak entzun nahi du. Mastari oinetatik eta eskuetatik lotzeko eskatzen du, eta agintzen du: askatzeko erregutzen badizuet, estutu gehiago sokak. Igarotzean, kantuak dena jakingo duela hitzematen dio; Odiseok oihu egiten du askatzeko, gizonek are estuago lotzen dute eta ontziak bere bideari jarraitzen dio.",
