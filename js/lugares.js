@@ -1565,5 +1565,389 @@ const LUGARES = {
     "t": "Traziako kostaldeko kolonia joniarra. Hemen irakatsi zuen Demokritok (K.a. 460-370 ingur.): dena atomoz eginda dago, hutsean mugitzen diren partikula zatiezinez. Ideia Leuzipogandik ikasi zuen, zeinari buruz oso gutxi dakigun; tradizioak Abderan kokatzen du, nahiz eta beste batzuek Miletokotzat edo Eleakotzat jotzen duten. Abderakoa zen, halaber, Protagoras sofista."
    }
   ]
+ },
+ "agustin": {
+  "titulo": "Agustinen lekuak",
+  "intro": "Agustin afrikarra izan zen bizitza osoan: Numidian jaio eta hil zen, gaur egungo Aljerian, eta hirurogeita hamabost urtetik bost bakarrik eman zituen Afrikatik kanpo. Kartagon erretorika ikasi eta irakatsi zuen; itsasoa zeharkatu zuen Erroman eta Milanen karrera egiteko, orduan enperadorea Milanen bizi baitzen, eta han kristau bihurtu zen. Bere lurrera itzuli zen bizimodu bakartua egiteko, eta azkenean ia berrogei urtez izan zen kostaldeko hiri bateko apezpiku: Hiponakoa. Haren mundua azken garaietako Erromatar Inperioa zen: kristau egin berria, bi enperadoreren artean banatua eta mugetan gero eta mehatxatuagoa.",
+  "nota": "Lehen hogeita hamahiru urteez dakigun ia guztia berak kontatzen du «Aitorkizunak» liburuan, eta han ez dago datarik: haurtzaroko eta gaztaroko datak geroago kalkulatu dira eta gutxi gorabeherakoak dira. Lerroak bidaiaren hurrenkeran lotzen ditu lekuak. 4 zenbakia Erroman dago, baina Ostiarako ere balio du, Erromako porturako, hogeita bost bat kilometrora; 5a, Milanen, Cassiciacumerako ere bai: inguruko landetxe bat zen, eta ez dakigu ziur non zegoen (Cassago Brianzan kokatu ohi da, hiriaren iparraldean).",
+  "notaFronteras": "Mapak erakusten du nork gobernatzen zuen non 400. urte inguruan, Agustinek «Aitorkizunak» amaitu zituenean. Teodosio enperadorea hil zenean, 395ean, Erromatar Inperioa haren bi semeen artean banatuta geratu zen: Honorio Mendebaldean, gortea Milanen zuela, eta Arkadio Ekialdean, gortea Konstantinoplan zuela. Legez Inperio bakarra zen oraindik, baina bi erdiak ez ziren berriro elkartu. Agustinen leku guztiak mendebaldeko erdian daude, latinez hitz egiten zen horretan. Mugak ez ziren lerroak: Afrikan Inperioa basamortua hasten den lekuan amaitzen zen, gotorleku-zerrenda batean; mapako mugak gutxi gorabeherakoak dira.",
+  "marco": [
+   1.6,
+   32.7,
+   22.4,
+   46.9
+  ],
+  "fronteras": 400,
+  "detalle": {
+   "marco": [
+    7.2,
+    35.66,
+    8.5,
+    37.12
+   ],
+   "en": [
+    0.7,
+    0.62
+   ],
+   "ancho": 0.28
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   1,
+   3,
+   4,
+   5,
+   4,
+   3,
+   1,
+   6
+  ],
+  "rotulos": [
+   {
+    "t": "Mendebaldeko Erromatar Inperioa",
+    "tipo": "pais",
+    "lon": 5.4,
+    "lat": 44.9,
+    "partir": true
+   },
+   {
+    "t": "Ekialdeko Erromatar Inperioa",
+    "tipo": "pais",
+    "lon": 20.25,
+    "lat": 41.3,
+    "partir": true
+   },
+   {
+    "t": "Italia",
+    "tipo": "interno",
+    "lon": 13.6,
+    "lat": 42.75
+   },
+   {
+    "t": "Mauritania",
+    "tipo": "interno",
+    "lon": 3.7,
+    "lat": 36.2
+   },
+   {
+    "t": "Tripolitania",
+    "tipo": "interno",
+    "lon": 12.5,
+    "lat": 33.25
+   },
+   {
+    "t": "Numidia",
+    "tipo": "interno",
+    "lon": 7.5,
+    "lat": 36.55,
+    "det": true
+   },
+   {
+    "t": "Afrika Prokontsularra",
+    "tipo": "interno",
+    "lon": 9.6,
+    "lat": 35.5,
+    "partir": true
+   },
+   {
+    "t": "Getuliarrak",
+    "tipo": "pueblo",
+    "lon": 3.55,
+    "lat": 33.95
+   },
+   {
+    "t": "Sarmatiarrak",
+    "tipo": "pueblo",
+    "lon": 20.6,
+    "lat": 46.35
+   },
+   {
+    "t": "Mediterraneo itsasoa",
+    "tipo": "mar",
+    "lon": 6,
+    "lat": 39.3,
+    "partir": true
+   },
+   {
+    "t": "Itsaso Tirrenoa",
+    "tipo": "mar",
+    "lon": 13.6,
+    "lat": 39.75,
+    "partir": true
+   },
+   {
+    "t": "Adriatiko itsasoa",
+    "tipo": "mar",
+    "lon": 15.9,
+    "lat": 42.9,
+    "partir": true
+   },
+   {
+    "t": "Itsaso Jonikoa",
+    "tipo": "mar",
+    "lon": 18.75,
+    "lat": 39.15,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "Mendebaldeko Erromatar Inperioa (Honorio enperadorea)",
+    "tono": 1
+   },
+   {
+    "t": "Ekialdeko Erromatar Inperioa (Arkadio enperadorea)",
+    "tono": 5
+   },
+   {
+    "t": "Inperiotik kanpoko herriak",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Tagaste",
+    "fechas": "354-365 ingur., 369-370, 374-376 ingur. eta 388-391",
+    "lon": 7.951,
+    "lat": 36.286,
+    "det": true,
+    "t": "354ko azaroaren 13an jaio zen Numidia barnealdeko hiri txiki honetan, gaur egun Souk Ahras (Aljeria). Aita, Patrizio, jabe xume bat zen, paganoa; ama, Monika, kristaua. Hainbat aldiz itzuli zen: hamasei urterekin, eskolarik gabeko urte bat eman zuen hemen, aitak Kartagora bidaltzeko dirua biltzen zuen bitartean (udareen lapurretaren urtea da); gero, gramatika-irakasle gisa, lagun baten heriotzak atsekabean hondoratu zuenean; eta 388an, bataiatu ondoren, hiru urtez lagunekin elkartean bizitzeko, ikasketari eta otoitzari emanda, familiaren etxean."
+   },
+   {
+    "lugar": "Madaura",
+    "fechas": "365-369 ingur.",
+    "lon": 7.82,
+    "lat": 36.08,
+    "det": true,
+    "t": "Etxetik hogeita hamar bat kilometrora dago; Apuleioren hiria da, <em>Urrezko astoa</em> idatzi zuenarena, eta eskola onak ditu. Hemen gramatika eta latinezko literatura ikasi zituen: Virgilio, batez ere, eta haren <em>Eneidak</em> negar eginarazi zion Didoren heriotzagatik. Grekoa, berriz, ez zitzaion sartzen, eta ez zuen inoiz erraz irakurtzea lortu."
+   },
+   {
+    "lugar": "Kartago",
+    "fechas": "370-374 ingur., 376-383 eta 388",
+    "lon": 10.323,
+    "lat": 36.853,
+    "t": "Erromatar Afrikako hiri handia, gaur egungo Tunis ondoan. Hamasei urterekin iritsi zen, erretorika ikastera. Hemen elkartu zen hamabost urtez berarekin biziko zen emakumearekin, eta seme bat izan zuen, Adeodato; Zizeronen <em>Hortensius</em> irakurri zuen, eta hark jakinduriarekiko maitasuna piztu zion; eta manikeo egin zen: erlijio horrek gaizkia bi printzipioren arteko borrokaz azaltzen zuen, argiaren eta ilunpearen artekoaz. Erretorika-irakasle gisa itzuli zen, eta, ikasleen diziplina faltaz nekatuta eta manikeoekin etsita, Erromarantz ontziratu zen, amari ezkutuan."
+   },
+   {
+    "lugar": "Erroma eta Ostia",
+    "fechas": "383-384 eta 387-388",
+    "lon": 12.49,
+    "lat": 41.89,
+    "t": "Erroman urtebetez irakatsi zuen erretorika, harik eta konturatu zen arte hemengo ikasleek ordaindu gabe alde egiten zutela. Akademikoen eszeptizismora hurbildu zen: agian ezin da ezertaz ziur egon. 387an itzuli zen, Afrikarako bidean. Ostian, Erromako portuan, ontziaren zain zeudela, amarekin leiho baten ondoan izan zuen elkarrizketa gertatu zen, <em>Aitorkizunen</em> IX. liburuak kontatzen duena; Monika han hil zen egun gutxira. Ia beste urtebete eman zuen Erroman, idazten."
+   },
+   {
+    "lugar": "Milan eta Cassiciacum",
+    "fechas": "384-387",
+    "lon": 9.19,
+    "lat": 45.464,
+    "t": "Milango erretorika-katedra lortu zuen, enperadorea bizi zen hirian. Anbrosio apezpikuaren sermoiak entzun zituen, eta hark Biblia beste era batera irakurtzen irakatsi zion; neoplatonikoak ere ezagutu zituen, eta haiei esker gorputza ez den Jainko batean pentsatzen hasi zen. 386ko udan, baratze batean, haur baten ahotsa entzun zuen «hartu eta irakurri» kantatzen; san Pauloren gutunak ireki zituen, eta bihotz-berritu zen. Irakaskuntza utzi eta amarekin, semearekin eta lagun batzuekin Cassiciacumeko landetxe batera erretiratu zen; han idatzi zituen lehen elkarrizketak: <em>Akademikoen aurka</em>, <em>Bizitza zoriontsua</em>, <em>Bakarrizketak</em>. Anbrosiok bataiatu zuen Milanen, 387ko Pazko gauean."
+   },
+   {
+    "lugar": "Hipona",
+    "fechas": "391-430",
+    "lon": 7.75,
+    "lat": 36.883,
+    "det": true,
+    "t": "Portu-hiria, gaur egun Annaba (Aljeria). Bisitan zegoela, fededunek apaiz hautatu zuten, ia indarrez; 395 inguruan apezpiku zen, eta hala izan zen hil arte. Predikatu egiten zuen, epaile-lana egiten zuen, manikeoekin, donatistekin eta pelagiotarrekin eztabaidatzen zuen, eta etengabe idazten zuen: <em>Aitorkizunak</em> (397-400), <em>Hirutasuna</em> eta <em>Jainkoaren hiria</em>; azken hori godoek 410ean Erroma arpilatu ondoren hasi zuen. 430eko abuztuaren 28an hil zen, hirurogeita hamabost urterekin, bandaloek hiria setiatuta zeukatela."
+   }
+  ]
+ },
+ "tomas": {
+  "titulo": "Tomas Akinokoaren lekuak",
+  "intro": "Tomas Akinokoa Italiako hegoaldeko gaztelu batean jaio zen, Aquinotik gertu, Siziliako erresumako familia noble batean, eta handik berrogeita hamar bat kilometrora hil zen. Baina bitartean hainbat aldiz zeharkatu zuen Europa oinez: domingotar fraide egin zen; ordena berria zen, predikari eskekoena, eta fraideak ez ziren monasterio batean geratzen, bidaltzen zituzten lekura joaten ziren. Parisen ikasi eta irakatsi zuen, bere garaiko unibertsitate handian, eta baita Kolonian eta aita santuaren gortea zegoen Italiako hirietan ere. Haren mundua sortu berriak ziren unibertsitateena zen: Aristoteles itzuli berria zuten, eta nola uztartu kristau fedearekin eztabaidatzen zuten.",
+  "nota": "Datak eman ohi direnak dira; 1252 baino lehenagokoak gutxi gorabeherakoak dira, eta ez dakigu ziur non eman zituen 1259-1261 urteak (hemen, Napolin). 1 zenbakia Roccaseccan dago, baina Montecassinoko abadiarako ere balio du, hamabost bat kilometrora. Lerroak bidaien hurrenkeran lotzen ditu lekuak; oinez egiten zituen, bere ordenak agintzen zuen bezala. Ez dira marraztu Anagnin eta Viterbon aita santuaren gortearekin egindako egonaldi laburrak, ezta Boloniako etxea ere.",
+  "notaFronteras": "Mapak erakusten du nork agintzen zuen non 1260 inguruan. XIII. mendean ez zegoen muga zehatzak zituen estaturik: erresumak jaurerriz osatuta zeuden, eta lurralde bera errege batena izan zitekeen eta beste bati obeditu behar izan. Germaniar Erromatar Inperio Santuak hamar urte zeramatzan enperadorerik gabe, eta Italiako iparraldean hiriek agintzen zuten. Aita santua, gainera, Elizaren Estatuen jauna zen, Italiako erdialdean, baina haren gortea ia inoiz ez zegoen Erroman. Hegoaldea, Napolirekin, Siziliako erresuma zen: Federiko II.arena, gero haren seme Manfredorena eta, 1266tik aurrera, Karlos Anjoukoarena, Frantziako erregearen anaiarena. Kolorerik gabe geratzen denak (Gaztela, Aragoi, Hungaria, Venezia…) ez du garrantzirik Tomasen bizitzan. Mugak gutxi gorabeherakoak dira.",
+  "marco": [
+   -5.2,
+   36.5,
+   16.6,
+   52.3
+  ],
+  "fronteras": 1260,
+  "detalle": {
+   "marco": [
+    11.75,
+    40.4,
+    14.7,
+    43
+   ],
+   "en": [
+    0.015,
+    0.485
+   ],
+   "ancho": 0.365
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   4,
+   3,
+   2,
+   5,
+   6,
+   3,
+   2,
+   7
+  ],
+  "rotulos": [
+   {
+    "t": "Frantziako Erresuma",
+    "tipo": "pais",
+    "lon": 2.4,
+    "lat": 46.7,
+    "partir": true
+   },
+   {
+    "t": "Inperio Santua",
+    "tipo": "pais",
+    "lon": 10.4,
+    "lat": 49.4,
+    "partir": true
+   },
+   {
+    "t": "Siziliako Erresuma",
+    "tipo": "pais",
+    "lon": 14.2,
+    "lat": 38.75,
+    "partir": true
+   },
+   {
+    "t": "Ingalaterrako Erresuma",
+    "tipo": "menor",
+    "lon": -2.2,
+    "lat": 51.55,
+    "partir": true
+   },
+   {
+    "t": "Akitania",
+    "tipo": "menor",
+    "lon": 0.25,
+    "lat": 45
+   },
+   {
+    "t": "Elizaren Estatuak",
+    "tipo": "pais",
+    "lon": 12.75,
+    "lat": 42.35,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Siziliako Erresuma",
+    "tipo": "pais",
+    "lon": 14,
+    "lat": 42.2,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Itsaso Tirrenoa",
+    "tipo": "mar",
+    "lon": 12.4,
+    "lat": 40.95,
+    "det": true
+   },
+   {
+    "t": "Mediterraneo itsasoa",
+    "tipo": "mar",
+    "lon": 6.3,
+    "lat": 40.3,
+    "partir": true
+   },
+   {
+    "t": "Adriatiko itsasoa",
+    "tipo": "mar",
+    "lon": 15.2,
+    "lat": 43.35,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "Germaniar Erromatar Inperio Santua (enperadorerik gabe 1250etik 1273ra)",
+    "tono": 1
+   },
+   {
+    "t": "Frantziako Erresuma (Luis IX.a)",
+    "tono": 4
+   },
+   {
+    "t": "Elizaren Estatuak",
+    "tono": 5
+   },
+   {
+    "t": "Siziliako Erresuma",
+    "tono": 9
+   },
+   {
+    "t": "Ingalaterrako erregea: Ingalaterra eta Akitaniako dukerria",
+    "tono": 3
+   },
+   {
+    "t": "Beste erresuma eta hiri batzuk",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Roccasecca eta Montecassino",
+    "fechas": "1225-1239 ingur. eta 1244-1245",
+    "lon": 13.667,
+    "lat": 41.552,
+    "det": true,
+    "t": "1225 inguruan jaio zen Roccaseccako gazteluan; Landolfo Akinokoaren seme gazteena zen, eta aita Federiko II.a enperadorearen zerbitzuko noblea zen. Bost urte zituela, Montecassinoko abadia beneditarrean utzi zuten, handik gertu: familiak egunen batean abade ikusi nahi zuen. 1244an gaztelura itzuli zen, indarrez: domingotar egin zenean, anaiek bidean bahitu eta ia urtebetez giltzapean eduki zuten, iritzia alda zezan. Ez zuen aldatu, eta joaten utzi zioten."
+   },
+   {
+    "lugar": "Napoli",
+    "fechas": "1239-1244, 1259-1261 ingur. eta 1272-1274",
+    "lon": 14.268,
+    "lat": 40.852,
+    "det": true,
+    "t": "Arteak ikasi zituen Federiko II.ak 1224an sortutako unibertsitatean; errege batek, eta ez Elizak, sortutako lehena zen. Hemen irakurri zuen lehen aldiz Aristoteles, eta hemen ezagutu zituen domingotarrak; 1244an sartu zen haien ordenan, familiaren nahiaren kontra. Bizitzaren amaieran itzuli zen, ikasketa-etxe bat antolatzeko eta <em>Teologia Suma</em> idazten jarraitzeko. 1273ko abenduaren 6an, meza baten ondoren, idazteari utzi zion: «Idatzi dudan guztia lastoa iruditzen zait». <em>Suma</em> amaitu gabe geratu zen."
+   },
+   {
+    "lugar": "Paris",
+    "fechas": "1245-1248, 1252-1259 eta 1268-1272",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "Kristandadeko unibertsitate garrantzitsuena. Ikasle gisa iritsi zen, eta Alberto Handia izan zuen irakasle. Irakasle gisa itzuli zen: Pedro Lonbardoren <em>Sententziak</em> iruzkindu zituen, <em>Izakia eta esentzia</em> idatzi zuen, eta 1256an teologiako maisu egin zuten. Hirugarren egonaldian bi aldetara eztabaidatu zuen: averroistekin, Aristoteles fedeaz arduratu gabe irakurtzen baitzuten, eta Aristotelesez fidatzen ez ziren teologoekin. Hemen idatzi zituen <em>Teologia Suma</em>ren zati handi bat eta Aristotelesi buruzko iruzkinak."
+   },
+   {
+    "lugar": "Kolonia",
+    "fechas": "1248-1252",
+    "lon": 6.958,
+    "lat": 50.938,
+    "t": "Alberto Handiari jarraitu zion; Alberto domingotar alemaniarren ikasketa-etxea sortzera zetorren hona. Lau urtez izan zen haren laguntzailea, eta hemen egin zuten apaiz. Handia eta isila zen, eta ikaskideek «idi mutua» deitzen zioten; tradizioaren arabera, Albertok erantzun zuen idi haren marruak mundu osoan entzungo zirela."
+   },
+   {
+    "lugar": "Orvieto",
+    "fechas": "1261-1265",
+    "lon": 12.11,
+    "lat": 42.718,
+    "det": true,
+    "t": "Hiri honetako domingotarren komentuko irakasle izan zen; orduan hemen zegoen Urbano IV.a aita santuaren gortea. <em>Jentilen aurkako Suma</em> amaitu zuen, fedea arrazoiekin azaltzeko fede hori ez dutenei, eta aita santuaren aginduz <em>Catena aurea</em> osatu zuen: ebanjelioen iruzkin bat, Elizako Gurasoen testuekin egina."
+   },
+   {
+    "lugar": "Erroma",
+    "fechas": "1265-1268",
+    "lon": 12.48,
+    "lat": 41.885,
+    "det": true,
+    "t": "Ordenak ikasketa-etxe bat irekitzeko agindu zion Santa Sabina komentuan, Aventino muinoan. Hasiberrientzako eskuliburuekin pozik ez zegoenez, 1266an bere obra orokorra hasi zuen: <em>Teologia Suma</em>, non dauden Jainkoa badela frogatzeko bost bideak."
+   },
+   {
+    "lugar": "Fossanova",
+    "fechas": "1274",
+    "lon": 13.196,
+    "lat": 41.438,
+    "det": true,
+    "t": "Aita santuak Lyongo kontziliora deitu zuen. Negu bete-betean atera zen Napolitik, gaixorik jada, eta egun gutxiren buruan ezin izan zuen aurrera egin. Fossanovako abadia zistertarrera eraman zuten, eta han hil zen 1274ko martxoaren 7an, berrogeita bederatzi bat urte zituela. Hiru urte geroago, Parisko apezpikuak 219 tesi kondenatu zituen, eta haietako batzuk Tomasenak ziren; 1323an Elizak santu izendatu zuen."
+   }
+  ]
  }
 };
