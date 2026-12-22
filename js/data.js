@@ -433,7 +433,7 @@ const DECKS = {
    [
     "💡",
     "«Arrazoiak eta fedeak, biek, egiara daramate; ezin da kontrakotasunik egon errebelatutako egiaren eta frogatutako egiaren artean.»",
-    "Averroes — Egia bikoitza (Tahafut al-Tahafut I)"
+    "Averroes — Egiak ez du egia ukatzen (Tahafut al-Tahafut I)"
    ],
    [
     "💡",
@@ -11454,7 +11454,7 @@ const QUIZZES = {
     "o": [
      "Tomas Akinokoaren fedearen eta arrazoiaren sintesiarekin.",
      "Agustinen «sinetsi ulertzeko» esaldiarekin.",
-     "Averroesen egia bikoitzarekin.",
+     "Averroesi egotzitako «egia bikoitzarekin».",
      "Tertulianoren «sinesten dut absurdoa delako» esaldiarekin."
     ],
     "a": 3,
@@ -11598,10 +11598,10 @@ const QUIZZES = {
      "Agustinen «sinetsi ulertzeko».",
      "Fedearen eta arrazoiaren arteko lankidetza tomista.",
      "Tertulianoren «sinesten dut absurdoa delako».",
-     "Averroesen egia bikoitza."
+     "Averroesi egotzitako «egia bikoitza»."
     ],
     "a": 3,
-    "fb": "Averroesen egia bikoitzak egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat, bat ez badatoz ere."
+    "fb": "Jarraitzaile latindarrek Averroesi egotzitako «egia bikoitzak» egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat, bat ez badatoz ere."
    },
    {
     "q": "Zergatik dakar sorkuntza kristauak Jainko pertsonal bat, eta ez printzipio inpertsonal bat?",
@@ -11703,7 +11703,7 @@ const QUIZZES = {
     "fb": "Plotinoren tesia da; Agustinek zuzendu egiten du, Jainkoak sortutako materia ona dela baieztatuz."
    },
    {
-    "q": "Zerk bereizten du Tomas Akinokoaren jarrera Averroesen egia bikoitzetik?",
+    "q": "Zerk bereizten du Tomas Akinokoaren jarrera Averroesi egotzitako «egia bikoitzetik»?",
     "o": [
      "Tomasentzat ez dago bi egiarik: fedeak eta arrazoiak elkarlanean dihardute.",
      "Tomasek bi egia kontrajarri onartzen ditu, bana eremu bakoitzeko.",
@@ -11711,12 +11711,12 @@ const QUIZZES = {
      "Tomasen arabera, arrazoia ez da Jainkoaz ezertara iristen."
     ],
     "a": 0,
-    "fb": "Averroesek egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat; Tomasek dio biek elkarlanean dihardutela eta arrazoiak fedea prestatu eta defendatzen duela."
+    "fb": "Averroesi egotzitako «egia bikoitzak» egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat; Tomasek dio biek elkarlanean dihardutela eta arrazoiak fedea prestatu eta defendatzen duela."
    },
    {
     "q": "Katekista batek azaltzen du lehenik fedea onartu behar dela eta gero arrazoiak sinesten dena ulertzen laguntzen duela. Zer jarrera darraio?",
     "o": [
-     "Averroesen egia bikoitza.",
+     "Averroesi egotzitako «egia bikoitza».",
      "Ockhamen bereizketa.",
      "Tertulianoren «sinesten dut absurdoa delako».",
      "Agustinen «sinetsi ulertzeko»."

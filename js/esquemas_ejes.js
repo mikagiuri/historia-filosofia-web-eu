@@ -18,7 +18,7 @@ const EA_EJES = {
      "Presokratikoek kosmosaren azalpen arrazionala bilatzen dute; Aristotelesek definitu, sailkatu eta kausak bilatzen ditu.",
      "Premisekin argudiatu eta falaziak antzeman; karitate-printzipioa; galdera mugatu, kontzeptuak argitu eta jarrera arrazoitu bat eraiki.",
      "Historikotasuna: pentsamendu oro garai, gizarte eta kultura jakin batean kokatuta sortzen da; berriro agertzen diren galdera unibertsalak daude.",
-     "Sokratesek eta Platonek elkarrizketaren bidez lantzen dituzte justizia eta egia: galdetu, gezurtatu eta Ideietara igo.",
+     "Zintzotasuna eztabaidan: egilearen bertsiorik sendoena berreraiki kritikatu aurretik (horrek ez du esan nahi arrazoia ematen zaionik) eta norberaren ahuleziak eta aurkako jarrerak aztertu.",
      "Kanona ez da neutroa: botere-harreman patriarkalek eta kolonialistek kanpoan utzi dituzte emakumeak eta pentsalari ez-europarrak.",
      "Garai bakoitzak bere metodoa eta generoa: Erdi Aroko quaestio eta disputatio, zalantza metodikoa, kritika, genealogia, hermeneutika."
     ]
@@ -149,7 +149,7 @@ const EA_EJES = {
     "c": [
      "Tertuliano, Agustin Hiponakoa, Avicena, Averroes, Tomas Akinokoa eta Guillermo Ockhamekoa.",
      "Agustin: Jainkoa Egia bera da, barnean aurkitua; Avicena eta Tomas: Jainkoa Beharrezko Izakia da, esentzia eta existentzia bat datozena; bost bide a posteriori.",
-     "«Absurdoa delako sinesten dut» (Tertuliano) eta «ulertzeko sinetsi» (Agustin) jarreretatik Tomasen lankidetzara eta Ockhamen bereizketara; Averroes: egia bikoitza.",
+     "«Absurdoa delako sinesten dut» (Tertuliano) eta «ulertzeko sinetsi» (Agustin) jarreretatik Tomasen lankidetzara eta Ockhamen bereizketara; Averroes: «egia bikoitza», bere jarraitzaile latindarren irakurketaren arabera.",
      "Agustin: gaizkia ongiaren gabezia da eta borondate desordenatutik sortzen da; Tomas: arima gorputzaren forma da (hilemorfismoa); Avicena: gizon hegalaria.",
      "Agustin: bi hiriak, inperio batek ere ezin du gizakiaren azken zentzua ordezkatu; Tomas: arrazoiak aurkitzen duen lege naturala; Ockham: paparen boterearen mugak.",
      "Bost bideak esperientziatik abiatzen dira: mugimendua, kausazioa, kontingentzia, perfekzio-mailak eta helburutasuna; Ockhamen labana; Avicena, «medikuen printzea», eta haren Kanona.",
