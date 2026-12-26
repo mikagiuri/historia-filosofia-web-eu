@@ -1368,7 +1368,7 @@ const DECKS = {
    [
     "🧠",
     "Behin-behineko morala",
-    "Descartesen arauak zalantzan dagoen bitartean: legeak eta ohiturak betetzea, irmo jokatzea eta mundua baino lehen norberaren desioak aldatzea."
+    "Descartesen arauak zalantzan dagoen bitartean: legeak eta ohiturak betetzea, irmo jokatzea, mundua baino lehen norberaren desioak aldatzea eta bizitza arrazoia lantzeari eskaintzea."
    ],
    [
     "🧠",
@@ -1787,7 +1787,7 @@ const DECKS = {
    [
     "🎭",
     "Demagogia",
-    "Demokraziaren endekapena: herria losintxatzea norberaren boterearen alde."
+    "Herria losintxatzea norberaren boterearen alde. Horrela deitu ohi diote eskuliburuek errepublikaren endekapenari; Aristotelesek «demokrazia» deitzen dio."
    ],
    [
     "🗳️",
@@ -6239,18 +6239,18 @@ const QUIZZES = {
      "Monarkia eta demokrazia soilik."
     ],
     "a": 0,
-    "fb": "Guztion ona bilatzen duten forma zuzenak monarkia (bat), aristokrazia (gutxi batzuk) eta politeia edo errepublika (asko) dira; haien endekapenak tirania, oligarkia eta demagogia dira."
+    "fb": "Guztion ona bilatzen duten forma zuzenak monarkia (bat), aristokrazia (gutxi batzuk) eta politeia edo errepublika (asko) dira; haien endekapenak tirania, oligarkia eta demokrazia (edo demagogia) dira."
    },
    {
-    "q": "Zein da demokraziaren endekapena Aristotelesen arabera?",
+    "q": "Zein da errepublikaren (politeia) forma okerra Aristotelesen arabera?",
     "o": [
-     "Politeia.",
-     "Demagogia, herriari lausengu egiten diona interes propioaren mesedetan.",
+     "Timokrazia.",
+     "Demokrazia, eskuliburuek demagogia deitu ohi dutena.",
      "Aristokrazia.",
      "Monarkia."
     ],
     "a": 1,
-    "fb": "Demagogia askoren gobernuaren forma ustela da: herriari lausengu egiten dio boterea norberaren mesedetan baliatzeko, guztion ona bilatu beharrean."
+    "fb": "Aristotelesentzat, errepublika (politeia) ongi komuna bilatzen duen askoren gobernua da; haren forma okerra, pobreen interesa baino bilatzen ez duena, demokrazia da."
    },
    {
     "q": "Zer paper egozten dio Aristotelesek erdiko klaseari egonkortasun politikorako?",
@@ -11458,7 +11458,7 @@ const QUIZZES = {
      "Tertulianoren «sinesten dut absurdoa delako» esaldiarekin."
     ],
     "a": 3,
-    "fb": "Tertulianok dio fedeak ez duela arrazoiaren beharrik: «sinesten dut absurdoa delako»."
+    "fb": "Tertulianok dio fedeak ez duela arrazoiaren beharrik: «sinesten dut absurdoa delako», berari egozten zaion esaldia."
    },
    {
     "q": "Norena da «sinesten dut absurdoa delako» esaldia?",
@@ -11469,7 +11469,7 @@ const QUIZZES = {
      "Averroesena."
     ],
     "a": 0,
-    "fb": "Tertulianoren formula da, eta fedeak arrazoiaren beharrik ez duela adierazten du."
+    "fb": "Esaldia Tertulianori egozten zaio, horrela idatzi ez bazuen ere; fedeak arrazoiaren beharrik ez duela adierazten du."
    },
    {
     "q": "Zer esan nahi du Tomas Akinokoaren bost bideak a posteriori frogak izateak?",
@@ -12341,7 +12341,7 @@ const QUIZZES = {
      "Egiazkoa dela kontraesankorra ez bada"
     ],
     "a": 1,
-    "fb": "Humerentzat ideia orok inpresio batetik etorri behar du; aurretiko inpresiorik gabeko ideia bat ideia hutsa da."
+    "fb": "Humerentzat ideia sinple orok inpresio batetik etorri behar du; aurretiko inpresiorik gabeko ideia bat ideia hutsa da."
    },
    {
     "q": "Anak dio «triangelu batek hiru angelu ditu» egia izango litzatekeela munduan triangelurik ez balego ere. Humeren terminoetan, baieztapen hori…",
@@ -12418,7 +12418,7 @@ const QUIZZES = {
      "Anselmorena, Jainkoaren froga ontologikoa formulatzean"
     ],
     "a": 2,
-    "fb": "Esaldia Humerena da, Giza naturari buruzko tratatua lanekoa: arrazoiak ez gaitu jardutera bultzatzen, grinen zerbitzura dago."
+    "fb": "Esaldia Humerena da, Giza naturari buruzko tratatua lanekoa: arrazoiak berez ez gaitu jardutera bultzatzen, grinen zerbitzura dago."
    },
    {
     "q": "Nori dagokio «Deus sive Natura» («Jainkoa, hau da, Natura») formula?",
@@ -18780,7 +18780,7 @@ const QUIZZES = {
      "Monarkia eta tirania; aristokrazia eta demagogia; errepublika eta oligarkia"
     ],
     "a": 0,
-    "fb": "Forma justu bakoitza bere kontrako forman endekatzen da: monarkia tiranian, aristokrazia oligarkian eta errepublika demagogian."
+    "fb": "Forma justu bakoitza bere kontrako forman endekatzen da: monarkia tiranian, aristokrazia oligarkian eta errepublika demagogian; azken horri Aristotelesek «demokrazia» deitzen dio."
    },
    {
     "q": "Zer ordenatan aurkezten ditu Aristotelesek komunitatearen mailak, sinpleenetik perfektuenera?",
@@ -18802,7 +18802,7 @@ const QUIZZES = {
      "Biek erabat alde batera uzten dute erregimenen sailkapenetan."
     ],
     "a": 1,
-    "fb": "Platonentzat demokrazia desordenan amaitzen den endekapen-zikloaren etapa bat da; Aristotelesek errepublikarako gordetzen du forma justua, eta demagogia deitzen dio haren ustelkeriari."
+    "fb": "Platonentzat demokrazia desordenan amaitzen den endekapen-zikloaren etapa bat da; Aristotelesek errepublikarako gordetzen du forma justua, eta «demokrazia» (eskuliburuetan, demagogia) deitzen dio haren ustelkeriari."
    },
    {
     "q": "Aristotelesentzat, nor da gai hiritik kanpo bizitzeko?",
@@ -18871,7 +18871,7 @@ const QUIZZES = {
     "fb": "Nork gobernatzen duen (bat, gutxi, asko) eta norentzat (ongi komuna edo norberaren interesa) gurutzatzean, Aristotelesek sei forma lortzen ditu: hiru justu eta hiru endekatu."
    },
    {
-    "q": "Zer dute komunean tiraniak, oligarkiak eta demagogiak Aristotelesen sailkapenean?",
+    "q": "Zer dute komunean tiraniak, oligarkiak eta demokraziak (edo demagogiak) Aristotelesen sailkapenean?",
     "o": [
      "Guztiek norberaren interesa bilatzen dutela, eta ez ongi komuna.",
      "Guztiak pertsona bakar batek egiten dituela.",
@@ -19783,7 +19783,7 @@ const QUIZZES = {
      "Beren berezko bidean utzi behar dira, galgarik gabe"
     ],
     "a": 2,
-    "fb": "Pasioak ez dira berez onak ez txarrak; Descartesentzat haien arriskua saihesten da arrazoiaren gidaritzapean jarriz."
+    "fb": "Descartesentzat pasio guztiak berez onak dira; haien erabilera txarra eta gehiegikeria saihesten dira pasioak arrazoiaren gidaritzapean jarriz."
    },
    {
     "q": "Zer dira, Leibnizentzat, monadak?",

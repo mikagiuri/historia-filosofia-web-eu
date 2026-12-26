@@ -2510,7 +2510,7 @@ const RAYUELA_HF = {
     12.2
    ],
    "titulo": "Kanten ibilaldia",
-   "texto": "Königsberg, 1780 inguruan. Kant ez da inoiz bere hiritik irteten. Bostetan jaikitzen da, klaseak ematen ditu, idazten du eta, arratsaldero, ordu berean ateratzen da paseatzera etorbide beretik; bizilagunek, diotenez, erlojua ordu jartzen zuten hura pasatzen ikustean. Behin bakarrik utzi zion paseoari: etxean geratu zen Rousseauren Emilio irakurtzen.",
+   "texto": "Königsberg, 1780 inguruan. Kant ia inoiz ez da bere hiritik irteten. Bostetan jaikitzen da, klaseak ematen ditu, idazten du eta, arratsaldero, ordu berean ateratzen da paseatzera etorbide beretik; bizilagunek, diotenez, erlojua ordu jartzen zuten hura pasatzen ikustean. Behin bakarrik utzi zion paseoari: etxean geratu zen Rousseauren Emilio irakurtzen.",
    "pregunta": "Zer iruditzen zaizu hain bizitza erregularra?",
    "opciones": [
     {

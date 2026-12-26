@@ -223,7 +223,7 @@ const DILEMAS = [
    {
     "quien": "Tertuliano",
     "elige": "A",
-    "porque": "«Sinesten dut absurdua delako»: fedeak zenbat eta arrazoiaren babes gutxiago izan, orduan eta gehiago balio du; zer ikusteko du Atenasek Jerusalemekin?"
+    "porque": "«Sinesten dut absurdoa delako» (berari egozten zaion esaldia): fedeak zenbat eta arrazoiaren babes gutxiago izan, orduan eta gehiago balio du; zer ikusteko du Atenasek Jerusalemekin?"
    },
    {
     "quien": "Agustin Hiponakoa",
@@ -265,7 +265,7 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Egia eta agintaritza",
   "titulo": "Egia bikoitza",
-  "situacion": "Parisko unibertsitateko irakaslea zara 1270ean. Aristoteles irakasten duzu, eta hark argudio onekin frogatzen du mundua betierekoa dela. Zure fedeak irakasten du sortua izan zela. Lankide batek Averroesen irtenbidea proposatzen du: filosofo gisa arrazoiak frogatzen duena irakasten duzu, fededun gisa fedeak agerian jartzen duena sinesten duzu, eta bi egiak ez dira nahasten. Apezpikua irtenbide hori debekatzear dago.",
+  "situacion": "Parisko unibertsitateko irakaslea zara 1270ean. Aristoteles irakasten duzu, eta hark argudio onekin frogatzen du mundua betierekoa dela. Zure fedeak irakasten du sortua izan zela. Lankide batek Averroesi egozten zaion irtenbidea proposatzen du: filosofo gisa arrazoiak frogatzen duena irakasten duzu, fededun gisa fedeak agerian jartzen duena sinesten duzu, eta bi egiak ez dira nahasten. Apezpikua irtenbide hori debekatzear dago.",
   "a": "Egia bikoitza onartu: arrazoiak bere eremua du eta fedeak berea; bata bestearen mende jartzera behartzea biak suntsitzea da.",
   "b": "Baztertu: egia bakarra da; arrazoia eta fedea kontraesanean badaude, bietako bat oker dago, eta non bilatu behar da.",
   "pregunta": "Egon al daitezke bi egia bateraezin eta biak baliozkoak? Zintzoa al da gauza bat sinestea zientzialari gisa eta beste bat pertsona gisa?",

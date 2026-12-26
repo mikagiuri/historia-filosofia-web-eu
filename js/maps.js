@@ -94,7 +94,7 @@ const MAPS = {
   "subject": "hf",
   "tema": "Filosofiaren Historia · Antzinako politika",
   "title": "Eztabaida politiko klasikoa",
-  "md": "# Politika klasikoa\n## Platon — hiri justua (utopia)\n- *Polisak* **arimaren hiru zatiak** islatzen ditu\n- **Hiru klase** — ekoizleak, zaindariak eta agintariak\n- **Errege filosofoa**: **Ongia** ezagutzen duenak agintzen du\n- **Demokraziaren kritika** — jakintza ez da bozkatzen\n## Aristoteles — politika errealista\n- Giza izakia **animalia politikoa** da (*zoon politikón*)\n- *Polisa* **naturala** da, banakoaren aurrekoa\n- **Forma puruak** — monarkia, aristokrazia, errepublika (*politeia*)\n- **Forma ustelduak** — tirania, oligarkia, demagogia\n- **Errepublika** (erdiko klasea) da egonkorrena\n## Kontrastea\n- Platon — jakintzak gidatutako Estatu **ideala**\n- Aristoteles — gobernurik onena **posible**, enpirikoa eta neurritsua"
+  "md": "# Politika klasikoa\n## Platon — hiri justua (utopia)\n- *Polisak* **arimaren hiru zatiak** islatzen ditu\n- **Hiru klase** — ekoizleak, zaindariak eta agintariak\n- **Errege filosofoa**: **Ongia** ezagutzen duenak agintzen du\n- **Demokraziaren kritika** — jakintza ez da bozkatzen\n## Aristoteles — politika errealista\n- Giza izakia **animalia politikoa** da (*zoon politikón*)\n- *Polisa* **naturala** da, banakoaren aurrekoa\n- **Forma puruak** — monarkia, aristokrazia, errepublika (*politeia*)\n- **Forma ustelduak** — tirania, oligarkia, demokrazia (edo demagogia)\n- **Errepublika** (erdiko klasea) da egonkorrena\n## Kontrastea\n- Platon — jakintzak gidatutako Estatu **ideala**\n- Aristoteles — **ahalik eta** gobernurik onena, enpirikoa eta neurritsua"
  },
  "map-renacimiento": {
   "subject": "hf",

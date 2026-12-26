@@ -4965,7 +4965,7 @@ const BIOGRAFIAS = {
    "Nia eta Elloa (1923)",
    "Kulturaren ondoeza (1930)"
   ],
-  "anecdota": "<p>1933ko maiatzean, naziek Berlinen eta Alemaniako beste hiri batzuetan etsaitzat zituzten egileen liburuak erre zituzten, Freudenak tartean. Ernest Jones haren biografoaren arabera, Freudek ironia mingotsez esan zuen: «Zenbat aurreratu dugun! Erdi Aroan ni erreko ninduten; gaur nire liburuak erretzearekin konformatzen dira». Orduan ezin zuen irudikatu nazismoa askoz urrunago iritsiko zenik. Bost urte geroago, Austriaren anexioak Viena uztera behartu zuen. Esaldiak barbariaren aurrean zuen argitasuna eta umorea erakusten ditu.</p>",
+  "anecdota": "<p>1933ko maiatzean, naziek Berlinen eta Alemaniako beste hiri batzuetan etsaitzat zituzten egileen liburuak erre zituzten, Freudenak tartean. Ernest Jones haren biografoaren arabera, Freudek ironia mingotsez esan zuen: «Zenbat aurreratu dugun! Erdi Aroan ni erreko ninduten; gaur nire liburuak erretzearekin konformatzen dira». Orduan ezin zuen irudikatu nazismoa askoz urrunago iritsiko zenik. Bost urte geroago, Austriaren anexioak Viena uztera behartu zuen. Esaldiak barbariearen aurrean zuen argitasuna eta umorea erakusten ditu.</p>",
   "fuente": "Ernest Jones, Sigmund Freuden bizitza eta lana",
   "tradicion": false,
   "block": "con",

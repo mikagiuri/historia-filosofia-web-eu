@@ -98,7 +98,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Frans Hals (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Frans Hals (jabari publikoa)"
  },
  "hf-nietzsche": {
   "subject": "hf",
@@ -198,7 +198,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: jabari publikoa"
+  "foot": "FILOSOFIA GELA · Erretratua: jabari publikoa"
  },
  "hf-platon": {
   "subject": "hf",
@@ -280,7 +280,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Rafael, «Atenasko eskola» (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Rafael, «Atenasko eskola» (jabari publikoa)"
  },
  "hf-aristoteles": {
   "subject": "hf",
@@ -380,7 +380,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Rafael, «Atenasko eskola» (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Rafael, «Atenasko eskola» (jabari publikoa)"
  },
  "hf-kant": {
   "subject": "hf",
@@ -483,7 +483,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: jabari publikoa"
+  "foot": "FILOSOFIA GELA · Erretratua: jabari publikoa"
  },
  "hf-marx": {
   "subject": "hf",
@@ -583,7 +583,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: jabari publikoa"
+  "foot": "FILOSOFIA GELA · Erretratua: jabari publikoa"
  },
  "hf-hume": {
   "subject": "hf",
@@ -686,7 +686,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Allan Ramsay (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Allan Ramsay (jabari publikoa)"
  },
  "hf-locke": {
   "subject": "hf",
@@ -789,7 +789,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Godfrey Kneller (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Godfrey Kneller (jabari publikoa)"
  },
  "hf-hobbes": {
   "subject": "hf",
@@ -876,7 +876,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: J. M. Wright (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: J. M. Wright (jabari publikoa)"
  },
  "hf-rousseau": {
   "subject": "hf",
@@ -979,7 +979,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: M. Q. de La Tour (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: M. Q. de La Tour (jabari publikoa)"
  },
  "hf-hegel": {
   "subject": "hf",
@@ -1066,7 +1066,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: J. Schlesinger, 1831 (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: J. Schlesinger, 1831 (jabari publikoa)"
  },
  "hf-maquiavelo": {
   "subject": "hf",
@@ -1169,7 +1169,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Santi di Tito (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Santi di Tito (jabari publikoa)"
  },
  "hf-spinoza": {
   "subject": "hf",
@@ -1272,7 +1272,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: jabari publikoa"
+  "foot": "FILOSOFIA GELA · Erretratua: jabari publikoa"
  },
  "hf-agustin": {
   "subject": "hf",
@@ -1375,7 +1375,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Philippe de Champaigne (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Philippe de Champaigne (jabari publikoa)"
  },
  "hf-tomas": {
   "subject": "hf",
@@ -1478,7 +1478,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Carlo Crivelli (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Carlo Crivelli (jabari publikoa)"
  },
  "hf-presocraticos": {
   "subject": "hf",
@@ -1581,7 +1581,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Demokrito, grabatua (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Demokrito, grabatua (jabari publikoa)"
  },
  "hf-socrates": {
   "subject": "hf",
@@ -1684,7 +1684,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Sokrates, grabatua (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Sokrates, grabatua (jabari publikoa)"
  },
  "hf-helenismo": {
   "subject": "hf",
@@ -1787,7 +1787,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: Epikuroren bustoa (jabari publikoa)"
+  "foot": "FILOSOFIA GELA · Erretratua: Epikuroren bustoa (jabari publikoa)"
  },
  "hf-freud": {
   "subject": "hf",
@@ -1889,7 +1889,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofiaren Historia"
+  "foot": "FILOSOFIA GELA · Filosofiaren Historia"
  },
  "hf-arendt": {
   "subject": "hf",
@@ -1991,7 +1991,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofiaren Historia"
+  "foot": "FILOSOFIA GELA · Filosofiaren Historia"
  },
  "hf-sartre": {
   "subject": "hf",
@@ -2093,7 +2093,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofiaren Historia"
+  "foot": "FILOSOFIA GELA · Filosofiaren Historia"
  },
  "hf-beauvoir": {
   "subject": "hf",
@@ -2195,7 +2195,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofiaren Historia"
+  "foot": "FILOSOFIA GELA · Filosofiaren Historia"
  },
  "hf-posmodernidad": {
   "subject": "hf",
@@ -2297,7 +2297,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofiaren Historia"
+  "foot": "FILOSOFIA GELA · Filosofiaren Historia"
  },
  "hf-schopenhauer": {
   "subject": "hf",
@@ -2400,6 +2400,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Erretratua: jabari publikoa"
+  "foot": "FILOSOFIA GELA · Erretratua: jabari publikoa"
  }
 };

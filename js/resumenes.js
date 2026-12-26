@@ -525,7 +525,7 @@ const RESUMENES = [
         "t": "Monarkia, aristokrazia, errepublika"
        },
        {
-        "t": "Tirania, oligarkia, demagogia"
+        "t": "Tirania, oligarkia, demokrazia (edo demagogia)"
        }
       ]
      },
@@ -678,7 +678,7 @@ const RESUMENES = [
    {
     "heading": "Tertuliano",
     "items": [],
-    "d": "«Sinesten dut absurdoa delako»: fedeak ez du arrazoiaren beharrik."
+    "d": "«Sinesten dut absurdoa delako» (berari egozten zaion esaldia): fedeak ez du arrazoiaren beharrik."
    },
    {
     "heading": "Agustin",
@@ -697,7 +697,7 @@ const RESUMENES = [
    {
     "heading": "Averroes",
     "items": [],
-    "d": "Egia bikoitza: bata fedearentzat eta bestea arrazoiarentzat."
+    "d": "«Egia bikoitza» egozten zaio (bata fedearentzat eta bestea arrazoiarentzat), baina egia bakarra dela defendatzen zuen."
    },
    {
     "heading": "Tomas Akinokoa",
@@ -821,7 +821,7 @@ const RESUMENES = [
      },
      {
       "t": "Esperientzia: inpresioak",
-      "d": "Ez dago jaiotzetiko ideiarik; ideia oro inpresio baten kopia da."
+      "d": "Ez dago jaiotzetiko ideiarik; ideia sinple oro inpresio baten kopia da."
      }
     ]
    },

@@ -89,7 +89,7 @@ const CRONOGRAMAS = [
    {
     "name": "Fedea eta arrazoia",
     "start": 354,
-    "end": 1349,
+    "end": 1347,
     "grp": 1,
     "per": 2,
     "note": "San Agustinengandik Gilen Ockhamgoarengana"
@@ -1670,7 +1670,7 @@ const CRONOGRAMAS = [
   "title": "B2 · Ibilbide kronologikoa",
   "type": "timeline",
   "start": 354,
-  "end": 1349,
+  "end": 1347,
   "axes": [
    {
     "name": "Agustin",

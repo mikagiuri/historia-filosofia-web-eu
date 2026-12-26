@@ -103,7 +103,7 @@ const ESQUEMAS = {
   "block": "B",
   "tema": "Agustin Hiponakoa",
   "title": "Agustin Hiponakoa: gizakia bi maitasunen artean",
-  "mermaid": "flowchart TD\n  n0[\"AGUSTIN HIPONAKOA: GIZAKIA BI MAITASUNEN ARTEAN\"]:::axis\n  n1[\"Gorputza\"]\n  n2[\"Maitasun desordenatua\"]\n  n3[\"Borondate askea\"]:::key\n  n4[\"Bekatua eta gaizkia\"]\n  n5[\"Grazia\"]\n  n6[\"Barnetasuna\"]:::key\n  n7[\"Engainatzen banaiz, existitzen naiz\"]\n  n8[\"Argiztapena\"]\n  n9[\"Benetako zoriontasuna\"]\n  n10[\"Bi hiriak\"]:::key\n  n11[\"Lurreko hiria\"]\n  n12[\"Jainkoaren hiria\"]\n  n13[\"Probidentzia\"]\n  n14[\"Jainko sortzailea\"]\n  n15[\"Ideia eredugarriak\"]\n  n16[\"Denbora\"]\n  n0 -->|badu| n1\n  n1 -->|eraman dezake| n2\n  n0 -->|aukeratzen du bere| n3\n  n3 -->|Jainkoagandik aldentzean| n4\n  n3 -->|zauritua, behar du| n5\n  n0 -->|bilatzen du| n6\n  n6 -->|lehen ziurtasuna| n7\n  n6 -->|ezagutzen du| n8\n  n6 -->|aurkitzen du| n9\n  n0 -->|historian bizi da| n10\n  n10 -->|norberaren maitasuna| n11\n  n10 -->|Jainkoaren maitasuna| n12\n  n10 -->|nahasiak, gidari dutela| n13\n  n0 -->|dena dator| n14\n  n14 -->|kontuan hartuta| n15\n  n14 -->|munduarekin sortzen du| n16",
+  "mermaid": "flowchart TD\n  n0[\"AGUSTIN HIPONAKOA: GIZAKIA BI MAITASUNEN ARTEAN\"]:::axis\n  n1[\"Gorputza\"]\n  n2[\"Maitasun desordenatua\"]\n  n3[\"Borondate askea\"]:::key\n  n4[\"Bekatua eta gaizkia\"]\n  n5[\"Grazia\"]\n  n6[\"Barnetasuna\"]:::key\n  n7[\"Engainatzen banaiz, existitzen naiz\"]\n  n8[\"Argiztapena\"]\n  n9[\"Benetako zoriontasuna\"]\n  n10[\"Bi hiriak\"]:::key\n  n11[\"Lurreko hiria\"]\n  n12[\"Jainkoaren hiria\"]\n  n13[\"Probidentzia\"]\n  n14[\"Jainko sortzailea\"]\n  n15[\"Ideia eredugarriak\"]\n  n16[\"Denbora\"]\n  n0 -->|badu| n1\n  n1 -->|eraman dezake| n2\n  n0 -->|aukeratzen du bere| n3\n  n3 -->|Jainkoagandik aldentzean| n4\n  n3 -->|zauritua, behar du| n5\n  n0 -->|bilatzen du| n6\n  n6 -->|lehen ziurtasuna| n7\n  n6 -->|ezagutzen du| n8\n  n6 -->|aurkitzen du| n9\n  n0 -->|historian bizi da| n10\n  n10 -->|norberaren maitasuna| n11\n  n10 -->|Jainkoaren maitasuna| n12\n  n10 -->|nahasiak, gidari dutela| n13\n  n0 -->|dena dator| n14\n  n14 -->|kontuan hartuta| n15\n  n14 -->|munduarekin sortzen du| n16\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Zergatik bilatzen du gizakiak, zoriontasunaren bila dabilenak, hainbestetan ez dagoen tokian?",
    "raiz": "AGUSTIN HIPONAKOA: GIZAKIA BI MAITASUNEN ARTEAN",
@@ -310,7 +310,7 @@ const ESQUEMAS = {
      "c": [
       {
        "rel": "zeren",
-       "t": "Arrazoiak ez gaitu ekintzara bultzatzen",
+       "t": "Arrazoiak berez ez gaitu ekintzara bultzatzen",
        "d": "«Arrazoia grinen esklabo da, eta halakoa besterik ez luke izan behar.»"
       }
      ]
@@ -2834,7 +2834,7 @@ const ESQUEMAS = {
   "block": "A",
   "tema": "Politika klasikoa",
   "title": "Eztabaida politikoa",
-  "mermaid": "flowchart TD\n  center[\"EZTABAIDA POLITIKO KLASIKOA\"]:::axis\n  pla[\"PLATON:<br>hiri ideala (utopia)\"]:::key\n  ari[\"ARISTOTELES:<br>politika errealista\"]:::key\n  center --> pla\n  center --> ari\n  ari -->|\"hau baino pragmatikoagoa\"| pla\n  pla --> p1[\"hiru gizarte-klase\"]\n  pla --> p2[\"errege filosofoen gobernua\"]\n  pla --> p3[\"demokraziaren kritika\"]\n  ari --> a0[\"gizakia zoon politikon da<br>(animalia politikoa)\"]\n  ari --> rectos[\"Gobernu zuzenak:<br>monarkia · aristokrazia · errepublika\"]\n  ari --> desv[\"Gobernu okerrak:<br>tirania · oligarkia · demagogia\"]\n  rectos -->|\"hauetan usteltzen dira\"| desv\n  ari -->|\"forma onena\"| a4[\"errepublika\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  center[\"EZTABAIDA POLITIKO KLASIKOA\"]:::axis\n  pla[\"PLATON:<br>hiri ideala (utopia)\"]:::key\n  ari[\"ARISTOTELES:<br>politika errealista\"]:::key\n  center --> pla\n  center --> ari\n  ari -->|\"hau baino pragmatikoagoa\"| pla\n  pla --> p1[\"hiru gizarte-klase\"]\n  pla --> p2[\"errege filosofoen gobernua\"]\n  pla --> p3[\"demokraziaren kritika\"]\n  ari --> a0[\"gizakia zoon politikon da<br>(animalia politikoa)\"]\n  ari --> rectos[\"Gobernu zuzenak:<br>monarkia · aristokrazia · errepublika\"]\n  ari --> desv[\"Gobernu okerrak:<br>tirania · oligarkia · demokrazia (edo demagogia)\"]\n  rectos -->|\"hauetan usteltzen dira\"| desv\n  ari -->|\"forma onena\"| a4[\"errepublika\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Zein da ordena politiko onena, eta nork gobernatu behar du?",
    "raiz": "POLITIKA KLASIKOA",
@@ -2898,7 +2898,7 @@ const ESQUEMAS = {
         },
         {
          "rel": "norberaren interesa bilatzen dute",
-         "t": "Tirania, oligarkia, demagogia"
+         "t": "Tirania, oligarkia, demokrazia (edo demagogia)"
         }
        ]
       },
@@ -2917,7 +2917,7 @@ const ESQUEMAS = {
      "a": "Errege filosofoa"
     },
     {
-     "de": "Tirania, oligarkia, demagogia",
+     "de": "Tirania, oligarkia, demokrazia (edo demagogia)",
      "rel": "ustelkeriak dira hauek ere, hemen bezala:",
      "a": "Endekapen-zikloa"
     }
@@ -3135,7 +3135,7 @@ const ESQUEMAS = {
     {
      "rel": "aurkakotasuna",
      "t": "Tertuliano",
-     "d": "«Sinesten dut absurdoa delako»: fedeak ez du arrazoiaren beharrik."
+     "d": "«Sinesten dut absurdoa delako» (berari egozten zaion esaldia): fedeak ez du arrazoiaren beharrik."
     },
     {
      "rel": "fedeak gidatzen du",
@@ -3156,9 +3156,9 @@ const ESQUEMAS = {
      ]
     },
     {
-     "rel": "bi egia",
+     "rel": "bi egia?",
      "t": "Averroes",
-     "d": "Egia bikoitza: bata fedearentzat eta bestea arrazoiarentzat."
+     "d": "«Egia bikoitza» egozten zaio (bata fedearentzat eta bestea arrazoiarentzat), baina egia bakarra dela defendatzen zuen."
     },
     {
      "rel": "lankidetza",
@@ -3346,7 +3346,7 @@ const ESQUEMAS = {
       {
        "rel": "Humeren arabera",
        "t": "Esperientzia: inpresioak",
-       "d": "Ez dago jaiotzetiko ideiarik; ideia oro inpresio baten kopia da."
+       "d": "Ez dago jaiotzetiko ideiarik; ideia sinple oro inpresio baten kopia da."
       }
      ]
     },

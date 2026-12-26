@@ -494,7 +494,7 @@ function repResolve(ev){
 /* ---------- crónica de la partida ---------- */
 function repChronicleText(){
   const m=REP_MODES[rep.mode]; const L=[
-    "NIRE ERREPUBLIKAREN KRONIKA — Filosofia Gela · Martín de Bertendona BHI",
+    "NIRE ERREPUBLIKAREN KRONIKA — Filosofia Gela",
     "Partida: "+(rep.gameName||"(izenik gabe)"),
     "Modua: "+m.name+" · "+(rep.acciones==="si"?"ekintzekin":"ekintzarik gabe"),
     "Hasierako diseinua: "+rep.designText, ""];

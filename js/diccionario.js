@@ -3742,7 +3742,7 @@ const DICCIONARIO = [
   "bloque": "A",
   "unidad": "A9",
   "tema": "Politika klasikoa",
-  "def": "Atenasen, Espartaren laguntzarekin, Peloponesoko gerrako porrotaren ondoren ezarritako gobernu oligarkikoa (K.a. 404-403). Haien artean zeuden Kritias eta Karmides, Platonen senideak.",
+  "def": "Atenasen, Espartaren laguntzarekin, Peloponesoko gerrako porrotaren ondoren ezarritako gobernu oligarkikoa (K.a. 404-403). Haien artean zegoen Kritias, Platonen senidea.",
   "biografia": [
    "platon",
    "socrates"

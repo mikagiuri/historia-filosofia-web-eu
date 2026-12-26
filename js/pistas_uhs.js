@@ -2004,7 +2004,7 @@ const PISTAS = [
     "pregunta": "Zer aldea dago inpresioen eta ideien artean, eta zer irizpide ateratzen du Humek hortik?",
     "repaso": [
      "Definitu al ditut inpresioak (pertzepzio bizi-biziak: sentitzea, ikustea, desiratzea) eta ideiak (haien kopia ahulagoak: gogoratzea, irudikatzea)?",
-     "Esan al dut ideia guztia aurreko inpresio batetik datorrela?",
+     "Esan al dut ideia sinple guztia aurreko inpresio batetik datorrela?",
      "Azaldu al dut irizpidea: hitz batek inpresiorik aipatzen ez badu, ez duela edukirik (eta substantziari edo niari aplikatu diola)?"
     ],
     "intro": [
@@ -2013,14 +2013,14 @@ const PISTAS = [
     "pistas": [
      "Lurreratzeko: Hume <strong>enpiristea</strong> da, Descartesen aurka. Gogoan dagoen guztia esperientziaren bidez iristen da; ez dago jaiotzetiko ideiarik.",
      "Gogoan dagoen guztiari <strong>pertzepzioak</strong> deitzen dio, eta bitan banatzen ditu: <strong>inpresioak</strong> (sentitzen, ikusten edo desiratzen duguna, bizi eta indartsuak) eta <strong>ideiak</strong> (haien kopia ahulagoak, gogoratzean edo irudikatzean).",
-     "Gakoa: <strong>ideia guztia inpresio baten kopia da</strong>. Urrezko mendi bat irudikatzen badugu ere, mendien eta urrearen inpresioekin osatzen dugu.",
+     "Gakoa: <strong>ideia sinple guztia inpresio baten kopia da</strong>. Urrezko mendi bat irudikatzen badugu ere, mendien eta urrearen inpresioekin osatzen dugu.",
      "Hortik <strong>irizpide</strong> bat: hitz filosofiko baten aurrean, galdetu «zer inpresiotatik dator?». Bat ere ez badago, hitzak ez du edukirik. Horrela erasotzen ditu <strong>substantzia</strong> edo <strong>ni</strong>a bezalako ideiak, pertzepzioen multzo bat baino ez dena."
     ],
     "comprobacion": {
      "pregunta": "Humeren arabera, nondik datoz gure ideia guztiak?",
      "opciones": [
       [
-       "Aurreko inpresioetatik: ideia guztia inpresio baten kopia ahulagoa da.",
+       "Aurreko inpresioetatik: ideia sinple guztia inpresio baten kopia ahulagoa da.",
        true
       ],
       [
