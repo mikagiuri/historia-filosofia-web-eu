@@ -66,6 +66,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Agustinismo politikoa",
+  "id": "g-agustinismo-politico",
+  "et": "*Agustin* izenetik, *-ismo* atzizkiarekin, «doktrina». Izena Henri-Xavier Arquillière historialariak zabaldu zuen 1934an.",
+  "area": "Politika",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Agustin Hiponakoa",
+  "def": "Elizaren boterea erregeenaren gainetik jartzen duen Erdi Aroko doktrina, Agustinen bi hirietan oinarritua. Hark ez zuen defendatu: harentzat, Jainkoaren hiria ez da Eliza ikusgaia, eta lurrekoa ez da Estatua.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 15,
   "t": "Poza eta tristura (Spinoza)",
@@ -608,6 +624,22 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 3,
   "impg": 12,
+  "t": "Konstituzio errepublikarra",
+  "id": "g-constitucion-republicana",
+  "et": "*Errepublika*, latinezko *res publica* hitzetik, «gauza publikoa», guztiena dena.",
+  "area": "Politika",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "Kanten filosofia",
+  "def": "Kantentzat, legeak betearazten dituena eta egiten dituena desberdinak diren Estatuarena; askatasunean, lege komun baten mendekotasunean eta berdintasunean oinarritzen da. Betiko bakearen lehen baldintza da. Ez da demokraziaren baliokidea: zuzeneko demokrazia despotikotzat jotzen du.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
   "t": "Kontsumismoa",
   "id": "g-consumismo",
   "et": "Latinezko *consumere*: «gastatu, agortu».",
@@ -644,6 +676,22 @@ const DICCIONARIO = [
   "unidad": "B6",
   "tema": "Gizartea eta boterea",
   "def": "Botere legitimoa herritarren adostasun teoriko baten bidez azaltzen duen eredua."
+ },
+ {
+  "subject": "hf",
+  "imp": 2,
+  "impg": 13,
+  "t": "Konbentzioa (Hume)",
+  "id": "g-convencion-hume",
+  "et": "Latinezko *conventio* hitzetik, *convenire* aditzetik, «elkarrekin etorri, ados jarri».",
+  "area": "Politika",
+  "bloque": "B",
+  "unidad": "BH",
+  "tema": "Hume",
+  "def": "Promesarik eta sinadurarik gabeko akordioa: bakoitzak bere jokabidea besteenari egokitzen dio, denek ohartzen direlako komeni zaiela, txalupa berean arraunean ari diren bi pertsonek bezala. Humerentzat, horrelako konbentzio batetik sortzen dira justizia eta jabetza (*Giza naturari buruzko tratatua*, III, 2, 2).",
+  "biografia": [
+   "hume"
+  ]
  },
  {
   "subject": "hf",
@@ -952,6 +1000,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Demiurgoa",
+  "id": "g-demiurgo",
+  "et": "Grezierazko δημιουργός (*demiourgós*), «artisaua», δῆμος (*dêmos*), «herria», eta ἔργον (*érgon*), «lana»: jendearentzat lan egiten duena.",
+  "area": "Metafisika",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "*Timeo* elkarrizketako artisau jainkotiarra: ona eta adimentsua, materia kaotiko bat ordenatzen du Ideiak eredutzat hartuta. Ez du ezerezetik sortzen: kaosa kosmos bihurtzen du.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 1,
   "t": "Dialektika (Platon)",
@@ -996,6 +1060,38 @@ const DICCIONARIO = [
   "def": "Adornoren proposamenean, pentsamenduak ez du errealitatea formula baketsu batean ixteko presarik izan behar. Kontzeptuek guztiz harrapatzen ez dutena entzuten saiatzen da.",
   "biografia": [
    "adorno"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Babesgabetasuna",
+  "id": "g-desamparo",
+  "et": "Gaztelaniazko *desamparar* aditzetik, «babesik gabe utzi»; frantsesezko *délaissement* itzultzen du.",
+  "area": "Antropologia",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentzialismoa",
+  "def": "Sartreren arabera, inork gure ordez aukeratu ezin duelako esperientzia: Jainkorik eta aurretik idatzitako baliorik gabe, ez aholku batek ez arau batek ez digute erabakia aurrezten.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Etsipena (Sartre)",
+  "id": "g-desesperacion-sartre",
+  "et": "Latinezko *desperare* aditzetik, «itxaropena galdu» (*de-* + *sperare*, «itxaron»).",
+  "area": "Antropologia",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentzialismoa",
+  "def": "Sartrerengan ez da hondoratzea, bermerik gabe jokatzea baizik: gure borondatearen esku dagoenarekin bakarrik kontatzea, gauzak berez ondo aterako direla uste izan gabe.",
+  "biografia": [
+   "sartre"
   ]
  },
  {
@@ -1045,6 +1141,22 @@ const DICCIONARIO = [
   "def": "Pertsonaren balio absolutua; ez da prezioa, erabilgarritasuna edo ordezkagarritasuna.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 4,
+  "impg": 11,
+  "t": "Proletalgoaren diktadura",
+  "id": "g-dictadura-del-proletariado",
+  "et": "*Diktadura*, latinezko *dictator* hitzetik: denbora mugatu baterako salbuespenezko botereak zituen magistratu erromatarra; *proletalgoa*, *proles* hitzetik, «ondorengoak»: Erroman, seme-alabak beste ondasunik ez zuena.",
+  "area": "Politika",
+  "bloque": "C",
+  "unidad": "CM",
+  "tema": "Marx",
+  "def": "Marxentzat, kapitalismoaren eta komunismoaren arteko trantsizio-aldia: langile-klaseak Estatua erabiltzen du fabrikak, lurra eta kapitala guztien esku jartzeko. Behin-behinekoa da: klaserik gabe, Estatua iraungi egiten da. Zehazki zer esan nahi izan zuen XIX. mendetik eztabaidatzen da.",
+  "biografia": [
+   "marx"
   ]
  },
  {
@@ -1956,6 +2068,23 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Arrazoimenaren egitatea",
+  "id": "g-hecho-de-la-razon",
+  "et": "Alemanezko *Faktum der Vernunft* itzultzen du; *Faktum* latinezko *factum* hitzetik dator, «egina».",
+  "area": "Etika",
+  "bloque": "C",
+  "unidad": "CK",
+  "temaN": 20,
+  "tema": "Kanten filosofia",
+  "def": "Kantengan, lege moralaren kontzientzia: berez ezartzen da, aurreko ezertatik deduzitu gabe eta esperientziatik atera gabe. Hari esker dakigu askeak garela.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 9,
   "t": "Helenismoa",
@@ -2048,6 +2177,22 @@ const DICCIONARIO = [
   "def": "Anaxagorasen arabera, errealitatea osatzen duten hazi edo zati infinituki txikiak, bakoitzak gauza guztien zerbait daukana. Nous-ak (adimenak) antolatzen ditu hasierako nahastetik mundua sortzeko.",
   "biografia": [
    "anaxagoras"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Abegikortasuna",
+  "id": "g-hospitalidad",
+  "et": "Latinezko *hospitalitas* hitzetik, *hospes* hitzetik, aldi berean «gonbidatua» eta «ostalaria» esan nahi baitu.",
+  "area": "Politika",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "Kanten filosofia",
+  "def": "*Betiko bakerantz* lanean, atzerriko pertsona orok beste herrialde batera iristean etsaitzat hartua ez izateko duen eskubidea. Bisitatzeko eskubidea da, ez bizitzen geratzekoa, eta ez dago hartzen duenaren atsegintasunaren mende.",
+  "biografia": [
+   "kant"
   ]
  },
  {
@@ -2379,6 +2524,38 @@ const DICCIONARIO = [
   "def": "Espazioa eta denbora: sentikortasunak fenomenoak jasotzeko dituen forma a prioriak.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Indukzio sokratikoa",
+  "id": "g-induccion-socratica",
+  "et": "*Indukzioa*, latinezko *inductio* hitzetik, «-rantz eraman»; grezierazko ἐπαγωγή (*epagogé*) itzultzen du.",
+  "area": "Metodoa",
+  "bloque": "A",
+  "unidad": "A5",
+  "tema": "Sofistak, Aspasia eta Sokrates",
+  "def": "Sokratesek definiziorantz egiten duen bidea: kasu partikularrak alderatzea (hainbat pertsona ausart), denek partekatzen dutena aurkitu arte (zer den ausardia).",
+  "biografia": [
+   "socrates"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ideien immanentzia eta transzendentzia",
+  "id": "g-inmanencia-y-trascendencia-de-las-ideas",
+  "et": "*Immanentzia*, latinezko *immanere* aditzetik, «barruan iraun»; *transzendentzia*, *transcendere* aditzetik, «igoz beste aldera pasatu».",
+  "area": "Metafisika",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "Ideien eta gauzen arteko harremana ulertzeko bi modu: edo Ideia bakoitza hartan parte hartzen duenaren baitan dago (immanentzia), edo eredu bereizi bat da, gauzek haren antza dutela (transzendentzia). Platonek bi hizkerak erabiltzen ditu.",
+  "biografia": [
+   "platon"
   ]
  },
  {
@@ -3624,6 +3801,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Arrazoi seminalak",
+  "id": "g-razones-seminales",
+  "et": "Latinezko *rationes seminales* hitzetatik; *semen*, «hazia». Estoikoek lehenagotik hitz egiten zuten λόγοι σπερματικοί (*lógoi spermatikoí*) direlakoez.",
+  "area": "Metafisika",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Agustin Hiponakoa",
+  "def": "Jainkoak mundua batera sortzean hartan jarri zituen ernamuinak, beren garaian garatzen direnak, zuhaitza hazitik abiatuta bezala (*Genesiari buruzko iruzkin literala*). Ez da Darwinen eboluzioa: hemen agertzen dena hasieratik aurreikusita zegoen.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 4,
   "t": "Metodoaren arauak",
@@ -3789,6 +3982,22 @@ const DICCIONARIO = [
   "unidad": "C7",
   "tema": "Hizkuntza eta Zientzia",
   "def": "Komunitate zientifiko batek partekatzen duen eredu orokorra da: zein arazo diren garrantzitsuak, zein metodo diren baliozkoak, zein azalpen den egokia eta zein adibide eredugarri diren."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Orfismoa",
+  "id": "g-orfismo",
+  "et": "*Orfeo* izenetik, grezieraz Ὀρφεύς (*Orpheús*): bere testu sakratuak egozten zitzaizkion poeta mitikoa.",
+  "area": "Antropologia",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "Greziako korronte erlijiosoa: arima, jatorri jainkotiarrekoa, gorputzean itxita dago antzinako erru batengatik, eta bizitza batetik bestera igarotzen da garbitu arte. Pitagorikoengan eta Platonengan eragina izan zuen.",
+  "biografia": [
+   "platon"
+  ]
  },
  {
   "subject": "hf",
@@ -4048,6 +4257,38 @@ const DICCIONARIO = [
   "unidad": "C6",
   "tema": "Postmodernitatea",
   "def": "Modernitatearen metakontakizun handiek (Ilustrazioa, marxismoa, kristautasuna) indarra galtzen duten eta zatikatzea, aniztasuna eta egia partzialak nagusitzen diren garaia."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Gabezia (stéresis)",
+  "id": "g-privacion-steresis",
+  "et": "Latinezko *privatio* hitzetik, *privare* aditzetik, «kendu, zerbait gabe utzi». Grezierazko στέρησις (*stéresis*) itzultzen du.",
+  "area": "Metafisika",
+  "bloque": "A",
+  "unidad": "AA",
+  "tema": "Aristoteles",
+  "def": "Aristotelesengan aldaketaren hiru printzipioetako bat, substratuarekin eta formarekin batera (*Fisika* I 7): eskuratuko den forma falta izatea, hasieran. Ez da edozein falta: izan lezakeenak bakarrik du zerbaiten gabezia.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ekoiztea eta jardutea (poíesis eta prâxis)",
+  "id": "g-producir-y-obrar",
+  "et": "Grezierazko ποίησις (*poíesis*), «ekoizpena», hortik dator *poesia*, eta πρᾶξις (*prâxis*), «ekintza».",
+  "area": "Etika",
+  "bloque": "A",
+  "unidad": "A8",
+  "tema": "Etika klasikoa",
+  "def": "Aristotelesen bereizketa (*Nikomakorentzako Etika* VI 4-5): ekoiztean, helburua ekintzatik bereizitako lan bat da (aulki bat); jardutean, helburua ondo egindako ekintza bera da. Teknikak lehenengoa gidatzen du; zuhurtziak, bigarrena.",
+  "biografia": [
+   "aristoteles"
+  ]
  },
  {
   "subject": "hf",
@@ -4477,6 +4718,36 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Berez-izatea",
+  "id": "g-ser-en-si",
+  "area": "Antropologia",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentzialismoa",
+  "def": "Sartreren arabera, gauzen izateko modua: diren horixe dira, beren buruarekiko distantziarik gabe eta existitu behar izateko arrazoirik gabe. Beretzat-izatearen aurkakoa da, hau da, kontzientziaren aurkakoa.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Besteentzat-izatea",
+  "id": "g-ser-para-otro",
+  "area": "Antropologia",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentzialismoa",
+  "def": "Sartreren arabera, besteen begiradaren pean garena: kontrolatzen ez dugun irudi bat duen objektua. Lotsan deskubritzen dugu, adibidez.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 7,
   "t": "Ser-para-sí",
@@ -4882,6 +5153,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Batasun akzidentala",
+  "id": "g-union-accidental",
+  "et": "*Akzidentala*, latinezko *accidere* aditzetik, «gertatu, gainera erori»: gertatu gabe gera litekeena. Izena Platonen ondorengoa da.",
+  "area": "Antropologia",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platon",
+  "def": "Bereizita jada osoak diren bi errealitateren batasuna. Horrela azaltzen da arimaren eta gorputzaren arteko harremana Platonengan: zaldizkoa zaldiarekin edo lemazaina ontziarekin bezala.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 6,
   "t": "Balioen transmutazioa",
@@ -5130,6 +5417,22 @@ const DICCIONARIO = [
   "biografia": [
    "nietzsche",
    "schopenhauer"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ezerezaren nahimena",
+  "id": "g-voluntad-de-nada",
+  "et": "Alemanezko *Wille zum Nichts*.",
+  "area": "Etika",
+  "bloque": "C",
+  "unidad": "CN",
+  "tema": "Nietzsche",
+  "def": "Nietzscherengan, ideal aszetikoa mugitzen duena: gorputzik gabeko, aldaketarik gabeko eta desirarik gabeko mundua nahi izatea. Bizitza ukatzen du, baina nahimena da oraindik ere, gizakiak nahiago duelako ezereza nahi izan, ez nahi izatea baino.",
+  "biografia": [
+   "nietzsche"
   ]
  },
  {

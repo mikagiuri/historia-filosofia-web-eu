@@ -781,6 +781,9 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Pentsamendu politikoa"
+   },
+   {
+    "name": "Gertaerak"
    }
   ],
   "axes": [
@@ -918,6 +921,81 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "Bakearen defendatzailea",
     "grp": 5
+   },
+   {
+    "name": "Kristautasuna, ofizial",
+    "start": 380,
+    "note": "Teodosio I.a enperadorearen Tesalonikako Ediktua",
+    "grp": 6
+   },
+   {
+    "name": "Erromaren arpilatzea",
+    "start": 410,
+    "note": "Agustinek Jainkoaren hiria lanarekin erantzuten du",
+    "grp": 6
+   },
+   {
+    "name": "Mendebaldeko Erroma erortzen da",
+    "start": 476,
+    "note": "Mendebaldeko Erromatar Inperioaren amaiera",
+    "grp": 6
+   },
+   {
+    "name": "San Benitoren erregela",
+    "start": 530,
+    "note": "530 inguruan: Mendebaldeko monasterioen oinarria",
+    "grp": 6
+   },
+   {
+    "name": "Islama, Penintsulan",
+    "start": 711,
+    "note": "Al-Andalus hasten da",
+    "grp": 6
+   },
+   {
+    "name": "Karlomagno, enperadore",
+    "start": 800,
+    "note": "Eskolak, latin zaindua eta liburuen kopia bere erresuma osoan",
+    "grp": 6
+   },
+   {
+    "name": "Ekialdeko Zisma",
+    "start": 1054,
+    "note": "Erromako eta Konstantinoplako Elizak bereizten dira",
+    "grp": 6
+   },
+   {
+    "name": "Gurutzadak",
+    "start": 1096,
+    "end": 1291,
+    "note": "Lehen gurutzadatik Akre galtzera arte",
+    "grp": 6
+   },
+   {
+    "name": "Pariseko Unibertsitatea",
+    "start": 1215,
+    "note": "Haren estatutuen urtea; lehenagotik irakasten zuen",
+    "grp": 6
+   },
+   {
+    "name": "Parisko kondena",
+    "start": 1277,
+    "note": "Tempier apezpikuak 219 tesi kondenatzen ditu",
+    "grp": 6
+   },
+   {
+    "name": "Aita santuak, Avignonen",
+    "start": 1309,
+    "end": 1377,
+    "note": "Aita santutzak Erroma uzten du",
+    "grp": 6
+   },
+   {
+    "name": "Izurri Beltza",
+    "start": 1347,
+    "end": 1351,
+    "note": "Europako biztanleriaren zati handi bat hiltzen da",
+    "grp": 6
    }
   ],
   "events": [],

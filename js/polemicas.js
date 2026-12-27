@@ -1073,7 +1073,7 @@ const POLEMICAS = [
   },
   "fuerte_a": "Ekoizpenak nola funtzionatzen duen ulertu gabe, edozein erreforma adabaki bat da: batzuek ekoizpen-bideak dituzten eta besteek beren lana baino ez duten bitartean, trukea desberdina izango da. Eta botere politiko antolaturik gabe, langileak armarik gabe geratzen dira, antolatuta dagoen Estatu baten aurrean.",
   "fuerte_b": "Bakuninek erantzun zuen diktadura orok bere burua betikotzea baino ez duela bilatzen, eta askatasuna askatasunarekin baino ez dela sortzen. Langileen buruzagiak boterera iristen badira, langile izateari uzten diote eta herriari goitik begiratzen hasten dira.",
-  "desenlace": "Proudhonek ez zion Marxi publikoki erantzun. Hagako kongresuan (1872ko iraila), Internazionalak Bakunin eta haren laguntzaile Guillaume kanporatu zituen, eta erakundea bi adarretan zatitu zen: marxista bat eta autoritarioaren aurkako beste bat. Estatu-sozialismoaren eta anarkismoaren arteko eztabaidak XX. mende osoan jarraitu zuen.",
+  "desenlace": "Proudhonek ez zion Marxi publikoki erantzun. Hagako kongresuan (1872ko iraila), Internazionalak Bakunin eta haren laguntzaile Guillaume kanporatu zituen, eta erakundea bi adarretan zatitu zen: marxista bat eta autoritarismoaren aurkako beste bat. Estatu-sozialismoaren eta anarkismoaren arteko eztabaidak XX. mende osoan jarraitu zuen. Marxek Friedrich Bolteri bidalitako gutun batean (1871ko azaroaren 23a) laburbildu zuen bere jarrera: sekta sozialistek izateko arrazoia izan zuten langileek beren kabuz antolatu ezin zuten bitartean; ahal dutenean, oztopo dira. Bakuninentzat, aldiz, oztopoa Londrestik denak zuzentzen zituen Kontseilu Nagusi bat zen.",
   "trucos": "Bakunin kanporatzeko, Internazionalaren barruan elkarte sekretu bat zuzentzearen salaketaz gain, Netxaiev-en gutun mehatxagarri bat erabili zen, Bakuninek Kapitala itzultzeagatik kobratutako aurrerakin bati buruzkoa; Paul Avrich historialariaren arabera, Bakuninek ez zekien gutun hori bidali zenik. Bakuninek, bere aldetik, Marx eraso zuen irain pertsonalekin, horietako batzuk antisemitak, Jurako Federazioko kideei idatzitako gutunean bezala (1872ko otsaila-martxoa).",
   "fuentes": [
    {
@@ -1087,6 +1087,10 @@ const POLEMICAS = [
    {
     "t": "Marxists Internet Archive, Bakunin, Statism and Anarchy (1873)",
     "url": "https://www.marxists.org/reference/archive/bakunin/works/1873/statism-anarchy.htm"
+   },
+   {
+    "t": "Marxists Internet Archive, Marx, Friedrich Bolteri gutuna (1871ko azaroaren 23a)",
+    "url": "https://www.marxists.org/archive/marx/works/1871/letters/71_11_23.htm"
    }
   ]
  },

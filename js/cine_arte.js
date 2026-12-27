@@ -87,6 +87,21 @@ const CINE = [
   "trampa": "Goldingen eleberria fikzioa da: benetako kasu batean, ʻAta uhartean naufragatutako sei mutil tongatarrek elkarlanean jardun zuten urtebete baino gehiagoz (1965-1966). Kontrastatu fikzioa benetako kasuarekin."
  },
  {
+  "tema": "hf-contrato",
+  "kind": "cine",
+  "t": "Cromwell",
+  "year": 1970,
+  "autor": "Ken Hughes",
+  "q": "Parlamentu bat bere erregearen aurka: nondik ateratzen da agintzeko eskubidea? Hobbesi pentsarazi zion gerra zibila da.",
+  "esc": "Karlos I.aren epaiketa eta exekuzioa (1649); erregeak ez ditu bere epaileak onartzen.",
+  "pregs": [
+   "Erregeak dio ezein epaitegik ezin duela epaitu. Botereari buruzko zein ideiatatik ari da? Zer erantzungo lioke Lockek?",
+   "Hobbesek gerra horretan botere sendo bat behar delako froga ikusi zuen. Arrazoia ematen al dio filmak?",
+   "Cromwellek errege baten aurka borrokatzen du, eta azkenean ia errege batek bezala gobernatzen du. Zer muga izan beharko lituzke herriaren izenean agintzen duenak?"
+  ],
+  "trampa": "Ez da dokumental bat: gertakariak aldatzen ditu, eta Cromwelli hasieran izan zuena baino paper handiagoa ematen dio. Egiaztatu gutxienez datu bat historia-liburu batekin."
+ },
+ {
   "tema": "hf-sospecha",
   "kind": "cine",
   "t": "Garai modernoak",
@@ -315,6 +330,21 @@ const CINE = [
   "trampa": "Inork begiratu nahi izan ez zuen teleskopioaren mitoak benetako polemika bat sinplifikatzen du, bi aldeetan argudio teknikoak zituena."
  },
  {
+  "tema": "hf-modernidad",
+  "kind": "cine",
+  "t": "Giordano Bruno",
+  "year": 1973,
+  "autor": "Giuliano Montaldo",
+  "q": "Filosofo bat Inkisizioaren aurrean: izan al daiteke ideia bat delitu?",
+  "esc": "Brunoren galdeketak, azkenean atzera egiteari uko egiten baitio, eta haren heriotza sutan, Erroman (1600).",
+  "pregs": [
+   "Zeren beldur dira haren epaileak: unibertsoari buruzko teoria baten, Jainkoaren ideia baten ala obeditzen ez duen gizon baten beldur?",
+   "Brunok ez du atzera egiten; Galileok, hogeita hamahiru urte geroago, bai. Nork jokatu zuen hobeto? Eman bakoitzaren aldeko arrazoi bat.",
+   "Sokratesek ere ez zuen isilduz salbatu nahi izan. Zertan dute antza bi prozesuek, eta zertan ez?"
+  ],
+  "trampa": "«Bruno Koperniko defendatzeagatik erre zuten.» Akusazioak batez ere erlijiosoak ziren (Trinitatea, Kristo, arimak), nahiz eta mundu infinituei buruzko haren ideiak ere pisua izan. Ez da zientziaren eta fedearen arteko kasu soil bat."
+ },
+ {
   "tema": "hf-racionalismo",
   "kind": "cine",
   "t": "Abre los ojos",
@@ -389,6 +419,50 @@ const CINE = [
    "Kontzientea, aurrekontzientea eta inkontzientea: nola funtzionatzen du ametsak «desioen betetze» gisa?"
   ],
   "trampa": "Gau bakarreko sendaketa zinema da: Freudentzat interpretazioa luzea da, eta analistak ez du «asmatzen»."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "cine",
+  "t": "Potemkin korazatua",
+  "year": 1925,
+  "autor": "Sergei M. Eisenstein",
+  "q": "Marinelen matxinada bat, herri baten esnatze gisa kontatua: zinemak historia erakusten du ala fabrikatu egiten du?",
+  "esc": "Odesako eskailera: soldaduak tiroka jaisten dira, eta haur-kotxe bat jendearen artean behera doa.",
+  "pregs": [
+   "Ba al dago protagonistarik, ala jendetza da protagonista? Zer aldatzen du horrek?",
+   "Filma enkarguz egin zen, 1905eko iraultzaren urteurrenerako. Izan al daiteke aldi berean artea eta propaganda? Eman alde bakoitzeko argudio bat.",
+   "Lotu haragi ustelagatiko kexatik matxinadarako urratsa Marxen klase-kontzientziarekin."
+  ],
+  "trampa": "Dokumentaltzat hartzea: 1905eko matxinada gertatu zen, baina eskailerako sarraskia, ikusten den bezala, Eisensteinen sorkuntza bat da."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "cine",
+  "t": "Kaspar Hauserren enigma",
+  "year": 1974,
+  "autor": "Werner Herzog",
+  "q": "Sotoan hazitako gazte bat Nurenbergen agertzen da 1828an: zer geratzen da gizakiagandik hizkuntzarik eta gizarterik gabe?",
+  "esc": "Irakasle batek logika-problema bat jartzen dio, gezurtien herri batekin, eta Kasparrek irakasleak onartzen ez duen soluzio bat ematen du.",
+  "pregs": [
+   "Zergatik baztertzen du irakasleak erantzuna? Erantzun txarra da, ala desberdina besterik ez?",
+   "Hezkuntzak askeago egiten du Kaspar, ala etxekotu egiten du? Argudiatu.",
+   "Alderatu Nietzscheren hiru eraldaketetako haurrarekin: zertan dute antza, eta zertan ez?"
+  ],
+  "trampa": "Kasparrengan «egoera natural» hutsa ikustea: haren itxialdia ere beste pertsona batzuen lana izan zen. Gainera, benetako historia zalantzaz beteta dago oraindik."
+ },
+ {
+  "tema": "hf-existencialismo",
+  "kind": "cine",
+  "t": "Izurritea",
+  "year": 1992,
+  "autor": "Luis Puenzo",
+  "q": "Epidemiak itxitako hiri bat, Camusen eleberritik abiatuta: nola bizi da gaitzak azalpenik ez duenean?",
+  "pregs": [
+   "Zer egiten du pertsonaia bakoitzak izurriaren aurrean: ihes egin, probetxua atera, otoitz egin, lagundu?",
+   "Medikuak borrokatu egiten du, inoiz erabat garaituko ez duela jakinda. Absurdua ala duina da? Argudiatu.",
+   "Lotu Sisiforekin eta Camusen matxinadarekin."
+  ],
+  "trampa": "Gaixotasunean geratzea: Camusen eleberrian (1947), izurria okupazio naziaren irudi gisa ere irakurtzen da."
  },
  {
   "tema": "hf-existencialismo",

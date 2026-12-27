@@ -23,7 +23,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "<strong>Ez da izena eman behar</strong>, ezta ezer instalatu ere, eta bost hizkuntzatan dago: gaztelaniaz, euskaraz, frantsesez, ingelesez eta arabieraz. <strong>Zure aurrerapena zure nabigatzailean gordetzen da</strong>: dagoeneko dakizkizun txartelak, galdetegietako zure puntuaziorik onena eta irakurri zenuen azken gaia. Ez da inongo zerbitzaritan gordetzen, eta beste inork ez du ikusten."
+   "x": "<strong>Ez da izena eman behar</strong>, ezta ezer instalatu ere, eta bost hizkuntzatan dago: gaztelaniaz, euskaraz, frantsesez, ingelesez eta arabieraz. <strong>Zure aurrerapena zure nabigatzailean gordetzen da</strong>: dagoeneko dakizkizun txartelak eta galdetegietako zure puntuaziorik onena. Ez da inongo zerbitzaritan gordetzen, eta beste inork ez du ikusten."
   },
   {
    "type": "warn",
@@ -60,10 +60,6 @@ const GUIA = {
    "type": "p",
    "x": "Gaiak <strong>blokeetan</strong> daude multzokatuta, aroka («Blokea 1 · Antzinakoa», «Blokea 2 · Erdi Arokoa»… Garaikidearaino), bakoitza bere kolorearekin eta, parentesi artean, zenbat gai dituen. Sakatu blokearen goiburua zabaltzeko, eta bertako gaiak ikusiko dituzu; sakatu berriro tolesteko. 1. eta 2. gaiak, ikasgairako sarrera direnak, amaieran daude, <strong>Sarrera</strong> taldean, grisez. Aro bakoitzaren koloreak webgune osoan laguntzen dizu: iragazkietan, txarteletan eta galdetegietan.",
    "solo": "hf"
-  },
-  {
-   "type": "p",
-   "x": "Webgunea lehendik erabili baduzu, goian <strong>Jarraitu utzi zenuen tokitik</strong> agertzen da, ireki zenuen azken gauzarekin."
   },
   {
    "type": "p",

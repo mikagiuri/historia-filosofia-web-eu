@@ -329,7 +329,7 @@ const LUGARES = {
     "fechas": "1836-1841",
     "lon": 13.405,
     "lat": 52.52,
-    "t": "Zuzenbidea utzi eta Filosofiara jo zuen, eta hegeliar gazteekin bat egin zuen. 1841ean doktore egin zen, Demokritori eta Epikurori buruzko tesi batekin: Jenako Unibertsitatean aurkeztu zuen, hara joan gabe."
+    "t": "Zuzenbidea utzi eta Filosofiara jo zuen, eta hegeliar gazteekin bat egin zuen. 1841ean doktore egin zen, Demokritori eta Epikurori buruzko tesi batekin: Jenako Unibertsitatean aurkeztu zuen, hara joan gabe. Epikurorengan atomoa desbideratu ahal izateak erakartzen zuen: askatasunari lekua uzten dion materialismoa."
    },
    {
     "lugar": "Kolonia",
@@ -337,7 +337,7 @@ const LUGARES = {
     "lon": 6.958,
     "lat": 50.938,
     "det": true,
-    "t": "<em>Renaniako Gazeta</em> (<em>Rheinische Zeitung</em>) zuzendu zuen, Prusiako Gobernuak 1843an debekatu zuen egunkari liberala. 1848ko iraultzarekin itzuli zen, eta <em>Renaniako Gazeta Berria</em> sortu zuen; 1849ko maiatzean Prusiatik kanporatu zuten, eta azken zenbakia tinta gorriz inprimatuta atera zen."
+    "t": "<em>Renaniako Gazeta</em> (<em>Rheinische Zeitung</em>) zuzendu zuen, Prusiako Gobernuak 1843an debekatu zuen egunkari liberala. Han, egurra biltzeagatik zigortzen zituzten pobreei buruz eta Moselako mahastizainei buruz idatzi zuen: gatazka ekonomikoekin izan zuen lehen topaketa izan zen. 1848ko iraultzarekin itzuli zen, eta <em>Renaniako Gazeta Berria</em> sortu zuen; 1849ko maiatzean Prusiatik kanporatu zuten, eta azken zenbakia tinta gorriz inprimatuta atera zen."
    },
    {
     "lugar": "Paris",
@@ -1947,6 +1947,881 @@ const LUGARES = {
     "lat": 41.438,
     "det": true,
     "t": "Aita santuak Lyongo kontziliora deitu zuen. Negu bete-betean atera zen Napolitik, gaixorik jada, eta egun gutxiren buruan ezin izan zuen aurrera egin. Fossanovako abadia zistertarrera eraman zuten, eta han hil zen 1274ko martxoaren 7an, berrogeita bederatzi bat urte zituela. Hiru urte geroago, Parisko apezpikuak 219 tesi kondenatu zituen, eta haietako batzuk Tomasenak ziren; 1323an Elizak santu izendatu zuen."
+   }
+  ]
+ },
+ "medievales": {
+  "titulo": "Erdi Aroko filosofiaren lekuak",
+  "intro": "Erdi Aroko filosofia Mediterraneoaren Afrikako ertzetan hasi zen, eta Europa iparraldeko unibertsitateetan amaitu. Puntu batetik bestera, monasterioetatik, katedraletatik eta al-Andaluseko hirietatik igaro zen. Mapak lekualdatze horri jarraitzen dio, gutxi gorabehera daten ordenan.",
+  "nota": "Zenbaki bakoitza hiri bat da, pentsalari batek irakatsi, idatzi edo kargu bat izan zuen lekua; ez da beti haren jaioterria. Ia guztiek asko bidaiatu zuten. Datak gutxi gorabeherakoak dira.",
+  "notaFronteras": "Mapak ez du mugarik marrazten, mila urte baino gehiago biltzen dituelako: denbora horretan Mendebaldeko Erromatar Inperioa erori zen, al-Andalus sortu zen eta kristau-erresumak eratu ziren. Eskualdeak baino ez dira izendatzen.",
+  "marco": [
+   -9.8,
+   35.6,
+   16.2,
+   53.6
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "grupos": [
+   {
+    "t": "Patristika eta antzinako ondarea",
+    "paradas": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "d": "Elizako Aitek eztabaidatzen dute zer egin Greziako filosofiarekin; Boeziok eta Isidorok antzinako jakintzaren zati bat salbatzen dute, Mendebaldeko Inperioa jada erorita dagoenean."
+   },
+   {
+    "t": "Al-Andalus",
+    "paradas": [
+     6,
+     9
+    ],
+    "d": "Filosofo musulmanak eta juduak, arabieraz idazten dutenak eta Aristoteles beren garaiko Europa latindarrak baino hobeto ezagutzen dutenak."
+   },
+   {
+    "t": "Lehen eskolastika",
+    "paradas": [
+     5,
+     7
+    ],
+    "d": "Fedeak arrazoiak bilatzen ditu: Anselmo, monasterioan eta katedralean; Abelardo, Parisko eskoletan."
+   },
+   {
+    "t": "Eskolastikaren gorenaldia",
+    "paradas": [
+     7,
+     10
+    ],
+    "d": "XIII. mendean, unibertsitateekin batera, Alberto Handiak, Tomas Akinokoak eta Bonabenturak eztabaidatzen dute Aristotelesetik zenbat sartzen den kristautasunean."
+   },
+   {
+    "t": "Eskolastikaren krisia",
+    "paradas": [
+     12,
+     13
+    ],
+    "d": "Oxfordetik, Duns Eskotok eta Ockhamek gero eta gehiago bereizten dituzte arrazoiaz jakiten dena eta fedeaz sinesten dena."
+   },
+   {
+    "t": "Unibertsitatetik kanpo",
+    "paradas": [
+     8,
+     11
+    ],
+    "d": "Abadesa bat eta laiko bat: ez ziren karrerako irakasleak izan, eta beren bideetatik pentsatu zuten."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Al-Andalus",
+    "tipo": "region",
+    "lon": -3.2,
+    "lat": 38.75
+   },
+   {
+    "t": "Afrika iparraldea",
+    "tipo": "region",
+    "lon": 3.6,
+    "lat": 36.1
+   },
+   {
+    "t": "Italia",
+    "tipo": "region",
+    "lon": 11.4,
+    "lat": 43.6
+   },
+   {
+    "t": "Frantzia",
+    "tipo": "region",
+    "lon": 2.3,
+    "lat": 46.6
+   },
+   {
+    "t": "Ingalaterra",
+    "tipo": "region",
+    "lon": -1.4,
+    "lat": 52.9
+   },
+   {
+    "t": "Alemania",
+    "tipo": "region",
+    "lon": 11,
+    "lat": 51.6
+   },
+   {
+    "t": "Ozeano Atlantikoa",
+    "tipo": "mar",
+    "lon": -7,
+    "lat": 46.5,
+    "partir": true
+   },
+   {
+    "t": "Mediterraneo itsasoa",
+    "tipo": "mar",
+    "lon": 6.3,
+    "lat": 39.3,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Kartago",
+    "anio": 200,
+    "fechas": "200 ingur.",
+    "lon": 10.32,
+    "lat": 36.85,
+    "biografia": [
+     "tertuliano"
+    ],
+    "t": "Tertulianok, latinez idatzi zuen lehen kristau-egile handiak, fedea defendatzen du hemen paganoen akusazioen aurrean, eta ez da filosofiaz fidatzen: zer ikusi du Atenasek Jerusalemekin?"
+   },
+   {
+    "lugar": "Hipona",
+    "anio": 400,
+    "fechas": "391-430 ingur.",
+    "lon": 7.76,
+    "lat": 36.9,
+    "biografia": [
+     "agustin"
+    ],
+    "t": "Agustinek, kostaldeko hiri honetako apaiz eta gero apezpiku zenak, <em>Aitorpenak</em> eta <em>Jainkoaren hiria</em> idazten ditu. Tertulianok ez bezala, platonikoez baliatzen da fedea ulertzeko. 430ean hiltzen da, bandaloak hiriko ateetan daudela."
+   },
+   {
+    "lugar": "Erroma",
+    "anio": 510,
+    "fechas": "480-524 ingur.",
+    "lon": 12.48,
+    "lat": 41.9,
+    "biografia": [
+     "boecio"
+    ],
+    "t": "Boeziok, Erromako familia handi batekoak, Aristotelesen logika latinera itzultzen du. Mendeetan, Mendebaldeko Europak haren liburuekin ikasiko du logika. Teodoriko errege ostrogodoaren aurrean desohorean erortzen da eta, preso dagoela, <em>Filosofiaren kontsolazioa</em> idazten du."
+   },
+   {
+    "lugar": "Sevilla",
+    "anio": 620,
+    "fechas": "600-636 ingur.",
+    "lon": -5.99,
+    "lat": 37.39,
+    "biografia": [
+     "isidoro"
+    ],
+    "t": "Isidoro apezpikuak antzinako jakintzatik geratzen dena biltzen du <em>Etimologiak</em> lanean, hitzen arabera ordenatuta. Erdi Aroko entziklopedia kopiatuenetako bat izan zen."
+   },
+   {
+    "lugar": "Canterbury",
+    "anio": 1093,
+    "fechas": "1093-1109",
+    "lon": 1.08,
+    "lat": 51.28,
+    "biografia": [
+     "anselmo"
+    ],
+    "t": "Anselmo, Aostan jaioa, hemengo artzapezpikua da 1093tik. Lehenago, Normandiako Beceko abadian, <em>Proslogion</em> idatzi zuen, argudio ontologikoarekin: aski da Jainkoa zer den ondo pentsatzea existitzen dela jakiteko."
+   },
+   {
+    "lugar": "Zaragoza",
+    "anio": 1110,
+    "fechas": "1085-1118 ingur.",
+    "lon": -0.88,
+    "lat": 41.65,
+    "biografia": [
+     "avempace"
+    ],
+    "t": "Avenpazeren (Ibn Bayya) sorterria; al-Andaluseko lehen aristoteliko handia izan zen. <em>Bakartiaren erregimena</em> lanean galdetzen du jakintsua nola bizi daitekeen ondo hiri bidegabe batean. Alfontso I.ak Zaragoza konkistatzen duenean, 1118an, hegoaldera joaten da."
+   },
+   {
+    "lugar": "Paris",
+    "anio": 1120,
+    "anioGrupo": {
+     "3": 1257
+    },
+    "fechas": "XII. eta XIII. m.",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "abelardo",
+     "eloisa",
+     "tomas",
+     "buenaventura"
+    ],
+    "t": "1115 inguruan Abelardok logika-eskolak jendez betetzen ditu, eta unibertsalez eztabaidatzen du; Heloisa, haren ikaslea, da haren solaskiderik onena. Mende bat geroago hiriak unibertsitatea du, eta 1257an Tomas Akinokoa eta Bonabentura aldi berean aitortzen dituzte maisu."
+   },
+   {
+    "lugar": "Bingen",
+    "anio": 1150,
+    "fechas": "1150-1179 ingur.",
+    "lon": 7.9,
+    "lat": 49.97,
+    "biografia": [
+     "hildegarda"
+    ],
+    "t": "Rin ibaiko hiri honen ondoan, Rupertsbergen, bere monasterioa sortzen du Hildegardak. Bere ikuskariei, landareei eta gaixotasunei buruz idazten du, eta musika konposatzen du. Jendaurrean predikatzen du, bere garaiko emakume batentzat gauza aparta."
+   },
+   {
+    "lugar": "Kordoba",
+    "anio": 1170,
+    "fechas": "XII. m.",
+    "lon": -4.78,
+    "lat": 37.89,
+    "biografia": [
+     "averroes",
+     "maimonides"
+    ],
+    "t": "Hemen jaiotzen dira, hamabi urteko aldearekin, Averroes (1126) eta Maimonides (1138), biak mediku eta legelari. Averroesek ia Aristoteles osoa iruzkintzen du, eta egiak egiari kontra egin ezin diola defendatzen du. Maimonidesen familia judua da, eta almohadeengandik ihes egin behar du: haren <em>Nahasien gida</em> Egipton idazten da."
+   },
+   {
+    "lugar": "Kolonia",
+    "anio": 1250,
+    "fechas": "1248tik aurrera",
+    "lon": 6.96,
+    "lat": 50.94,
+    "biografia": [
+     "alberto_magno"
+    ],
+    "t": "Alberto Handiak domingotarren ikasketa-etxea antolatzen du hemen, eta Aristoteles osoa azaltzen du, animaliak eta landareak barne. Haren ikasleen artean Tomas Akinokoa dago. Kolonian hiltzen da, 1308an, Duns Eskoto."
+   },
+   {
+    "lugar": "Palma",
+    "anio": 1290,
+    "fechas": "1232-1316 ingur.",
+    "lon": 2.65,
+    "lat": 39.57,
+    "biografia": [
+     "llull"
+    ],
+    "t": "Ramon Llull noble mallorkarrak arabiera ikasten du musulmanak arrazoiekin konbentzitzeko, eta <em>Artea</em> asmatzen du: paperezko makina moduko bat, kontzeptuak zirkulu eta irudiekin konbinatzen dituena. Filosofia katalanez idazten du, ez latinez bakarrik."
+   },
+   {
+    "lugar": "Oxford",
+    "anio": 1300,
+    "fechas": "XIII. eta XIV. m.",
+    "lon": -1.26,
+    "lat": 51.75,
+    "biografia": [
+     "duns_escoto",
+     "ockham",
+     "roger_bacon"
+    ],
+    "t": "Frantziskotar ingelesen unibertsitatea. Roger Baconek matematika eta esperientzia aldarrikatzen ditu; Duns Eskotok defendatzen du banako bakoitza errepikaezina dela; Ockhamek ondorioztatzen du banakoak baino ez direla existitzen eta unibertsalak gure gogoaren zeinuak direla."
+   },
+   {
+    "lugar": "Munich",
+    "anio": 1330,
+    "fechas": "1330-1347 ingur.",
+    "lon": 11.58,
+    "lat": 48.14,
+    "biografia": [
+     "ockham"
+    ],
+    "t": "Ockham, frantziskotarren pobreziagatik Joan XXII.a aita santuarekin aurrez aurre jarrita, Avignonetik ihes egiten du 1328an, eta Luis Bavierakoa enperadorearen gortean babesten da. Hemendik aita santuen botere politikoaren aurka idazten du."
+   }
+  ]
+ },
+ "modernos": {
+  "titulo": "Filosofia modernoaren lekuak",
+  "intro": "XV. eta XVIII. mendeen artean filosofiak hiriburu bakarra izateari uzten dio. Errenazimentuko Italiako hirietan hasten da, eta Amsterdamen, Londresen, Parisen edo Edinburgon jarraitzen du; azkenean alemanez hitz egiten du, Königsbergen eta Berlinen. Egile horietako asko ez ziren irakasleak izan: ogibide batetik, mezenas batengandik edo beren liburuetatik bizi ziren.",
+  "nota": "Zenbaki bakoitza pentsalari bat bizi izan zen edo idatzi zuen hiri bat da; ez da beti haren jaioterria. Descartesen ibilbide osoa haren fitxan dago.",
+  "notaFronteras": "Mapak ez du mugarik marrazten, lau mende biltzen dituelako, eta mugak askotan aldatu zirelako denbora horretan. Alemania eta Italia ez ziren oraindik Estatuak: eskualde gisa izendatzen dira.",
+  "marco": [
+   -9.8,
+   38.6,
+   24,
+   58.2
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "grupos": [
+   {
+    "t": "Humanismoa eta Errenazimentua",
+    "paradas": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "d": "Antzinako testuetara itzultzen dira, eta gizakien duintasunaz, politikaz eta ohiturez galdetzen dute."
+   },
+   {
+    "t": "Arrazionalismoa",
+    "paradas": [
+     6,
+     7,
+     8
+    ],
+    "d": "Descartes, Spinoza eta Leibniz: arrazoiak, ondo erabilita, funtsezkoa ezagut dezake esperientziaren zain egon gabe."
+   },
+   {
+    "t": "Enpirismoa",
+    "paradas": [
+     3,
+     9,
+     10
+    ],
+    "d": "Locke, Berkeley eta Hume: dakigun guztia esperientzian hasten da. Hirurak Britainiar uharteetan jaiotzen dira."
+   },
+   {
+    "t": "Ilustrazioa",
+    "paradas": [
+     3,
+     6,
+     10,
+     11,
+     12
+    ],
+    "d": "Arrazoia, kritika eta denentzako hezkuntza. Baina ez dago Ilustrazio bakarra: Frantziakoa, Eskoziakoa eta Alemaniakoa desberdinak dira."
+   },
+   {
+    "t": "Idealismo alemana",
+    "paradas": [
+     13
+    ],
+    "d": "Kanten ondoren, Hegelek errealitate osoa historian garatzen den prozesu arrazional gisa ulertzen du."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Espainia",
+    "tipo": "region",
+    "lon": -3.4,
+    "lat": 40
+   },
+   {
+    "t": "Frantzia",
+    "tipo": "region",
+    "lon": 2.9,
+    "lat": 46.7
+   },
+   {
+    "t": "Italia",
+    "tipo": "region",
+    "lon": 12.3,
+    "lat": 42.6
+   },
+   {
+    "t": "Ingalaterra",
+    "tipo": "region",
+    "lon": -1.7,
+    "lat": 52.7
+   },
+   {
+    "t": "Eskozia",
+    "tipo": "region",
+    "lon": -4.4,
+    "lat": 56.9
+   },
+   {
+    "t": "Irlanda",
+    "tipo": "region",
+    "lon": -8.5,
+    "lat": 52.1
+   },
+   {
+    "t": "Alemania",
+    "tipo": "region",
+    "lon": 11,
+    "lat": 50.3
+   },
+   {
+    "t": "Ekialdeko Prusia",
+    "tipo": "region",
+    "lon": 20.6,
+    "lat": 53.7,
+    "partir": true
+   },
+   {
+    "t": "Ozeano Atlantikoa",
+    "tipo": "mar",
+    "lon": -7.3,
+    "lat": 47.3,
+    "partir": true
+   },
+   {
+    "t": "Ipar itsasoa",
+    "tipo": "mar",
+    "lon": 3.2,
+    "lat": 55.6,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Florentzia",
+    "anio": 1486,
+    "fechas": "XV. eta XVI. m.",
+    "lon": 11.26,
+    "lat": 43.77,
+    "biografia": [
+     "pico",
+     "maquiavelo"
+    ],
+    "t": "Medici familiaren babesean, Marsilio Ficinok Platon latinera itzultzen du, eta Pico della Mirandolak <em>Gizakiaren duintasunari buruzko hitzaldia</em> idazten du (1486): gizakiak aukera dezake zer izango den. Makiavelok, Errepublikako idazkariak, politika den bezala aztertzen du, ez izan beharko lukeen bezala."
+   },
+   {
+    "lugar": "Basilea",
+    "anio": 1516,
+    "fechas": "1514tik aurrera, absentziekin",
+    "lon": 7.59,
+    "lat": 47.56,
+    "biografia": [
+     "erasmo"
+    ],
+    "t": "Inprimategien hiria. Erasmo Rotterdamgoak hemen argitaratzen du 1516an Itun Berria grezieraz, bere latinezko itzulpenarekin, iturria irakur dadin eta ez kopiak. Basilean hiltzen da 1536an."
+   },
+   {
+    "lugar": "Londres",
+    "anio": 1516,
+    "anioGrupo": {
+     "2": 1690,
+     "3": 1792
+    },
+    "fechas": "XVI-XVIII. m.",
+    "lon": -0.13,
+    "lat": 51.51,
+    "biografia": [
+     "tomas_moro",
+     "hobbes",
+     "locke",
+     "wollstonecraft",
+     "bentham"
+    ],
+    "t": "Tomas Morek <em>Utopia</em> (1516) irudikatzen du, eta burua moztuta hiltzen dute, erregearen aurrean ez makurtzeagatik. Hobbesek eta Lockek kontrako bi erantzun ematen dizkiote gerra zibilari: mugarik gabeko boterea edo gobernu mugatua. 1792an Mary Wollstonecraftek emakumeentzat hezkuntza bera exijitzen du, eta Benthamek sortzen duten zoriontasunaren arabera neurtzen ditu legeak."
+   },
+   {
+    "lugar": "Salamanca",
+    "anio": 1526,
+    "fechas": "1526-1546",
+    "lon": -5.66,
+    "lat": 40.97,
+    "biografia": [
+     "vitoria"
+    ],
+    "t": "Bere Teologiako katedratik, Francisco de Vitoriak galdetzen du zer eskubiderekin okupatzen dituen Espainiak Amerikako lurrak, eta defendatzen du hango biztanleak haien jabe legitimoak zirela. Hortik abiatzen da Salamancako Eskola."
+   },
+   {
+    "lugar": "Bordele eta Montaigne",
+    "anio": 1580,
+    "fechas": "1533-1592",
+    "lon": -0.58,
+    "lat": 44.84,
+    "biografia": [
+     "montaigne"
+    ],
+    "t": "Michel de Montaigne, Bordeleko alkatea, bere gazteluko dorrera erretiratzen da, handik berrogeita hamar bat kilometrora, eta 1580an lehen <em>Saiakerak</em> argitaratzen ditu: bere burua aztertzen du edonor ulertzeko."
+   },
+   {
+    "lugar": "Paris",
+    "anio": 1650,
+    "anioGrupo": {
+     "3": 1751
+    },
+    "fechas": "XVII. eta XVIII. m.",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "pascal",
+     "voltaire",
+     "diderot"
+    ],
+    "t": "XVII. mendean, Descartesekin gutunez eztabaidatzen duten jakintsuen hiria da, bai eta Pascalena ere, arrazoiari mugak jartzen dizkiona. XVIII.ean, Argien hiriburua: Diderotek eta D'Alembertek <em>Entziklopedia</em> argitaratzeari ekiten diote 1751n, eta Voltairek fanatismoari iseka egiten dio."
+   },
+   {
+    "lugar": "Amsterdam",
+    "anio": 1656,
+    "fechas": "XVII. m.",
+    "lon": 4.9,
+    "lat": 52.37,
+    "biografia": [
+     "spinoza"
+    ],
+    "t": "Europako hiririk toleranteenetako bat. Descartes urte batzuez bizi izan zen hemen. Spinoza hemengo komunitate juduan jaio zen, eta komunitate horrek 1656an kanporatu zuen; Holandako beste hiri batzuetan jarraitu zuen pentsatzen, eta haren <em>Etika</em> hil zenean argitaratu zen, 1677an."
+   },
+   {
+    "lugar": "Hannover",
+    "anio": 1690,
+    "fechas": "1676-1716",
+    "lon": 9.73,
+    "lat": 52.37,
+    "biografia": [
+     "leibniz"
+    ],
+    "t": "Leibnizek berrogei urtez lan egiten du dukeen liburuzain, historialari eta kontseilari. Bitartean, kalkulua asmatzen du Newtonen garai berean, milaka gutun idazten ditu eta monadez egindako mundu bat irudikatzen du."
+   },
+   {
+    "lugar": "Dublin",
+    "anio": 1710,
+    "fechas": "1700-1713 ingur.",
+    "lon": -6.26,
+    "lat": 53.35,
+    "biografia": [
+     "berkeley"
+    ],
+    "t": "George Berkeleyk Trinity Collegen ikasten eta irakasten du. Hogeita bost bat urterekin <em>Giza ezagutzaren printzipioei buruzko tratatua</em> argitaratzen du (1710): gauzentzat, existitzea hautemanak izatea da."
+   },
+   {
+    "lugar": "Edinburgo",
+    "anio": 1748,
+    "fechas": "XVIII. m.",
+    "lon": -3.19,
+    "lat": 55.95,
+    "biografia": [
+     "hume",
+     "smith"
+    ],
+    "t": "Eskoziako Ilustrazioaren hiriburua. Humek enpirismoa azkeneraino eramaten du: ez kausa ez nia ez dira hautematen. Unibertsitateak ez zion katedrarik eman, erlijioari buruzko ideiengatik. Adam Smithek, haren adiskideak, morala irakatsi zuen ondoko Glasgown, eta Edinburgon hil zen."
+   },
+   {
+    "lugar": "Geneva",
+    "anio": 1755,
+    "fechas": "XVIII. m.",
+    "lon": 6.14,
+    "lat": 46.2,
+    "biografia": [
+     "rousseau"
+    ],
+    "t": "Rousseau erlojugile baten semea da; harro sinatzen du «Genevako hiritarra» gisa, eta hiriari eskaintzen dio bere <em>Gizakien arteko desberdintasunaren jatorriari buruzko diskurtsoa</em> (1755). 1762an Genevak <em>Gizarte-kontratua</em> eta <em>Emilio</em> erretzeko agintzen du. Oso hurbil, Ferneyn, Voltaire bizi izan zen."
+   },
+   {
+    "lugar": "Königsberg",
+    "anio": 1781,
+    "fechas": "1724-1804",
+    "lon": 20.51,
+    "lat": 54.71,
+    "biografia": [
+     "kant"
+    ],
+    "t": "Kant Baltikoko portu honetan jaiotzen da, irakasten du eta hiltzen da; gaur egun Kaliningrad da (Errusia). Handik ia irten gabe, <em>Arrazoimen hutsaren kritika</em> argitaratzen du (1781), eta «Zer da Ilustrazioa?» galderari erantzuten dio (1784)."
+   },
+   {
+    "lugar": "Berlin",
+    "anio": 1818,
+    "fechas": "1818-1831",
+    "lon": 13.4,
+    "lat": 52.52,
+    "biografia": [
+     "hegel"
+    ],
+    "t": "Hegelek Berlingo Unibertsitate gaztearen katedra betetzen du 1818tik aurrera. Historiari, arteari eta erlijioari buruzko haren eskolak jendez betetzen dira. Hiri honetan haren ondareaz eztabaidatuko duten gazteen artean Marx egongo da, urte gutxi batzuk geroago."
+   }
+  ]
+ },
+ "contemporaneos": {
+  "titulo": "Filosofia garaikidearen lekuak",
+  "intro": "1840tik XX. mendearen bigarren erdira, Europako filosofia elkarrekin ia hitz egiten ez duten korronteetan banatzen da. Mapak hori ikusten laguntzen du: logika eta hizkuntza, Jenan, Vienan eta Cambridgen; existentzia, Kopenhagen, Friburgon eta Parisen; kapitalismoaren kritika, Londresen, Berlinen, Turinen eta Frankfurten.",
+  "nota": "Zenbaki bakoitza pentsalari bat bizi izan zen edo idatzi zuen hiri bat da; ez da beti haren jaioterria. Nazismoak mapa hau hautsi zuen: 1933tik aurrera, protagonistetako askok erbestera joan behar izan zuten. Marxen eta Nietzscheren ibilbide osoak haien fitxetan daude.",
+  "notaFronteras": "Mapak ez du mugarik marrazten, 1840 eta 1970 artean hainbat aldiz aldatu zirelako, batez ere bi mundu-gerrekin. Herrialdeak orientatzeko baino ez dira izendatzen.",
+  "marco": [
+   -9.8,
+   38.6,
+   20,
+   57.4
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "detalle": {
+   "marco": [
+    -1,
+    50.95,
+    1.5,
+    52.65
+   ],
+   "en": [
+    0.02,
+    0.29
+   ],
+   "ancho": 0.2
+  },
+  "grupos": [
+   {
+    "t": "Marxismoa eta teoria kritikoa",
+    "paradas": [
+     2,
+     7,
+     10,
+     12
+    ],
+    "d": "<em>Kapitala</em>tik Frankfurteko Eskolara: gizartea ulertzea, hura eraldatzeko."
+   },
+   {
+    "t": "Fenomenologia eta existentzialismoa",
+    "paradas": [
+     1,
+     11,
+     13,
+     8
+    ],
+    "d": "Esperientzia bizi den bezala deskribatzea, eta pertsona bakoitzak bere askatasunarekin zer egiten duen galdetzea. Kierkegaard da aitzindaria; Unamuno, hurbileko ahots bat."
+   },
+   {
+    "t": "Bitalismoa",
+    "paradas": [
+     4,
+     13,
+     9
+    ],
+    "d": "Nietzsche, Bergson eta, bere erara, Ortega: bizitza ez da kontzeptu finkoetan sartzen."
+   },
+   {
+    "t": "Logika eta filosofia analitikoa",
+    "paradas": [
+     3,
+     5,
+     6
+    ],
+    "d": "Arazo filosofiko asko hizkuntzak nola funtzionatzen duen ez ulertzetik sortzen dira."
+   },
+   {
+    "t": "Psikoanalisia",
+    "paradas": [
+     5
+    ],
+    "d": "Freud: niak ez du agintzen bere etxean."
+   },
+   {
+    "t": "Espainiako filosofia",
+    "paradas": [
+     8,
+     9
+    ],
+    "d": "Unamunok, Ortegak eta Zambranok bizitza konkretua pentsatzen dute, filosofiatik eta literaturatik."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Espainia",
+    "tipo": "region",
+    "lon": -3,
+    "lat": 41.8
+   },
+   {
+    "t": "Frantzia",
+    "tipo": "region",
+    "lon": 2.4,
+    "lat": 46.6
+   },
+   {
+    "t": "Italia",
+    "tipo": "region",
+    "lon": 11.6,
+    "lat": 43.6
+   },
+   {
+    "t": "Suitza",
+    "tipo": "region",
+    "lon": 7.7,
+    "lat": 46.75
+   },
+   {
+    "t": "Erresuma Batua",
+    "tipo": "region",
+    "lon": -2.1,
+    "lat": 53.4,
+    "partir": true
+   },
+   {
+    "t": "Alemania",
+    "tipo": "region",
+    "lon": 9.7,
+    "lat": 52.3
+   },
+   {
+    "t": "Austria",
+    "tipo": "region",
+    "lon": 14.3,
+    "lat": 47.4
+   },
+   {
+    "t": "Danimarka",
+    "tipo": "region",
+    "lon": 9.3,
+    "lat": 56.1
+   },
+   {
+    "t": "Ozeano Atlantikoa",
+    "tipo": "mar",
+    "lon": -7,
+    "lat": 45.6,
+    "partir": true
+   },
+   {
+    "t": "Ipar itsasoa",
+    "tipo": "mar",
+    "lon": 3.6,
+    "lat": 55.3,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Kopenhage",
+    "anio": 1843,
+    "fechas": "1813-1855",
+    "lon": 12.57,
+    "lat": 55.68,
+    "biografia": [
+     "kierkegaard"
+    ],
+    "t": "Kierkegaardek ia bere lan osoa hiri honetan idazten du, askotan ezizenekin. Hegelen aurka, gogorarazten du ezein sistemak ez duela zure ordez aukeratzen. 1843an <em>Beldurra eta ikara</em> argitaratzen du."
+   },
+   {
+    "lugar": "Londres",
+    "anio": 1867,
+    "fechas": "XIX. m.",
+    "lon": -0.13,
+    "lat": 51.51,
+    "det": true,
+    "biografia": [
+     "mill"
+    ],
+    "t": "Industria-iraultzaren hiriburuan, John Stuart Millek norbanakoaren askatasuna eta emakumeen botoa defendatzen ditu. Marxek, 1849tik erbesteratuta, <em>Kapitala</em> (1867) prestatzen du Museo Britainiarreko irakurketa-aretoan. Hemen babesten da Freud 1938an."
+   },
+   {
+    "lugar": "Jena",
+    "anio": 1879,
+    "fechas": "1874-1918",
+    "lon": 11.59,
+    "lat": 50.93,
+    "biografia": [
+     "frege"
+    ],
+    "t": "Gottlob Fregek, ia ezezaguna den matematika-irakasle batek, <em>Kontzeptu-idazkera</em> argitaratzen du (1879), eta harekin gaur egungo logika sortzen du. Urte batzuk geroago, Russellek eta Wittgensteinek irakurriko dute."
+   },
+   {
+    "lugar": "Sils-Maria",
+    "anio": 1883,
+    "fechas": "1881eko uda eta 1883tik 1888ra bitartekoak",
+    "lon": 9.764,
+    "lat": 46.429,
+    "biografia": [
+     "nietzsche"
+    ],
+    "t": "Nietzschek, gaixotasunagatik Basileako katedratik erretiratuta, Suitzako Alpeetako herri honetan ematen ditu udak. Hurbileko aintzira baten ondoan kokatzen du berak, 1881eko abuztuan, betiereko itzuleraren ideia."
+   },
+   {
+    "lugar": "Viena",
+    "anio": 1900,
+    "anioGrupo": {
+     "3": 1922
+    },
+    "fechas": "1900-1938 ingur.",
+    "lon": 16.37,
+    "lat": 48.21,
+    "biografia": [
+     "freud",
+     "schlick",
+     "carnap"
+    ],
+    "t": "Freudek <em>Ametsen interpretazioa</em> argitaratzen du (1900eko datarekin). Hogeiko hamarkadan, Schlickek eta Carnapek Vienako Zirkulua biltzen dute, zientzia bezain zorrotza den filosofia nahi duena. Wittgenstein hemen jaio zen. Nazismoarekin, ia guztiek alde egiten dute."
+   },
+   {
+    "lugar": "Cambridge",
+    "anio": 1911,
+    "fechas": "1900-1951 ingur.",
+    "lon": 0.12,
+    "lat": 52.2,
+    "det": true,
+    "biografia": [
+     "russell",
+     "wittgenstein",
+     "moore"
+    ],
+    "t": "Russellek eta Moorek filosofia analitikoa abiarazten dute. 1911n Wittgenstein iristen da, Russellekin ikastera; 1929an itzuli eta bere ideiak zuzentzen ditu: hitz baten esanahia haren erabileran dago."
+   },
+   {
+    "lugar": "Berlin",
+    "anio": 1907,
+    "fechas": "1898-1919",
+    "lon": 13.4,
+    "lat": 52.52,
+    "biografia": [
+     "luxemburgo",
+     "benjamin"
+    ],
+    "t": "Rosa Luxemburgek ekonomia irakasten du bere alderdiaren eskolan, <em>Kapitalaren metaketa</em> argitaratzen du (1913) eta 1919ko urtarrilean hiltzen dute. Walter Benjaminek, hirian jaioak, 1933an uzten du, Pariseko erbesterako bidean."
+   },
+   {
+    "lugar": "Salamanca",
+    "anio": 1913,
+    "fechas": "1891-1936",
+    "lon": -5.66,
+    "lat": 40.97,
+    "biografia": [
+     "unamuno"
+    ],
+    "t": "Unamuno bilbotarra greziera-katedraduna da, eta hainbat aldiz errektorea. Hemen idazten du <em>Bizitzaren sentimendu tragikoaz</em> (1913): ez hiltzea nahi dugu, eta arrazoiak hilko garela esaten digu."
+   },
+   {
+    "lugar": "Madril",
+    "anio": 1914,
+    "fechas": "1910-1936 ingur.",
+    "lon": -3.7,
+    "lat": 40.42,
+    "biografia": [
+     "ortega",
+     "zambrano"
+    ],
+    "t": "Ortegak, 1910etik Metafisikako katedradunak, <em>Kixoteari buruzko meditazioak</em> argitaratzen ditu (1914), eta <em>Revista de Occidente</em> sortzen du (1923). María Zambrano haren ikaslea da. Gerra Zibilak biak Espainiatik kanpora eramaten ditu; Zambrano ez da 1984ra arte itzuliko."
+   },
+   {
+    "lugar": "Turin",
+    "anio": 1919,
+    "fechas": "1911-1922",
+    "lon": 7.69,
+    "lat": 45.07,
+    "biografia": [
+     "gramsci"
+    ],
+    "t": "Hiri honetako fabriken artean, Antonio Gramscik <em>L'Ordine Nuovo</em> aldizkaria sortzen du 1919an. Mussoliniren erregimenak 1926an atxilotuta, jendeak boterea zergatik onartzen duen pentsatuko du kartzelan: hegemonia."
+   },
+   {
+    "lugar": "Friburgo",
+    "anio": 1927,
+    "fechas": "1916tik aurrera",
+    "lon": 7.85,
+    "lat": 48,
+    "biografia": [
+     "husserl",
+     "heidegger"
+    ],
+    "t": "Husserlek, Göttingendik etorrita, «gauzetara beretara» itzultzen irakasten du. Heideggerrek, haren laguntzaileak, <em>Izatea eta denbora</em> argitaratzen du 1927an, eta katedran haren ondorengo da. 1933an Heidegger errektorea da eta alderdi nazian afiliatzen da; Husserl, jatorri jududuna, unibertsitatetik baztertzen dute."
+   },
+   {
+    "lugar": "Frankfurt",
+    "anio": 1931,
+    "fechas": "1923tik aurrera",
+    "lon": 8.68,
+    "lat": 50.11,
+    "biografia": [
+     "horkheimer",
+     "adorno",
+     "marcuse",
+     "habermas"
+    ],
+    "t": "Gizarte Ikerketarako Institutuaren egoitza; Horkheimerrek zuzentzen du hogeita hamarreko hamarkadatik aurrera. Naziekin New Yorkera lekualdatzen da; 1950 inguruan itzultzen da, Horkheimerrekin eta Adornorekin. Haren galdera: nola amaitu ahal izan zuen arrazoiak basakerian? Habermas da elkarrizketan konfiantza duen oinordekoa."
+   },
+   {
+    "lugar": "Paris",
+    "anio": 1943,
+    "anioGrupo": {
+     "2": 1907
+    },
+    "fechas": "XX. m.",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "sartre",
+     "beauvoir",
+     "camus",
+     "bergson",
+     "weil",
+     "foucault"
+    ],
+    "t": "Mende hasieran, bizi izandako denborari buruzko Bergsonen eskolek ikasgela betetzen dute. Hiri okupatuan, Sartrek <em>Izatea eta ezereza</em> argitaratzen du (1943); 1949an, Beauvoirrek, <em>Bigarren sexua</em>. Camusek, Aljeriatik iritsita, haiekin eztabaidatzen du. Gero, Foucaultek beste modu batera begiratuko dio botereari."
    }
   ]
  }

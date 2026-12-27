@@ -29,6 +29,17 @@ const ESQUEMAS = {
        "rel": "adibidez",
        "t": "Brontzea estatua bihurtzen da",
        "d": "Brontzea estatua da potentzian; landu ondoren, ekintzan."
+      },
+      {
+       "rel": "hiru printzipio eskatzen ditu",
+       "t": "Substratua, gabezia eta forma",
+       "k": true,
+       "d": "Irauten duena, hasieran falta zaion forma eta amaieran duen forma."
+      },
+      {
+       "rel": "izan daiteke",
+       "t": "Substantziala, kuantitatiboa, kualitatiboa edo lekuzkoa",
+       "d": "Gauza bera, haren tamaina, nolakotasun bat edo lekua aldatzen da."
       }
      ]
     },
@@ -171,7 +182,7 @@ const ESQUEMAS = {
       {
        "rel": "norberarekiko maitasuna",
        "t": "Lurreko hiria",
-       "d": "Norberaren maitasuna, Jainkoa mespretxatzeraino. Bere botere politikoak ordena eta bakea eman ditzake, ez salbazioa."
+       "d": "Norberaren maitasuna, Jainkoa mespretxatzeraino. Bere botere politikoak ordena eta bakea eman ditzake, ez salbazioa. Lurreko bakea helburu gisa bilatzen du; Jainkoaren hiriak bitarteko gisa erabiltzen du (XIX 17)."
       },
       {
        "rel": "Jainkoaren maitasuna",
@@ -194,6 +205,11 @@ const ESQUEMAS = {
        "rel": "kontuan hartuta",
        "t": "Ideia eredugarriak",
        "d": "Gauza guztien ereduak Jainkoaren gogoan daude: Platonen Ideiak dira, Jainkoarengan kokatuak (83 galdera desberdinei buruz, q. 46)."
+      },
+      {
+       "rel": "batera sortzen ditu, ernamuinean, hauek:",
+       "t": "Arrazoi seminalak",
+       "d": "Agertuz joango dena munduan dago jada, zuhaitza hazian bezala (Genesiari buruzko iruzkin literala V 23)."
       },
       {
        "rel": "munduarekin sortzen du",
@@ -221,6 +237,621 @@ const ESQUEMAS = {
     }
    ],
    "idea": "Gizakia libre da maitatzeko: Jainkoa dena baino gehiago maite badu, bere barnean aurkitzen ditu egia eta zoriontasuna; bere burua eta ondasun txikiagoak helburutzat maite baditu, gaizkira erortzen da. Bi maitasun horiek historia bi hiritan banatzen dute, eta dena Jainkoarengandik dator, mundua bere ideien arabera sortzen baitu."
+  }
+ },
+ "B2-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Tomas Akinokoa",
+  "title": "Tomas Akinokoa: haren pentsamenduaren mapa",
+  "mermaid": "flowchart TD\n  n0[\"TOMAS AKINOKOA\"]:::axis\n  fr[\"Fedea eta arrazoia\"]:::key\n  di[\"Jainkoa\"]:::key\n  hu[\"Gizakia\"]:::key\n  co[\"Ezagutza\"]:::key\n  ob[\"Ondo jardutea\"]:::key\n  fr1[\"metodo desberdinak, egia bakarra\"]\n  di1[\"bost bideak: efektuetatik kausara\"]\n  di2[\"haren esentzia existitzea da\"]\n  hu1[\"arimaren (forma) eta gorputzaren (materia) batasuna\"]\n  hu2[\"borondate askea\"]\n  co1[\"zentzumenetan hasten da\"]\n  co2[\"adimenak kontzeptua abstraitzen du\"]\n  ob1[\"betiereko legea\"]\n  ob2[\"lege naturala\"]\n  ob3[\"giza legea eta ongi komuna\"]\n  n0 --> fr\n  n0 --> di\n  n0 --> hu\n  n0 --> co\n  n0 --> ob\n  fr --> fr1\n  di -->|\"honekin frogatzen da\"| di1\n  di -->|\"harengan\"| di2\n  hu -->|\"hau da\"| hu1\n  hu -->|\"arrazoitzen duelako, badu\"| hu2\n  co --> co1\n  co1 -->|\"eta gero\"| co2\n  ob -->|\"hemendik abiatzen da\"| ob1\n  ob1 -->|\"gizakiarengan hau da\"| ob2\n  ob2 -->|\"honetan zehazten da\"| ob3\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Nola batu Aristoteles eta kristautasuna, jakiten dena eta sinesten dena nahasi gabe?",
+   "raiz": "TOMAS AKINOKOA",
+   "raiz_d": "Dena Jainkoarengandik dator eta harengana jotzen du, baina arrazoiak bere kabuz azter dezake.",
+   "ramas": [
+    {
+     "rel": "bi bide",
+     "t": "Fedea eta arrazoia",
+     "k": true,
+     "d": "Metodo desberdinak eta egia bakarra: ezin dute elkar kontraesan.",
+     "c": [
+      {
+       "rel": "arrazoiak",
+       "t": "Fedea defendatzen du, ez du frogatzen",
+       "d": "Objekzioei erantzuten die; ez du Trinitatea frogatzen."
+      }
+     ]
+    },
+    {
+     "rel": "frogatzen da",
+     "t": "Jainkoa",
+     "k": true,
+     "d": "Ez da nabaria guretzat: haren efektuetatik iristen da harengana.",
+     "c": [
+      {
+       "rel": "honekin:",
+       "t": "Bost bideak",
+       "d": "Ikusten dugun mundutik haren lehen kausara."
+      },
+      {
+       "rel": "harengan bat datoz",
+       "t": "Esentzia eta existentzia",
+       "d": "Hortik dator infinitua, aldaezina eta betierekoa izatea."
+      },
+      {
+       "rel": "izatea ematen du eta",
+       "t": "Gordetzen du",
+       "d": "Kreaturek existitzen diren bitartean jasotzen dute izatea."
+      }
+     ]
+    },
+    {
+     "rel": "substantzia bakarra",
+     "t": "Gizakia",
+     "k": true,
+     "d": "Arima gorputzaren forma da.",
+     "c": [
+      {
+       "rel": "gainera",
+       "t": "Arima hilezkorra",
+       "d": "Ulertzea ez da inongo organoren jarduera."
+      },
+      {
+       "rel": "arrazoitzen duelako",
+       "t": "Borondate askea",
+       "d": "Harriak ez du judikatzen, ardiak senez judikatzen du, gizakiak alderatu egiten du."
+      }
+     ]
+    },
+    {
+     "rel": "zentzumenetan hasten da",
+     "t": "Ezagutza",
+     "d": "Jaiotzetiko ideiarik ez.",
+     "c": [
+      {
+       "rel": "iruditik kontzeptura",
+       "t": "Abstrakzioa",
+       "d": "Adimenak unibertsala partikularretik ateratzen du."
+      }
+     ]
+    },
+    {
+     "rel": "legeak gidatuta",
+     "t": "Ondo jardutea",
+     "k": true,
+     "d": "Ongia egitea eta gaizkia saihestea.",
+     "c": [
+      {
+       "rel": "Jainkoaren plana",
+       "t": "Betiereko legea",
+       "d": "Gauza guztiak zuzentzen ditu."
+      },
+      {
+       "rel": "gizakiari dagokion zatia",
+       "t": "Lege naturala",
+       "k": true,
+       "d": "Arrazoiak ezagutzen du, eta askatasunak bete gabe utz dezake.",
+       "c": [
+        {
+         "rel": "honetan zehazten da",
+         "t": "Giza legea",
+         "d": "Ongi komuna bilatu behar du."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Borondate askea",
+     "rel": "hau betetzea edo ez betetzea ahalbidetzen du:",
+     "a": "Lege naturala"
+    },
+    {
+     "de": "Abstrakzioa",
+     "rel": "arimaren eta gorputzaren batasunari esker da posible, hemen:",
+     "a": "Gizakia"
+    }
+   ],
+   "idea": "Tomasek banandu gabe bereizten du: fedea eta arrazoia, arima eta gorputza, Jainkoaren legea eta arrazoiaren legea desberdinak dira, baina bat datoz."
+  }
+ },
+ "B2-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Tomas Akinokoa",
+  "title": "Tomas Akinokoa: nola ezagutzen dugun",
+  "mermaid": "flowchart TD\n  ob[\"GAUZA PARTIKULARRA: haritz hau\"]:::axis\n  se[\"Zentzumenak\"]:::key\n  fa[\"Irudimena edo fantasia\"]:::key\n  im[\"haritz honen irudia\"]\n  ag[\"Adimen eragilea\"]:::key\n  fo[\"forma unibertsala\"]\n  po[\"Adimen posiblea\"]:::key\n  cn[\"kontzeptua: zuhaitza\"]\n  ju[\"judizioak, arrazoibideak, zientzia\"]\n  ob -->|\"hauek hautematen dute\"| se\n  se -->|\"datuak hona pasatzen dituzte\"| fa\n  fa -->|\"hau eratzen du\"| im\n  im -->|\"haren gainean honek lan egiten du\"| ag\n  ag -->|\"hau abstraitzen du\"| fo\n  fo -->|\"honek jasotzen du\"| po\n  po -->|\"ulertu eta hau eratzen du\"| cn\n  cn -->|\"hauek ahalbidetzen ditu\"| ju\n  vu[\"«hau zuhaitz bat da»\"]\n  cn -->|\"irudira itzultzean, hau ezagutzen du:\"| vu\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Nola igarotzen gara haritz hau ikustetik zuhaitz bat zer den ulertzera?",
+   "raiz": "NOLA EZAGUTZEN DUGUN, TOMASEN ARABERA",
+   "raiz_d": "Dena zentzumenetan hasten da, baina ez da haietan amaitzen: lau urrats.",
+   "ramas": [
+    {
+     "rel": "lehena",
+     "t": "Zentzumenak",
+     "d": "Gauza partikularrak hautematen dituzte: haritz hau, haren kolorea, haren zarata.",
+     "c": [
+      {
+       "rel": "irudimenak eratzen du",
+       "t": "Irudia",
+       "d": "Ez du jada haritzaren materia, baina haritz horren irudia da oraindik."
+      }
+     ]
+    },
+    {
+     "rel": "bigarrena",
+     "t": "Adimen eragilea",
+     "k": true,
+     "d": "Irudiaren gainean lan egiten du.",
+     "c": [
+      {
+       "rel": "haren zeregina",
+       "t": "Abstraitzea",
+       "k": true,
+       "d": "Zuhaitz honena bakarrik dena uzten du, eta gainerakoekin partekatzen duen forma ateratzen du."
+      }
+     ]
+    },
+    {
+     "rel": "hirugarrena",
+     "t": "Adimen posiblea",
+     "k": true,
+     "d": "Forma hori jaso eta ulertu egiten du.",
+     "c": [
+      {
+       "rel": "jaiotzen da",
+       "t": "Kontzeptua",
+       "k": true,
+       "d": "Unibertsala: zuhaitz guztientzat balio du.",
+       "c": [
+        {
+         "rel": "harekin egiten ditugu",
+         "t": "Judizioak eta zientzia",
+         "d": "Kontzeptuak lotzen ditugu eta arrazoitu egiten dugu."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rel": "laugarrena",
+     "t": "Irudira itzultzea",
+     "d": "«Hau zuhaitz bat da»: kontzeptua aurrean dugunari aplikatzen zaio."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Irudira itzultzea",
+     "rel": "kontzeptua honekin lotzen du:",
+     "a": "Irudia"
+    },
+    {
+     "de": "Abstraitzea",
+     "rel": "ahalbidetzen du",
+     "a": "Kontzeptua"
+    }
+   ],
+   "idea": "Ez dago jaiotzetiko ideiarik ez argitze berezirik: irudia eta kontzeptua gauzak ezagutzeko bidea dira, ez ezagutzen duguna."
+  }
+ },
+ "BD-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: metodotik sistemara",
+  "mermaid": "flowchart TD\n  r[\"DESCARTESEN FILOSOFIA\"]:::axis\n  n1[\"Jasotako jakintzaren krisia\"]\n  r -->|\"abiapuntua\"| n1\n  n2[\"Esperientzia\"]\n  n1 -->|\"honetaz ez da fidatzen\"| n2\n  n3[\"Matematika\"]\n  n1 -->|\"eredutzat hartzen du\"| n3\n  n4[\"Metodoa\"]:::key\n  r -->|\"proposatzen du\"| n4\n  n5[\"Ebidentzia, analisia, sintesia, enumerazioa\"]\n  n4 -->|\"arauak\"| n5\n  n6[\"Intuizioa eta dedukzioa\"]\n  n4 -->|\"gogoaren eragiketak\"| n6\n  n7[\"Metafisika\"]:::key\n  r -->|\"bere oinarria bilatzen du\"| n7\n  n8[\"Cogitoa\"]:::key\n  n7 -->|\"lehen ziurtasuna\"| n8\n  n9[\"Jainkoak ez du engainatzen\"]\n  n7 -->|\"bermea\"| n9\n  n10[\"Mundua eta gizakia\"]\n  r -->|\"berreskuratzen du\"| n10\n  n11[\"Hedadura eta mugimendua\"]\n  n10 -->|\"gorputzak dira\"| n11\n  n12[\"Arima eta gorputza elkartuta\"]\n  n10 -->|\"pertsona da\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Nola eraikitzen da jakintza segurua, tradizioak eta zentzumenek huts egiten dutenean?",
+   "raiz": "DESCARTESEN FILOSOFIA",
+   "raiz_d": "Ziurtasuna pentsatzen duen subjektuarengan bilatzen da, eta hartatik berreraikitzen dira Jainkoa, mundua eta gizakia.",
+   "ramas": [
+    {
+     "rel": "abiapuntua",
+     "t": "Jasotako jakintzaren krisia",
+     "d": "Eskoletako filosofia osoa eztabaidatzen da; matematika, ez.",
+     "c": [
+      {
+       "rel": "ez da fidatzen",
+       "t": "Esperientzia",
+       "d": "Subjektuak jaso egiten du: pasiboa da eta engaina daiteke."
+      },
+      {
+       "rel": "eredutzat hartzen du",
+       "t": "Matematika",
+       "d": "Subjektuak deduzitu egiten du: aktiboa da eta egia seguruetara iristen da."
+      }
+     ]
+    },
+    {
+     "rel": "proposatzen du",
+     "t": "Metodoa",
+     "k": true,
+     "d": "Lau arau, arrazoia ondo gidatzeko.",
+     "c": [
+      {
+       "rel": "arauak",
+       "t": "Ebidentzia, analisia, sintesia, enumerazioa",
+       "d": "Argia dena onartzea, zatitzea, berriro osatzea eta berrikustea."
+      },
+      {
+       "rel": "gogoaren eragiketak",
+       "t": "Intuizioa eta dedukzioa",
+       "d": "Sinplea dena kolpetik ikustea eta urratsak kateatzea."
+      }
+     ]
+    },
+    {
+     "rel": "bere oinarria bilatzen du",
+     "t": "Metafisika",
+     "k": true,
+     "d": "Jakintzaren zuhaitzaren sustraiak.",
+     "c": [
+      {
+       "rel": "lehen ziurtasuna",
+       "t": "Cogitoa",
+       "k": true,
+       "d": "Pentsatzen dut, beraz existitzen naiz."
+      },
+      {
+       "rel": "bermea",
+       "t": "Jainkoak ez du engainatzen",
+       "d": "Argia eta bereizia dena egiazkoa dela ziurtatzen du."
+      }
+     ]
+    },
+    {
+     "rel": "berreskuratzen du",
+     "t": "Mundua eta gizakia",
+     "c": [
+      {
+       "rel": "gorputzak dira",
+       "t": "Hedadura eta mugimendua",
+       "d": "Makina handi bat."
+      },
+      {
+       "rel": "pertsona da",
+       "t": "Arima eta gorputza elkartuta",
+       "d": "Osotasun bat eratzen duten bi substantzia desberdin."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Matematika",
+     "rel": "inspiratzen du",
+     "a": "Metodoa"
+    },
+    {
+     "de": "Cogitoa",
+     "rel": "honen eredua da:",
+     "a": "Ebidentzia, analisia, sintesia, enumerazioa"
+    },
+    {
+     "de": "Jainkoak ez du engainatzen",
+     "rel": "bermatzen du",
+     "a": "Mundua eta gizakia"
+    }
+   ],
+   "idea": "Descartes subjektutik hasten da: arrazoiak bere buruari metodo bat ematen dio, cogitoan zalantzarik gabeko egia bat aurkitzen du, Jainkoarengan oinarritzen da eta hortik mundua berreskuratzen du, matematikak azal dezakeen makina gisa."
+  }
+ },
+ "BD-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: zalantzatik Jainkoarengana eta mundura",
+  "mermaid": "flowchart TD\n  r[\"ZALANTZATIK MUNDURA\"]:::axis\n  n1[\"Zalantza metodikoa\"]\n  r -->|\"1. honetatik hastea\"| n1\n  n2[\"Zentzumenak\"]\n  n1 -->|\"lehen arrazoia\"| n2\n  n3[\"Ametsa\"]\n  n1 -->|\"bigarren arrazoia\"| n3\n  n4[\"Jeinu gaiztoa\"]\n  n1 -->|\"hirugarren arrazoia\"| n4\n  n5[\"Pentsatzen dut, beraz banaiz\"]:::key\n  r -->|\"2. eusten dio\"| n5\n  n6[\"Ziurtasun-irizpidea\"]\n  n5 -->|\"hortik ateratzen da\"| n6\n  n7[\"Ideiak\"]\n  r -->|\"3. barrura begiratzea\"| n7\n  n8[\"Kanpotikoak (abentizioak)\"]\n  n7 -->|\"kanpotik datozela dirudite\"| n8\n  n9[\"Artifizialak (faktizioak)\"]\n  n7 -->|\"nik asmatuak\"| n9\n  n10[\"Jaiotzetikoak\"]:::key\n  n7 -->|\"gogoan daude\"| n10\n  n11[\"Jainkoa existitzen da\"]:::key\n  r -->|\"4. nitik ateratzea\"| n11\n  n12[\"Infinituaren ideiaren kausa\"]\n  n11 -->|\"III. meditazioa\"| n12\n  n13[\"Nire existentziaren kausa\"]\n  n11 -->|\"III. meditazioa\"| n13\n  n14[\"Argudio ontologikoa\"]\n  n11 -->|\"V. meditazioa\"| n14\n  n15[\"Gorputzak existitzen dira\"]\n  r -->|\"5. berreskuratzea\"| n15\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Nola igarotzen da denaz zalantza egitetik mundua existitzen dela ziur egotera?",
+   "raiz": "ZALANTZATIK MUNDURA",
+   "raiz_d": "Meditazioen bidea: urrats bakoitza aurrekoan oinarritzen da.",
+   "ramas": [
+    {
+     "rel": "1. honetatik hastea:",
+     "t": "Zalantza metodikoa",
+     "d": "Zalantzarik txikiena onartzen duen guztia faltsutzat hartzea.",
+     "c": [
+      {
+       "rel": "lehen arrazoia",
+       "t": "Zentzumenak",
+       "d": "Batzuetan engainatu egiten dute."
+      },
+      {
+       "rel": "bigarren arrazoia",
+       "t": "Ametsa",
+       "d": "Ez dago hura esnatuta egotetik bereizteko seinale segururik."
+      },
+      {
+       "rel": "hirugarren arrazoia",
+       "t": "Genio maltzurra",
+       "d": "Matematika bera ere engainu bat izan liteke."
+      }
+     ]
+    },
+    {
+     "rel": "2. eusten dio",
+     "t": "Pentsatzen dut, beraz banaiz",
+     "k": true,
+     "d": "Zalantza egiten dudan bitartean, pentsatzen dut; eta pentsatzen badut, banaiz.",
+     "c": [
+      {
+       "rel": "hortik ateratzen da",
+       "t": "Ziurtasun-irizpidea",
+       "d": "Egiazkoa da argi eta bereizi ikusten dudana."
+      }
+     ]
+    },
+    {
+     "rel": "3. barrura begiratzea",
+     "t": "Ideiak",
+     "c": [
+      {
+       "rel": "kanpotik datozela dirudite",
+       "t": "Kanpotikoak (abentizioak)",
+       "d": "Eguzkia, beroa."
+      },
+      {
+       "rel": "nik asmatuak",
+       "t": "Artifizialak (faktizioak)",
+       "d": "Sirena."
+      },
+      {
+       "rel": "gogoan daude",
+       "t": "Jaiotzetikoak",
+       "k": true,
+       "d": "Jainkoa, triangelua."
+      }
+     ]
+    },
+    {
+     "rel": "4. nitik ateratzea",
+     "t": "Jainkoa existitzen da",
+     "k": true,
+     "c": [
+      {
+       "rel": "III. meditazioa",
+       "t": "Infinituaren ideiaren kausa",
+       "d": "Izaki finitu batek ezin izan du sortu."
+      },
+      {
+       "rel": "III. meditazioa",
+       "t": "Nire existentziaren kausa",
+       "d": "Nik neuk sortu banu neure burua, perfektua egingo nukeen."
+      },
+      {
+       "rel": "V. meditazioa",
+       "t": "Argudio ontologikoa",
+       "d": "Perfektua denez, ezin zaio existentzia falta."
+      }
+     ]
+    },
+    {
+     "rel": "5. berreskuratzea",
+     "t": "Gorputzak existitzen dira",
+     "d": "Aukeratzen ez ditudan sentsazioak jasotzen ditut, eta Jainkoak ez ninduke haien jatorriaz engainatuko."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Jaiotzetikoak",
+     "rel": "honen ideia dute barnean:",
+     "a": "Jainkoa existitzen da"
+    },
+    {
+     "de": "Jainkoa existitzen da",
+     "rel": "hau bermatzen du:",
+     "a": "Ziurtasun-irizpidea"
+    },
+    {
+     "de": "Ziurtasun-irizpidea",
+     "rel": "hau frogatzeko erabiltzen da:",
+     "a": "Jainkoa existitzen da"
+    },
+    {
+     "de": "Jainkoa existitzen da",
+     "rel": "hau baieztatzea ahalbidetzen du:",
+     "a": "Gorputzak existitzen dira"
+    }
+   ],
+   "idea": "Zalantzak pentsatzen duen nia zutik uzten du; haren ideien artean Jainkoarena agertzen da, eta Jainkoak irizpidea eta mundua bermatzen ditu. Arnauldek objekzio bat egin zuen: zirkulu bat dago, Jainkoak bermatzen baitu Jainkoa frogatzeko erabiltzen den irizpidea."
+  }
+ },
+ "BD-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: mundua makina gisa",
+  "mermaid": "flowchart TD\n  r[\"SUBSTANTZIA HEDATUA\"]:::axis\n  n1[\"Hedadura, irudia eta mugimendua\"]:::key\n  r -->|\"honetara murrizten da\"| n1\n  n2[\"Koloreak, usainak eta zaporeak\"]\n  n1 -->|\"kanpoan geratzen dira\"| n2\n  n3[\"Argizari-zatia\"]\n  n1 -->|\"adibidea\"| n3\n  n4[\"Makina bat\"]:::key\n  r -->|\"honela funtzionatzen du\"| n4\n  n5[\"Animaliak\"]\n  n4 -->|\"baita ere\"| n5\n  n6[\"Giza gorputza\"]\n  n4 -->|\"eta\"| n6\n  n7[\"Naturaren hiru legeak\"]\n  r -->|\"honi obeditzen dio\"| n7\n  n8[\"Inertzia\"]\n  n7 -->|\"lehena\"| n8\n  n9[\"Lerro zuzena\"]\n  n7 -->|\"bigarrena\"| n9\n  n10[\"Talka\"]\n  n7 -->|\"hirugarrena\"| n10\n  n11[\"Zurrunbiloak\"]\n  r -->|\"planetak honekin azaltzen ditu\"| n11\n  n12[\"Ez dute kalkulatzen uzten\"]\n  n11 -->|\"huts egiten dute honengatik\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Zer geratzen da naturatik, neur daitekeena baino onartzen ez bada?",
+   "raiz": "SUBSTANTZIA HEDATUA",
+   "raiz_d": "Gorputzez argi ulertzen den gauza bakarra da lekua betetzen dutela: luzera, zabalera eta altuera.",
+   "ramas": [
+    {
+     "rel": "honetara murrizten da",
+     "t": "Hedadura, irudia eta mugimendua",
+     "k": true,
+     "c": [
+      {
+       "rel": "kanpoan geratzen dira",
+       "t": "Koloreak, usainak eta zaporeak",
+       "d": "Gure sentsazioak dira, ez gorputzen propietateak."
+      },
+      {
+       "rel": "adibidea",
+       "t": "Argizari-zatia",
+       "d": "Sentigarria den guztia aldatzen da, eta argizari bera izaten jarraitzen du."
+      }
+     ]
+    },
+    {
+     "rel": "honela funtzionatzen du",
+     "t": "Makina bat",
+     "k": true,
+     "d": "Dena talken bidez azaltzen da, helbururik eta ezkutuko indarrik gabe.",
+     "c": [
+      {
+       "rel": "baita ere",
+       "t": "Animaliak",
+       "d": "Pentsamendurik gabeko automatak."
+      },
+      {
+       "rel": "eta",
+       "t": "Giza gorputza",
+       "d": "Bihotza, adibidez, beroaren eraginez mugituko litzateke."
+      }
+     ]
+    },
+    {
+     "rel": "honi obeditzen dio",
+     "t": "Naturaren hiru legeak",
+     "d": "Jainkoak beti mugimendu-kantitate bera gordetzen du.",
+     "c": [
+      {
+       "rel": "lehena",
+       "t": "Inertzia",
+       "d": "Gauza bakoitzak dagoen bezala jarraitzen du, ezerk aldatzen ez badu."
+      },
+      {
+       "rel": "bigarrena",
+       "t": "Lerro zuzena",
+       "d": "Mugimendu orok zuzen jarraitzeko joera du."
+      },
+      {
+       "rel": "hirugarrena",
+       "t": "Talka",
+       "d": "Gorputz batek galtzen duen mugimendua besteak irabazten du."
+      }
+     ]
+    },
+    {
+     "rel": "planetak honekin azaltzen ditu",
+     "t": "Zurrunbiloak",
+     "d": "Planetak arrastatzen dituzten materia-zurrunbiloak.",
+     "c": [
+      {
+       "rel": "huts egiten dute honengatik",
+       "t": "Ez dute kalkulatzen uzten",
+       "d": "Haietatik ez dira Keplerren legeak ateratzen."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Makina bat",
+     "rel": "hau baino ez du behar:",
+     "a": "Hedadura, irudia eta mugimendua"
+    },
+    {
+     "de": "Inertzia",
+     "rel": "Newtonek jasoko du, honen aurka:",
+     "a": "Zurrunbiloak"
+    }
+   ],
+   "idea": "Descartesek matematikak landu dezakeena baino ez du uzten gorputzetan. Haren fisikak inertziarekin asmatu zuen eta zurrunbiloekin huts egin, baina haren egitasmoak, natura makina gisa azaltzeak, zientzia modernoa markatu zuen."
+  }
+ },
+ "BD-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: gizakia, arima eta gorputza",
+  "mermaid": "flowchart TD\n  r[\"GIZAKIA DESCARTESENGAN\"]:::axis\n  n1[\"Arima\"]:::key\n  r -->|\"alde batetik\"| n1\n  n2[\"Adimena\"]\n  n1 -->|\"hautematen duen ahalmena\"| n2\n  n3[\"Borondatea\"]\n  n1 -->|\"erabakitzen duen ahalmena\"| n3\n  n4[\"Gorputza\"]:::key\n  r -->|\"bestetik\"| n4\n  n5[\"Guruin pineala\"]\n  r -->|\"hemen komunikatzen dira\"| n5\n  n6[\"Arima gorputz osoari lotuta dago\"]\n  n5 -->|\"hala ere\"| n6\n  n7[\"Nola mugitzen du hedadurarik gabekoak hedatua dena?\"]:::key\n  n5 -->|\"Elisabeten objekzioa\"| n7\n  n8[\"Pasioak\"]\n  r -->|\"batasunetik sortzen dira\"| n8\n  n9[\"Zuhurtzia\"]\n  n8 -->|\"honekin gobernatzen dira\"| n9\n  n10[\"Behin-behineko morala\"]\n  r -->|\"bitartean\"| n10\n  n11[\"Nire esku dagoena\"]\n  n10 -->|\"hondo estoikoa\"| n11\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Arima eta gorputza bi substantzia badira, nola era dezakete pertsona bakar bat?",
+   "raiz": "GIZAKIA DESCARTESENGAN",
+   "raiz_d": "Pentsatzen duen gauza bat, makina bati estu lotua.",
+   "ramas": [
+    {
+     "rel": "alde batetik",
+     "t": "Arima",
+     "k": true,
+     "d": "Substantzia pentsatzailea, hedadurarik gabea.",
+     "c": [
+      {
+       "rel": "hautematen duen ahalmena",
+       "t": "Adimena",
+       "d": "Mugatua: gauza batzuk baino ez ditu argi ikusten."
+      },
+      {
+       "rel": "erabakitzen duen ahalmena",
+       "t": "Nahimena",
+       "d": "Askea: ulertzen duena baino gehiago baiezta dezake."
+      }
+     ]
+    },
+    {
+     "rel": "bestetik",
+     "t": "Gorputza",
+     "k": true,
+     "d": "Substantzia hedatua: pentsamendurik gabeko makina bat."
+    },
+    {
+     "rel": "hemen komunikatzen dira",
+     "t": "Guruin pineala",
+     "d": "Garunean bikoitza iruditzen ez zitzaion zati bakarra.",
+     "c": [
+      {
+       "rel": "hala ere",
+       "t": "Arima gorputz osoari lotuta dago",
+       "d": "Ez dago pilotu bat bere ontzian bezala."
+      },
+      {
+       "rel": "Elisabeten objekzioa",
+       "t": "Nola mugitzen du hedadurarik gabekoak hedatua dena?",
+       "k": true,
+       "d": "Filosofia moderno osoak jasotzen duen arazoa."
+      }
+     ]
+    },
+    {
+     "rel": "batasunetik sortzen dira",
+     "t": "Pasioak",
+     "d": "Berez onak dira, baina ondasunak eta gaitzak puzten dituzte.",
+     "c": [
+      {
+       "rel": "honekin gobernatzen dira",
+       "t": "Zuhurtzia",
+       "d": "Arrazoiak pentsatzea erabaki aurretik."
+      }
+     ]
+    },
+    {
+     "rel": "bitartean",
+     "t": "Behin-behineko morala",
+     "d": "Egia bilatzen den bitartean bizitzeko arauak.",
+     "c": [
+      {
+       "rel": "hondo estoikoa",
+       "t": "Nire esku dagoena",
+       "d": "Munduaren ordena baino lehenago nire desirak aldatzea."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Gorputza",
+     "rel": "ariman hau sortzen du:",
+     "a": "Pasioak"
+    },
+    {
+     "de": "Nahimena",
+     "rel": "arrazoiari jarraitzen dio hemen:",
+     "a": "Zuhurtzia"
+    },
+    {
+     "de": "Arima",
+     "rel": "hemen eragiten du:",
+     "a": "Guruin pineala"
+    }
+   ],
+   "idea": "Descartesek bi substantzia bereizten ditu eta, aldi berean, osotasun bat eratzen dutela baieztatzen du. Pasioak dira batasun horren froga, eta haiek arrazoiarekin gobernatzea da bizitza moralaren zeregina."
   }
  },
  "BH-REL-01": {
@@ -444,6 +1075,171 @@ const ESQUEMAS = {
    "idea": "Humerentzat dena inpresioetan hasten da: ideiak haien kopiak dira, eta bi jakintza baino ez daude: ideien arteko erlazioak (beharrezkoak) eta egitate-kontuak (kontingenteak)."
   }
  },
+ "BH-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "Morala Humerengan",
+  "mermaid": "flowchart TD\n  mor[\"MORALA\"]:::axis\n  mue[\"jardutera bultzatzen du\"]\n  raz[\"arrazoia\"]:::key\n  vf[\"egiazkoa eta faltsua judikatzen ditu\"]\n  sola[\"berez ez du bultzatzen\"]\n  sen[\"SENTIMENDUA\"]:::axis\n  apr[\"atsegin edo gaitzespen berezia\"]\n  sim[\"sinpatia\"]:::key\n  uti[\"baliagarria eta atsegina dena\"]:::key\n  jus[\"justizia\"]\n  mor -->|\"praktikoa da:\"| mue\n  mor -->|\"ez da honetatik bakarrik sortzen\"| raz\n  raz -->|\"haren zeregina\"| vf\n  raz -->|\"baina\"| sola\n  mor -->|\"hemendik sortzen da\"| sen\n  sen -->|\"honetan datza\"| apr\n  sen -->|\"honen bidez komunikatzen da\"| sim\n  sim -->|\"hau onestea eragiten digu\"| uti\n  raz -->|\"kalkulatzen du\"| uti\n  uti -->|\"adibidea\"| jus\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Nondik ateratzen da ongiaren eta gaizkiaren arteko bereizketa: arrazoitik ala sentimendutik?",
+   "raiz": "MORALA HUMERENGAN",
+   "raiz_d": "Moralak eragina du egiten dugun horretan. Haren iturriak gu mugitzeko gai den zerbait izan behar du.",
+   "ramas": [
+    {
+     "rel": "ez da aski",
+     "t": "Arrazoia",
+     "d": "Zerbait egiazkoa ala faltsua den judikatzen du: ideiak alderatzen ditu edo gertakariak egiaztatzen ditu.",
+     "c": [
+      {
+       "rel": "muga",
+       "t": "Berez ez du jardutera bultzatzen",
+       "d": "Bitartekoen berri ematen du; bultzatuko duen desira bat behar da."
+      },
+      {
+       "rel": "erlazioekin proba",
+       "t": "Haritza eta aita-hiltzailea",
+       "d": "Erlazio bera jaiotzen denaren eta hiltzen denaren artean; judizio desberdina."
+      },
+      {
+       "rel": "gertakariekin proba",
+       "t": "Nahita prestatutako hilketa",
+       "d": "Gertakariari bakarrik begiratuta, «bizioa» ez da inon agertzen."
+      }
+     ]
+    },
+    {
+     "rel": "moralaren iturria",
+     "t": "Sentimendua",
+     "k": true,
+     "d": "Atsegin edo gaitzespen berezi bat, ekintza bat edo izaera bat begiestean.",
+     "c": [
+      {
+       "rel": "nolakoa den",
+       "t": "Leuna, berehalakoa eta interesik gabea",
+       "d": "Sentitu egiten da, ez da deduzitzen; etsai bat ere mirets dezakegu."
+      },
+      {
+       "rel": "honen bidez komunikatzen da",
+       "t": "Sinpatia",
+       "d": "Besteei gertatzen zaienak poztu edo mindu egiten gaitu."
+      }
+     ]
+    },
+    {
+     "rel": "zer onesten dugun",
+     "t": "Baliagarria eta atsegina dena",
+     "k": true,
+     "d": "Norberarentzat edo besteentzat (Moralaren printzipioei buruzko ikerketa).",
+     "c": [
+      {
+       "rel": "laguntza",
+       "t": "Arrazoiak ondorioak kalkulatzen ditu",
+       "d": "Sentimendua gidatzen du, baina ez du ordezten."
+      },
+      {
+       "rel": "adibidea",
+       "t": "Justizia",
+       "d": "Baliagarria da, ondasunak urriak direlako: airearekin inor ez da bidegabea."
+      }
+     ]
+    },
+    {
+     "rel": "ohartarazpen logikoa",
+     "t": "«Da»-tik ez da «behar du» deduzitzen",
+     "d": "Gauzak nola diren jakitetik ez da, besterik gabe, nola izan behar duten ondorioztatzen."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Sinpatia",
+     "rel": "hau onestea eragiten digu:",
+     "a": "Baliagarria eta atsegina dena"
+    }
+   ],
+   "idea": "Humerentzat, ongia eta gaizkia judikatu baino gehiago sentitu egiten dira; arrazoiak sentimendu hori bideratzen du, guztientzat zer den baliagarria erakutsiz, baina ez du sortzen."
+  }
+ },
+ "BH-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "Gizartea Humerengan",
+  "mermaid": "flowchart TD\n  soc[\"GIZARTEA\"]:::axis\n  con[\"kontratua\"]\n  nec[\"beharra eta arma gutxi\"]\n  fam[\"familia\"]:::key\n  ven[\"indarra, trebetasuna eta segurtasuna\"]\n  cov[\"KONBENTZIOA\"]:::axis\n  int[\"interes komuna, promesarik gabe\"]\n  jus[\"justizia eta jabetza\"]:::key\n  gob[\"gobernua\"]:::key\n  obe[\"baliagarritasunagatiko obedientzia\"]\n  reb[\"matxinada, tirania dagoenean\"]\n  soc -->|\"ez da hemendik sortzen\"| con\n  soc -->|\"konpontzen du\"| nec\n  soc -->|\"hemen hasten da\"| fam\n  fam -->|\"haren abantailak irakasten ditu\"| ven\n  soc -->|\"honekin sendotzen da\"| cov\n  cov -->|\"hau da\"| int\n  cov -->|\"hau sortzen du\"| jus\n  jus -->|\"geroago honek babesten du\"| gob\n  gob -->|\"hau zor zaio\"| obe\n  obe -->|\"baliagarria izateari uzten badio\"| reb\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Zergatik bizi gara elkarrekin eta zergatik obeditzen dugu, inork kontraturik sinatu ez badu?",
+   "raiz": "GIZARTEA HUMERENGAN",
+   "raiz_d": "Laugarren bide bat Hobbesen, Lockeren eta Rousseauren aurrean: jatorrian beharra eta ohitura daude.",
+   "ramas": [
+    {
+     "rel": "abiapuntua",
+     "t": "Behar handiak, arma gutxi",
+     "d": "Ez lehoiaren atzaparrak, ez ardiaren bizitza xumea.",
+     "c": [
+      {
+       "rel": "lehen taldea",
+       "t": "Familia",
+       "d": "Haren barruan ikasten da, ohituraz, elkarrekin hobeto bizi dela."
+      },
+      {
+       "rel": "abantailak",
+       "t": "Indarra, trebetasuna eta segurtasuna",
+       "d": "Batasunak ahaleginak batzen ditu, zereginak banatzen ditu eta babestu egiten du."
+      }
+     ]
+    },
+    {
+     "rel": "honekin sendotzen da",
+     "t": "Konbentzioa",
+     "k": true,
+     "d": "Bakoitza besteari egokitzen zaio, denek ohartzen direlako komeni zaiela.",
+     "c": [
+      {
+       "rel": "ez da",
+       "t": "Promesa bat",
+       "d": "Promes egitea bera gizarte-ohitura bat da jada: gizartea aurresuposatzen du."
+      },
+      {
+       "rel": "adibidea",
+       "t": "Arraunean ari diren bi pertsona",
+       "d": "Erritmo bera daramate, elkarri hitzeman gabe."
+      },
+      {
+       "rel": "hau sortzen du",
+       "t": "Justizia eta jabetza",
+       "d": "Lehenik, besteena errespetatzeko araua; gero, ideia hauek."
+      }
+     ]
+    },
+    {
+     "rel": "geroago iristen da",
+     "t": "Gobernua",
+     "k": true,
+     "d": "Gerrek eta aberastasunak handitzeak egin zuten beharrezko.",
+     "c": [
+      {
+       "rel": "honengatik obeditzen da",
+       "t": "Baliagarritasuna",
+       "d": "Ez adostasuna eman dugulako."
+      },
+      {
+       "rel": "muga",
+       "t": "Tiraniaren aurkako matxinada",
+       "d": "Zilegi kasu larrietan bakarrik: matxinada orok suntsitu ere egiten du."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Gobernua",
+     "rel": "babesten du",
+     "a": "Justizia eta jabetza"
+    }
+   ],
+   "idea": "Humek kontratuaren ordez konbentzioa jartzen du: gizartea, justizia eta obedientzia baliagarriak direlako mantentzen dira, ez norbaitek hitzeman zituelako."
+  }
+ },
  "CK-REL-01": {
   "subject": "hf",
   "block": "C",
@@ -496,6 +1292,11 @@ const ESQUEMAS = {
      "t": "Zer egin behar dut?",
      "d": "Arrazoimenaren erabilera praktikoa: egitate moraletik abiatzen da.",
      "c": [
+      {
+       "rel": "honetatik abiatzen da",
+       "t": "Arrazoimenaren egitatea",
+       "d": "Betebeharraren kontzientzia berez ezartzen da: ez da aurreko ezertatik deduzitzen. Hari esker dakigu askeak garela."
+      },
       {
        "rel": "honekin erantzuten du",
        "t": "Inperatibo kategorikoa",
@@ -826,9 +1627,24 @@ const ESQUEMAS = {
      "t": "Iraultza proletarioa",
      "c": [
       {
+       "rel": "aurretik hau eskatzen du",
+       "t": "Klase-kontzientzia",
+       "d": "Langileek ikusten dute beren arazoa ez dela pertsonala, denena baizik."
+      },
+      {
+       "rel": "hemen antolatzen da",
+       "t": "Langile-alderdia",
+       "d": "Kontzientzia horri forma politikoa ematen dio, boterea konkistatzeko."
+      },
+      {
+       "rel": "hemendik igarotzen da",
+       "t": "Proletalgoaren diktadura",
+       "d": "Trantsizio-aldia: fabrikak, lurra eta kapitala guztienak izatera igarotzen dira."
+      },
+      {
        "rel": "honetara darama",
        "t": "Klaserik gabeko gizartea",
-       "d": "Komunismoa: esplotazioaren eta alienazioaren amaiera."
+       "d": "Komunismoa: esplotazioaren eta alienazioaren amaiera. Menderatu beharreko klaserik gabe, Estatua iraungi egiten da."
       }
      ]
     }
@@ -838,6 +1654,11 @@ const ESQUEMAS = {
      "de": "Dialektika",
      "rel": "bihurtzen da",
      "a": "Klase-borroka"
+    },
+    {
+     "de": "Klase-borroka",
+     "rel": "hau esnatzen du:",
+     "a": "Klase-kontzientzia"
     },
     {
      "de": "Lan-balioa",
@@ -4519,9 +5340,19 @@ const ESQUEMAS = {
        "d": "Beti dago aukera: ez aukeratzea ere aukeraketa bat da."
       },
       {
+       "rel": "honela bizitzen da",
+       "t": "Larritasuna, babesgabetasuna eta etsipena",
+       "d": "Denen aurrean erantzuten dut, inork ez du nire ordez aukeratzen eta ez dago bermerik."
+      },
+      {
        "rel": "honekin ihes egiten da",
        "t": "Fede txarra",
        "d": "Norbera engainatzea: «horrelakoa naiz», «ez nuen aukerarik izan»."
+      },
+      {
+       "rel": "honekin onartzen da",
+       "t": "Konpromisoa",
+       "d": "Besteen aurreko erantzukizuna, eta jardutean sortzen diren balioak."
       }
      ]
     },
