@@ -4,7 +4,7 @@ const EJE_CRONOLOGICO = {
  "title": "Filosofiaren Historia",
  "sub": "Aldiak, gertakariak eta egileak",
  "txt": {
-  "filtro": "Ikasturteko ardatza",
+  "filtro": "Ardatz orokorra",
   "siglos": "Mendeak",
   "evento": "Aldia irekitzen duen gertakaria",
   "reps": "Ordezkariak",

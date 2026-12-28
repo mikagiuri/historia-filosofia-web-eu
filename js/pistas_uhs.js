@@ -1001,7 +1001,7 @@ const PISTAS = [
   "unidad": "hf-fe-razon",
   "materia": "Filosofia · Agustin Hiponakoa",
   "titulo": "Jainkoa ona bada, nondik dator gaizkia?",
-  "lede": "Agustinek bizitzaren erdia inguru bere baitan eraman zuen galdera da, eta ikasgaiko galdetuenetako bat. Eskatu behar dituzun pistak bakarrik.",
+  "lede": "Agustinek bizitzaren erdia inguru bere baitan eraman zuen galdera da, eta USaPeko gai-zerrendako galdetuenetako bat. Eskatu behar dituzun pistak bakarrik.",
   "ciclos": [
    {
     "fase": "1. fasea · Berreskuratzea",

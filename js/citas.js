@@ -843,7 +843,7 @@ const CITAS = [
   "id": "jaspers",
   "img": "media/retratos/citas/jaspers.jpg",
   "sen": "Jaspersek dio filosofia ez dela jakintza amaitu bat, bide bat baizik: funtsezkoa galdetzen jarraitzea da, erantzun bakoitzak galdera berriak irekitzen baititu.",
-  "uso": "Filosofia zer den aurkezteko ikasturtearen hasieran, edo filosofiaren eta zientziaren arteko aldeari buruzko disertazio batean."
+  "uso": "Filosofia zer den aurkezteko, edo filosofiaren eta zientziaren arteko aldeari buruzko disertazio batean."
  },
  {
   "c": "Filosofoek mundua modu askotan interpretatu besterik ez dute egin; kontua, ordea, mundua eraldatzea da.",

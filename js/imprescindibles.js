@@ -1073,7 +1073,7 @@ const IMPRESCINDIBLES = {
  "temasHf": {
   "1": [
    3,
-   "Dekretuko jakintza, izartxorik gabe: ikasturtearen abiapuntua"
+   "Dekretuko jakintza, izartxorik gabe"
   ],
   "2": [
    3,

@@ -19,7 +19,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "Webguneak toki bakarrean biltzen du klasean lantzen dugun guztia: gai bakoitzaren teoria, laburpenak, errepasatzeko txartelak, galdetegiak, ariketak, jokoak eta azterketetarako behar den guztia."
+   "x": "Webguneak toki bakarrean biltzen du filosofia ikasteko materiala: gai bakoitzaren teoria, laburpenak, errepasatzeko txartelak, galdetegiak, ariketak eta jokoak."
   },
   {
    "type": "p",
@@ -253,7 +253,7 @@ const GUIA = {
     },
     {
      "nombre": "Pistak",
-     "texto": "Gai-zerrendako galdera giltzarriak zuk zeuk erantzuteko, banan-banan agertzen diren pistekin, lausoenetik erantzuna ia ematen dizunera arte.",
+     "texto": "Galdera giltzarriak zuk zeuk erantzuteko, banan-banan agertzen diren pistekin, lausoenetik erantzuna ia ematen dizunera arte.",
      "view": "pistas"
     },
     {
@@ -362,7 +362,7 @@ const GUIA = {
     },
     {
      "nombre": "Irakurgaiak",
-     "texto": "Egile klasiko eta gaurkoen testu laburrak, gai bakoitzeko bat edo bi, klasean irakurtzeko eta disertazioa prestatzeko.",
+     "texto": "Egile klasiko eta gaurkoen testu laburrak, gai bakoitzeko bat edo bi, irakurtzeko eta disertazioa prestatzeko.",
      "view": "lecturas"
     }
    ]
@@ -392,7 +392,7 @@ const GUIA = {
     },
     {
      "nombre": "Biografiak",
-     "texto": "Teorian agertzen diren pentsalarien biografiak: nor izan ziren, zer pentsatu zuten eta zein gaitan ikasten ditugun. Goian, Jazarriak (pentsatzeko moduak bizia, askatasuna edo aberria kostatu zitzaien filosofo eta zientzialariak) eta Komunitateak (pentsalarien eskolak eta taldeak) botoiak.",
+     "texto": "Teorian agertzen diren pentsalarien biografiak: nor izan ziren, zer pentsatu zuten eta zein gaitan agertzen diren. Goian, Jazarriak (pentsatzeko moduak bizia, askatasuna edo aberria kostatu zitzaien filosofo eta zientzialariak) eta Komunitateak (pentsalarien eskolak eta taldeak) botoiak.",
      "view": "biografias"
     },
     {
@@ -596,11 +596,11 @@ const GUIA = {
     },
     {
      "nombre": "Webguneak klaseak edo liburua ordezten ditu?",
-     "texto": "Ez. Klasean lantzen duguna ikasteko eta errepasatzeko laguntza bat da."
+     "texto": "Ez. Ikasteko eta errepasatzeko laguntza bat da."
     },
     {
      "nombre": "Akats bat aurkitu dut",
-     "texto": "Esaiozu zure irakasleari: webgunea zuzendu eta hazi egiten da ikasturte osoan."
+     "texto": "Esaiozu zure irakasleari: webgunea etengabe zuzentzen eta hazten da."
     }
    ]
   }

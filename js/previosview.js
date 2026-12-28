@@ -2,7 +2,7 @@
 /* ===== Conocimientos previos (01-11, sesión 110; MUESTRA, solo web local) ===== depende de: previos.js (PREVIOS), theory.js
    Un cuestionario corto por puente sobre lo que el alumnado debería traer del curso anterior. Se abre en una ventana
    superpuesta (<dialog>), así que no desplaza el contenido del tema (regla 4.1 de docs/35). Dos puertas:
-   la caja del puente («Lo volverás a ver en 2.º» / «Ya lo viste en 1.º», itinerario.js) y el índice del tema de destino
+   la caja del puente («En Historia de la Filosofía de 2.º» / «En Filosofía de 1.º», itinerario.js) y el índice del tema de destino
    (theoryview.js). Dos modos: «En clase» (sin pistas, letra grande para proyectar) y «Por mi cuenta» (con pistas
    graduadas y remisión al apartado del curso anterior). El resultado se guarda en este navegador (aula-previos-<clave>). */
 (function(){
@@ -10,13 +10,13 @@
   /* textos de interfaz: cadenas enteras (así los traduce web_i18n/ui/<lang>.json) */
   const TX = {
     titulo: "Aurretiko ezagutzak", boton: "Zer gogoratzen duzu? Aurretiko galdetegia",
-    toc1: "Hasi aurretik: zer gogoratzen duzu 1. Batxilergotik?", toc4: "Hasi aurretik: zer gogoratzen duzu DBH 4tik?",
-    elige: "Aurreko ikasturteko gai bakoitzeko galdetegi bat dago, honekin lotzen dena. Aukeratu bat edo egin denak batera.",
+    toc1: "Hasi aurretik: zer gogoratzen duzu?", toc4: "Hasi aurretik: zer gogoratzen duzu?",
+    elige: "Honekin lotzen den gai bakoitzeko galdetegi bat dago. Aukeratu bat edo egin denak batera.",
     todos: "Denak batera", modo: "Nola egingo duzue?",
     grupo: "Gelan, taldeka", grupoD: "Pistarik gabe eta letra handiz, proiektatzeko. Denon artean erantzuten da eta berehala zuzentzen da.",
-    solo: "Nire kabuz, pistekin", soloD: "Galdera bakoitzak pistak ditu banan-banan, eta non ikusi zenuen esaten dizu. Eskatu behar dituzunak soilik.",
+    solo: "Nire kabuz, pistekin", soloD: "Galdera bakoitzak pistak ditu banan-banan, eta zein ataletan azaltzen den esaten dizu. Eskatu behar dituzunak soilik.",
     preg: "Galdera {n} / {t}", pista: "Pista bat behar dut", otra: "Beste pista bat", pistaN: "{n}. pista",
-    donde: "Non ikusi nuen?", lovi: "Non ikusi zenuen:", noEs: "Ez da hori. Eskatu pista bat edo saiatu berriro.",
+    donde: "Non azaltzen da?", lovi: "Non azaltzen den:", noEs: "Ez da hori. Eskatu pista bat edo saiatu berriro.",
     mostrar: "Erakutsi erantzuna", sig: "Hurrengoa", fin: "Ikusi emaitza", cerrar: "Itxi",
     repetir: "Hasi berriro", otroModo: "Aldatu modua",
     resSolo: "{p} / {m} puntu", resGrupo: "{p} / {t} lehenengoan asmatuta",
