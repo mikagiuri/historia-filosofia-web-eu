@@ -574,7 +574,7 @@ const LUGARES = {
     "fechas": "1596",
     "lon": 0.7,
     "lat": 46.972,
-    "t": "1596ko martxoaren 31n jaio zen, noblezia txikiko familia batean: aita Bretainiako Parlamentuko kontseilaria zen. Ama hurrengo urtean hil zen, eta amonak hazi zuen. Herriak Descartes du izena gaur egun, haren omenez."
+    "t": "1596ko martxoaren 31n jaio zen, behe-nobleziako familia batean: aita Bretainiako Parlamentuko kontseilaria zen. Ama hurrengo urtean hil zen, eta amonak hazi zuen. Herriak Descartes du izena gaur egun, haren omenez."
    },
    {
     "lugar": "La Flèche",
@@ -635,6 +635,404 @@ const LUGARES = {
     "lon": 18.069,
     "lat": 59.329,
     "t": "1649ko urrian iritsi zen, Suediako Kristina erreginak gonbidatuta; erreginak goizeko bostetan hartu nahi zituen filosofia-eskolak, negu betean. Hilabete gutxiren buruan pneumoniak jo zuen, eta 1650eko otsailaren 11n hil zen. Haren gorpuzkiak Parisera eraman zituzten urte batzuk geroago."
+   }
+  ]
+ },
+ "hume": {
+  "titulo": "Humeren lekuak",
+  "intro": "Hume Edinburgon jaio eta hil zen, baina urte erabakigarriak kanpoan igaro zituen: bere lehen lana Frantziako herri batean idatzi zuen, Londresen argitaratu zuen eta, ospetsu zela, diplomazialari izan zen Parisen; hango saloiek ospetsu bat bezala hartu zuten. Bidaia batetik bestera, beti itzultzen zen Eskoziara.",
+  "nota": "Marrak bidaiaren ordenari jarraitzen dio eta asko sinplifikatzen du. Ninewellsen, Ingalaterrako mugatik gertu zegoen familiaren etxaldean, igaro zituen denboraldi luzeak Edinburgorekin batera doaz hemen. Besteak beste, falta dira Reimsen igaro zuen urtea (1734-1735), Londresetik gertu markes gazte baten tutore izan zen urtea (1745-1746) eta St. Clair jeneralaren idazkari gisa Bretainiako kostaldera egin zuen espedizio militarra (1746). 1748an, Turinerako bidean, misio diplomatikoa Hagatik eta Vienatik ere igaro zen.",
+  "notaFronteras": "Mugak 1760 ingurukoak dira, Zazpi Urteko Gerraren erdian. Ingalaterrak eta Eskoziak erresuma bakarra osatzen zuten 1707tik, Britainia Handia, eta Irlandak errege bera zuen. Alemania eta Italia ez ziren estatu gisa existitzen: Germaniar Erromatar Inperio Santuak (hemen kolore bakarrean) ehunka printzerri biltzen zituen, horien artean Prusia eta Austria, eta Turin Sardiniako erresumaren hiriburua zen, Savoiako etxearena. Hegoaldeko Herbehereak, gaurko Belgika, Austriarenak ziren.",
+  "marco": [
+   -7.2,
+   44.2,
+   10.6,
+   57
+  ],
+  "fronteras": 1760,
+  "ruta": [
+   1,
+   2,
+   3,
+   4,
+   1,
+   5,
+   1,
+   6,
+   4,
+   1
+  ],
+  "curvas": {
+   "1>6": -0.3
+  },
+  "rotulos": [
+   {
+    "t": "Britainia Handiko Erresuma",
+    "tipo": "pais",
+    "lon": -1.3,
+    "lat": 53,
+    "partir": true
+   },
+   {
+    "t": "Irlanda",
+    "tipo": "menor",
+    "lon": -6.75,
+    "lat": 53.55
+   },
+   {
+    "t": "Frantziako Erresuma",
+    "tipo": "pais",
+    "lon": 2.6,
+    "lat": 46.6,
+    "partir": true
+   },
+   {
+    "t": "Probintzia Batuak",
+    "tipo": "menor",
+    "lon": 5.6,
+    "lat": 52.3,
+    "partir": true
+   },
+   {
+    "t": "Austriar Herbehereak",
+    "tipo": "menor",
+    "lon": 4.6,
+    "lat": 50.55,
+    "partir": true
+   },
+   {
+    "t": "Germaniar Erromatar Inperio Santua",
+    "tipo": "pais",
+    "lon": 7.5,
+    "lat": 49.3,
+    "partir": true
+   },
+   {
+    "t": "Suitzako Konfederazioa",
+    "tipo": "menor",
+    "lon": 8.2,
+    "lat": 46.85,
+    "partir": true
+   },
+   {
+    "t": "Sardiniako Erresuma",
+    "tipo": "menor",
+    "lon": 7.3,
+    "lat": 44.55
+   },
+   {
+    "t": "Danimarka",
+    "tipo": "menor",
+    "lon": 9.3,
+    "lat": 56.2
+   },
+   {
+    "t": "Ipar itsasoa",
+    "tipo": "mar",
+    "lon": 3,
+    "lat": 55.3
+   },
+   {
+    "t": "Irlandako itsasoa",
+    "tipo": "mar",
+    "lon": -4.85,
+    "lat": 53.85,
+    "partir": true
+   },
+   {
+    "t": "Mantxako kanala",
+    "tipo": "mar",
+    "lon": -2.5,
+    "lat": 50,
+    "partir": true
+   },
+   {
+    "t": "Bizkaiko golkoa",
+    "tipo": "mar",
+    "lon": -4.5,
+    "lat": 45.6,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Edinburgo",
+    "fechas": "1711-1734, 1751-1763 eta 1769-1776",
+    "lon": -3.188,
+    "lat": 55.953,
+    "t": "1711ko apirilaren 26an jaio zen (gaurko egutegiaren arabera, maiatzaren 7an), Eskoziako behe-nobleziako familia batean, eta Ninewellsen hazi zen, familiaren etxaldean. Oso gazte sartu zen unibertsitatean, eta karrera amaitu gabe utzi zuen. Bere ideia erlijiosoek Edinburgoko katedra (1745) eta Glasgowkoa (1752) itxi zizkioten. 1752tik 1757ra Abokatuen Fakultateko liburuzaina izan zen, eta <em>Ingalaterraren historia</em> idatzi zuen (1754-1762). Bere azken urteak hemen bizi izan zituen, Hiri Berrian, eta 1776ko abuztuaren 25ean hil zen."
+   },
+   {
+    "lugar": "Bristol",
+    "fechas": "1734",
+    "lon": -2.588,
+    "lat": 51.454,
+    "t": "Bakarrik ikasten eman zituen urte batzuen ondoren, guztiz ahituta, merkataritzan saiatu zen: azukre-merkatari baten etxean sartu zen langile. Hilabete batzuk iraun zuen, eta Frantziara joatea erabaki zuen, bizimodua merkea baitzen han, filosofiari bakarrik emateko."
+   },
+   {
+    "lugar": "La Flèche",
+    "fechas": "1735-1737",
+    "lon": -0.075,
+    "lat": 47.699,
+    "t": "Reimsen urtebete igaro ondoren, Anjouko herri honetan kokatu zen, Descartesek ikasi zuen jesuiten ikastetxearen ondoan, eta aitekin eztabaidatzen zuen haien liburutegian. Hemen idatzi zuen <em>Giza naturari buruzko tratatuaren</em> zatirik handiena, hogeita sei urte bete aurretik."
+   },
+   {
+    "lugar": "Londres",
+    "fechas": "1737-1739 eta 1766-1769",
+    "lon": -0.128,
+    "lat": 51.507,
+    "t": "<em>Tratatuarentzat</em> argitaratzaile bila ibili zen; egilearen izenik gabe argitaratu zen 1739an (azken liburua, 1740an). Berak dioenez, «inprentatik hilda jaio zen»: ia ez zuen irakurlerik izan. 1766an Paristik itzuli zen Rousseaurekin, eta hark laster hautsi zuen harekin, bere aurka konspiratzea leporatuta; 1767-1768an Britainiako Gobernuko estatu-idazkariorde izan zen."
+   },
+   {
+    "lugar": "Turin",
+    "fechas": "1748",
+    "lon": 7.687,
+    "lat": 45.07,
+    "t": "St. Clair jeneralaren idazkari gisa, Vienako eta Turingo gorteetara egindako misio diplomatiko eta militar batean joan zen, ofizial-uniformea jantzita. Kanpoan zegoela, <em>Tratatuaren</em> lehen zatia berregiten duen lana argitaratu zen Londresen: 1758tik aurrera <em>Giza adimenari buruzko ikerketa</em> deitzen dena."
+   },
+   {
+    "lugar": "Paris",
+    "fechas": "1763-1766",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "Britainiako enbaxadorearen, Hertford lordaren, idazkari gisa iritsi zen, eta 1765ean hilabete batzuz enbaxadaren buru geratu zen. Saloiek ospetsu bat bezala hartu zuten, «le bon David», eta Diderot, D'Alembert eta d'Holbach baroia ezagutu zituen. Itzultzean, 1766ko urtarrilean, Ingalaterrara eraman zuen Rousseau, Frantzian eta Suitzan jazarria."
+   }
+  ]
+ },
+ "rousseau": {
+  "titulo": "Rousseauren lekuak",
+  "intro": "Rousseauk «Genevako hiritarra» sinatzen zuen, baina hamabost urterekin utzi zuen bere hiria eta ia beti alde batetik bestera bizi izan zen. Savoiak, Parisek eta Veneziak hezi zuten; 1762an bere liburuak kondenatu zituztenean, iheslari bihurtu zen, eta Suitzatik Ingalaterrara joan zen, izen faltsu batekin Frantziara itzuli aurretik.",
+  "nota": "Marrak bidaiaren ordenari jarraitzen dio eta asko sinplifikatzen du. 1730etik 1731ra noraezean ibili zen Suitzan eta Frantzian barrena; 1740-1741ean tutore izan zen Lyonen, eta 1767tik 1770era, Frantziara itzulita eta Renou izen faltsuarekin, Tryen bizi izan zen, Gisorsetik gertu, eta Dofinerrian; han ezkondu zen Thérèserekin, 1768an.",
+  "notaFronteras": "Mugak 1760 ingurukoak dira. Geneva errepublika independente txiki bat zen, Suitzako kantonamenduen aliatua, eta Neuchâtel, Prusiako erregearen printzerria, suitzarren aliatua hura ere. Savoiak, Annecy eta Chambéryrekin, eta Piemontek, Turinekin, Sardiniako uhartearekin batera izen bereko erresuma osatzen zuten. Italia eta Alemania ez ziren estatu gisa existitzen: Venezia errepublika bat zen, Milan Austriarena zen, eta Inperio Santuak (hemen kolore bakarrean) ehunka printzerri biltzen zituen.",
+  "marco": [
+   -5.7,
+   44.5,
+   13.7,
+   53.7
+  ],
+  "fronteras": 1760,
+  "agrupar": true,
+  "detalle": [
+   {
+    "marco": [
+     2,
+     48.62,
+     2.98,
+     49.347
+    ],
+    "en": [
+     0.02,
+     0
+    ],
+    "debajo": true,
+    "ancho": 0.5
+   },
+   {
+    "marco": [
+     5.45,
+     44.93,
+     7.95,
+     47.23
+    ],
+    "en": [
+     0.55,
+     0
+    ],
+    "debajo": true,
+    "ancho": 0.43,
+    "lagos": true
+   }
+  ],
+  "ruta": [
+   1,
+   2,
+   3,
+   2,
+   4,
+   5,
+   6,
+   5,
+   1,
+   5,
+   7,
+   8,
+   9,
+   10,
+   5,
+   11
+  ],
+  "curvas": {
+   "5>6": 0,
+   "6>5": 0.15,
+   "4>5": 0.06,
+   "1>5": 0.06,
+   "10>5": 0.02
+  },
+  "rotulos": [
+   {
+    "t": "Britainia Handiko Erresuma",
+    "tipo": "pais",
+    "lon": -3.3,
+    "lat": 51.5,
+    "partir": true
+   },
+   {
+    "t": "Frantziako Erresuma",
+    "tipo": "pais",
+    "lon": 3,
+    "lat": 45.2,
+    "partir": true
+   },
+   {
+    "t": "Probintzia Batuak",
+    "tipo": "menor",
+    "lon": 5.7,
+    "lat": 52.4,
+    "partir": true
+   },
+   {
+    "t": "Austriar Herbehereak",
+    "tipo": "menor",
+    "lon": 4.6,
+    "lat": 50.6,
+    "partir": true
+   },
+   {
+    "t": "Germaniar Erromatar Inperio Santua",
+    "tipo": "pais",
+    "lon": 10.4,
+    "lat": 50,
+    "partir": true
+   },
+   {
+    "t": "Suitzako Konfederazioa",
+    "tipo": "menor",
+    "lon": 7.2,
+    "lat": 46.62,
+    "partir": true,
+    "det": 2
+   },
+   {
+    "t": "Sardiniako Erresuma",
+    "tipo": "menor",
+    "lon": 7.2,
+    "lat": 45.75,
+    "partir": true,
+    "det": 2
+   },
+   {
+    "t": "Milan",
+    "tipo": "menor",
+    "lon": 9.25,
+    "lat": 45.45
+   },
+   {
+    "t": "Veneziako Errepublika",
+    "tipo": "menor",
+    "lon": 10.75,
+    "lat": 44.98,
+    "partir": true
+   },
+   {
+    "t": "Ipar itsasoa",
+    "tipo": "mar",
+    "lon": 3.4,
+    "lat": 53.4
+   },
+   {
+    "t": "Mantxako kanala",
+    "tipo": "mar",
+    "lon": -1.8,
+    "lat": 50.1,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Geneva",
+    "det": 2,
+    "fechas": "1712-1728 eta 1754",
+    "lon": 6.146,
+    "lat": 46.204,
+    "t": "1712ko ekainaren 28an jaio zen, erlojugile baten semea; bere ama egun gutxira hil zen. Aitak eleberriekin eta Plutarkorekin irakatsi zion irakurtzen, eta aitak liskar baten ondoren hiritik ihes egin behar izan zuenean, umea Bossey herriko artzain protestante baten ardurapean geratu zen. Grabatzaile-ikastuna izan zen harik eta, hamabost urterekin, ibilaldi batetik itzultzean hiriko ateak itxita aurkitu eta ez itzultzea erabaki zuen arte. 1754an itzuli zen, eta fede kalbinista eta Genevako hiritar izaera berreskuratu zituen."
+   },
+   {
+    "lugar": "Annecy",
+    "det": 2,
+    "fechas": "1728-1730",
+    "lon": 6.129,
+    "lat": 45.899,
+    "t": "Apaiz batek Françoise-Louise de Warensen etxera bidali zuen; katolizismora bihurtutako dama bat zen, gazte protestanteak hartzen zituena. Haren babeslea izango zen eta, urte batzuk geroago, haren maitalea; berak «ama» deitzen zion. Harekin bizi izan zen, joan-etorrien artean, 1730 arte."
+   },
+   {
+    "lugar": "Turin",
+    "det": 2,
+    "fechas": "1728-1729",
+    "lon": 7.687,
+    "lat": 45.07,
+    "t": "Madame de Warensek katekumenoen ospitalera bidali zuen, eta han kalbinismoari uko egin eta katoliko egin zen. Gero etxe nobleetan morroi gisa aritu zen. <em>Aitorpenetan</em> kontatzen du zinta bat lapurtu zuela eta lapurreta neskame errugabe bati leporatu ziola: betiko geratu zitzaion damua."
+   },
+   {
+    "lugar": "Chambéry (Les Charmettes)",
+    "det": 2,
+    "fechas": "1731-1740",
+    "lon": 5.928,
+    "lat": 45.556,
+    "t": "Madame de Warensengana itzuli zen, hura Chambéryn bizi baitzen ordurako, Savoiako hiriburuan. Les Charmettesen, hiriaren kanpoaldeko landetxe batean, 1735etik edo 1736tik aurrera bizi izan zen; han igaro zituen bere bizitzako zoriontsuenak deitu zien urteak, eta bere kabuz hezi zen, filosofia, zientziak eta musika irakurriz."
+   },
+   {
+    "lugar": "Paris",
+    "fechas": "1742-1743, 1744-1756 eta 1770-1778",
+    "lon": 2.352,
+    "lat": 48.857,
+    "det": true,
+    "t": "Musika idazteko sistema berri batekin iritsi zen, eta Zientzien Akademiak ez zuen onartu. Partiturak kopiatuz bizi zen, Thérèse Levasseur ezagutu zuen, hil arte bere bikotekidea izango zena (izan zituzten bost seme-alabak umezurztegian utzi zituen), eta Diderotren zirkuluan sartu zen: <em>Entziklopediarako</em>, musikari buruzko artikuluak idatzi zituen. <em>Zientziei eta arteei buruzko diskurtsoarekin</em> (1750) egin zen ospetsu, eta <em>Gizakien arteko desberdintasunaren jatorriari buruzko diskurtsoa</em> argitaratu zuen (1755). 1770ean itzuli zen, eta bere azken urteak musika kopiatzen eta <em>Ibiltari bakartiaren ametsak</em> idazten igaro zituen."
+   },
+   {
+    "lugar": "Venezia",
+    "fechas": "1743-1744",
+    "lon": 12.338,
+    "lat": 45.434,
+    "t": "Frantziako enbaxadorearen, Montaiguko kondearen, idazkari gisa lan egin zuen. Italiako musika ezagutu zuen, eta frantziarraren aurrean defendatuko zuen. Ordaintzen ez zion enbaxadorearekin urtebetez liskarrean ibili ondoren, alde egin zuen. Hemen, <em>Aitorpenen</em> arabera, erakunde politikoei buruzko lan handi bat bururatu zitzaion, eta hartatik sortuko zen <em>Gizarte-kontratua</em>."
+   },
+   {
+    "lugar": "Montmorency",
+    "fechas": "1756-1762",
+    "lon": 2.322,
+    "lat": 48.989,
+    "det": true,
+    "t": "Madame d'Épinayk etxetxo bat utzi zion basoan, Ermitage; harekin eta Diderotekin hautsi ondoren, herrian kokatu zen. Bere urterik emankorrenak dira: <em>Julia, edo Eloisa berria</em> (1761), <em>Gizarte-kontratua</em> eta <em>Emilio</em> (1762). Pariseko Parlamentuak <em>Emilio</em> kondenatu zuen, liburuko ideia erlijiosoengatik, eta Rousseau atxilotzeko agindua eman zuen: 1762ko ekainaren 9an Suitzara ihes egin zuen."
+   },
+   {
+    "lugar": "Môtiers",
+    "det": 2,
+    "fechas": "1762-1765",
+    "lon": 6.611,
+    "lat": 46.911,
+    "t": "Genevak ere kondenatu zituen bere liburuak, eta Bernak bere lurraldetik bota zuen. Neuchâteleko printzerriko herri honetan babestu zen; printzerriko subiranoa Prusiako erregea zen, Frederiko II.a. <em>Menditik idatzitako gutunak</em> (1764) idatzi zituen Genevako agintarien aurka. 1765eko irailean, haren aurkako sermoi baten ondoren, auzokoek harrika eraso zioten etxeari gauez."
+   },
+   {
+    "lugar": "San Pedro uhartea",
+    "det": 2,
+    "fechas": "1765",
+    "lon": 7.181,
+    "lat": 47.083,
+    "t": "Sei aste igaro zituen Biel lakuko uharte honetan, orduan Bernakoa: <em>Ametsen</em> bosgarrenaren arabera, bere bizitzako egunik zoriontsuenak, landareak bilduz eta txalupan noraezean ibiliz. Bernak urrian bota zuen."
+   },
+   {
+    "lugar": "Wootton",
+    "fechas": "1766-1767",
+    "lon": -1.835,
+    "lat": 52.998,
+    "t": "Humek Ingalaterrara ekarri zuen 1766ko urtarrilean eta erregearen pentsio bat lortu zion. Staffordshireko landetxe batean kokatu zen, Wootton Hallen, eta <em>Aitorpenak</em> hasi zituen. Hume eta haren lagunak bere aurka konspiratzen ari zirela sinetsita, publikoki hautsi zuen harekin, eta 1767ko maiatzean Frantziara itzuli zen."
+   },
+   {
+    "lugar": "Ermenonville",
+    "fechas": "1778",
+    "lon": 2.695,
+    "lat": 49.126,
+    "det": true,
+    "t": "1778ko maiatzean Girardingo markesaren gonbita onartu zuen, Ermenonvilleko bere parkera joateko, Parisetik iparraldera. Han hil zen uztailaren 2an, eta Makalen uhartean lurperatu zuten, aintziraren erdian. 1794an, Iraultzak Pariseko Panteoira eraman zituen haren gorpuzkiak."
    }
   ]
  },

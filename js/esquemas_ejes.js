@@ -186,7 +186,7 @@ const EA_EJES = {
      "Descartes, Malebranche, Spinoza, Leibniz, Hobbes eta La Mettrie; baita d'Holbach eta, enpirismotik, Locke ere.",
      "Hiru substantzia (Descartes); Jainkoa kausa bakarra (Malebranche); substantzia bakarra, Deus sive Natura (Spinoza); monadak harmonia aurrez ezarrian (Leibniz); materia baino ez (materialismoa).",
      "Zenbat errealitate mota behar ditugu esperientzia azaltzeko? Spinozak Etika metodo geometrikoz idazten du; Locke: tabula rasa, ideia guztiak esperientziatik datoz.",
-     "Espiritua eta askatasuna ala materia eta beharrizana? Arima librea eta hilezkorra (Descartes); askatasuna beharrezkotasuna ulertzea da (Spinoza); gizaki-makina eta determinismoa: askatasuna ilusioa da.",
+     "Espiritua eta askatasuna ala materia eta beharrezkotasuna? Arima librea eta hilezkorra (Descartes); askatasuna beharrezkotasuna ulertzea da (Spinoza); gizaki-makina (La Mettrie); determinismoa: askatasuna ilusioa da (d'Holbach).",
      "Askatasunik ez badago, zentzurik al dute erantzukizunak eta justiziak? Garun-tumore batengatik jokatu duenak kartzelara joan behar du ala ospitalera?",
      "Zientzia berriak natura hedaduraz, mugimenduaz eta lege mekanikoez azaltzen du; materialismoa harekin bat dator, baina nekez azaltzen du kontzientzia.",
      "Adimen-gorputz arazoa gaur arte iristen da: neurozientzia, funtzionalismoa (Putnam, Fodor), Turingen proba eta Searleren txinatar gela."

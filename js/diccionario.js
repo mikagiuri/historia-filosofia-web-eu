@@ -5912,6 +5912,165 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Determinatio",
+  "id": "g-determinatio",
+  "et": "Latinezko *determinare*: «mugak finkatu».",
+  "area": "Metodoa",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "Erdi Aroko filosofia",
+  "def": "Erdi Aroko maisuak eztabaida bat ixteko ematen duen erantzuna: auzia ebazten du eta objekzio bakoitzari erantzuten dio."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ante rem / In re / Post rem",
+  "id": "g-ante-rem",
+  "et": "Latinezko *res*, «gauza»: «gauzaren aurretik», «gauzan» eta «gauzaren ondoren».",
+  "area": "Metafisika",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "Erdi Aroko filosofia",
+  "def": "Unibertsala kokatzeko hiru moduak: Jainkoaren adimenean (*ante rem*), banako bakoitzean (*in re*) edo gure adimenean, kontzeptu gisa (*post rem*).",
+  "biografia": [
+   "tomas",
+   "ockham"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Induljentzia",
+  "id": "g-indulgencia",
+  "et": "Latinezko *indulgentia*: «onginahia, barkamena».",
+  "area": "Erlijioa",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Errenazimentua eta zientzia",
+  "def": "Eliza katolikoan, aitortzan jada barkatutako bekatu bati dagokion zigorra kentzea. Haren salmentak Luteroren 95 tesiak eragin zituen.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Eskumikua",
+  "id": "g-excomunion",
+  "et": "Latinezko *ex*, «kanpo», eta *communio*, «komunitatea».",
+  "area": "Erlijioa",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Errenazimentua eta zientzia",
+  "def": "Elizak norbait fededunen komunitatetik kanporatzeko ezartzen duen zigorra.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Sola fide / Sola gratia / Sola scriptura",
+  "id": "g-solas",
+  "et": "Latinez: «fedeaz bakarrik», «graziaz bakarrik» eta «Eskrituraz bakarrik».",
+  "area": "Erlijioa",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Errenazimentua eta zientzia",
+  "def": "Luteroren doktrina laburbiltzen duten hiru formulak: fedeak salbatzen du, ez obrek; salbazioa Jainkoaren oparia da; eta azken autoritatea Biblia da.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Geozentrismoa",
+  "id": "g-geocentrismo",
+  "et": "Grezierazko γῆ (*gê*), «lurra», eta κέντρον (*kéntron*), «zentroa».",
+  "area": "Epistemologia",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Errenazimentua eta zientzia",
+  "def": "Lurra geldirik erdigunean jarri eta astroak haren inguruan birarazten dituen kosmosaren eredua. Aristotelesek eta Ptolomeok defendatu zuten.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Korporeismoa",
+  "id": "g-corporeismo",
+  "et": "Latinezko *corpus, corporis*: «gorputza».",
+  "area": "Metafisika",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Eztabaida metafisiko modernoa",
+  "def": "Hobbesen tesia: existitzen den guztia gorputza da. Ez dago substantzia gorpuzgaberik.",
+  "biografia": [
+   "hobbes"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Konpatibilismoa",
+  "id": "g-compatibilismo",
+  "et": "Latinezko *compati*: «beste batekin sufritu» eta, hortik, «elkarrekin joan ahal izan».",
+  "area": "Metafisika",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Eztabaida metafisiko modernoa",
+  "def": "Askatasuna eta beharrezkotasuna batera joan daitezkeela defendatzen duen jarrera: kausak dituen ekintza bat askea da, kanpoko ezerk eragozten ez badu. Hobbesek eta, ondoren, Humek defendatzen dute.",
+  "biografia": [
+   "hobbes",
+   "hume"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Gizaki-makina",
+  "id": "g-hombre-maquina",
+  "et": "Frantsesezko *L'Homme machine* (1747) izenburuaren itzulpena.",
+  "area": "Antropologia",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Eztabaida metafisiko modernoa",
+  "def": "La Mettrieren tesia: gizakia makina konplexu bat da, eta arima deitzen duguna haren organoen funtzionamendua da.",
+  "biografia": [
+   "lamettrie"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Fatalismoa",
+  "id": "g-fatalismo",
+  "et": "Latinezko *fatum*: «esandakoa, patua».",
+  "area": "Metafisika",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "Eztabaida metafisiko modernoa",
+  "def": "Ezer beste era batera gertatu ezin dela dioen doktrina. D'Holbachengan kausa naturaletan oinarritzen da, ez idatzitako patu batean.",
+  "biografia": [
+   "holbach"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 2,
   "impg": 13,
   "t": "Behar erradikalak",

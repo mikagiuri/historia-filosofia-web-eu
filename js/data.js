@@ -12568,7 +12568,7 @@ const QUIZZES = {
     "fb": "Biak materialistak dira: pentsamendua ez da arima bereizi baten lana, materiarena baizik."
    },
    {
-    "q": "Nola bereizten dira dualismoa eta materialismoa askatasunari dagokionez?",
+    "q": "Nola bereizten dira Descartesen dualismoa eta d'Holbachen materialismoa askatasunari dagokionez?",
     "o": [
      "Dualismoarentzat ilusio bat da; materialismoarentzat, garunari dagokio",
      "Dualismoarentzat erreala da eta arimari dagokio; materialismoarentzat, ilusio bat",
@@ -12576,7 +12576,7 @@ const QUIZZES = {
      "Biek ukatzen dute, dena lege fisikoen mende dagoela onartzen baitute"
     ],
     "a": 1,
-    "fb": "Descartesek res cogitans-en kokatzen du askatasuna; materialismoak, determinismoa onartzean, ilusiotzat du."
+    "fb": "Descartesek res cogitans-en kokatzen du askatasuna; d'Holbachek, determinismoa onartzean, ilusiotzat du."
    },
    {
     "q": "Zer dute komunean Malebrancheren okasionalismoak eta Descartesen guruin pinealak?",

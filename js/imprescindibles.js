@@ -3,1193 +3,1193 @@ const IMPRESCINDIBLES = {
  "autores": {
   "platon": [
    5,
-   "USaPeko irakurgaia (Errepublika VII) eta A blokearen ardatza"
+   "USaPen sartzen da: Errepublikaren VII. liburua irakurtzen da."
   ],
   "descartes": [
    5,
-   "USaPeko irakurgaia (Diskurtsoa II-IV); 2026ko USaPeko ohiko deialdiko 1. ariketako testua"
+   "USaPen sartzen da: Metodoaren diskurtsoaren II., III. eta IV. zatiak irakurtzen dira."
   ],
   "kant": [
    5,
-   "USaPeko irakurgaia (Zer da Ilustrazioa?); Ilustrazioa eta autonomia, gehien ateratzen dena"
+   "USaPen sartzen da: «Zer da Ilustrazioa?» irakurtzen da."
   ],
   "nietzsche": [
    5,
-   "USaPeko irakurgaia (Ecce homo, «Zergatik naizen patu bat»)"
+   "USaPen sartzen da: Ecce homo liburuko kapitulu bat, «Zergatik naizen patu bat», irakurtzen da."
   ],
   "beauvoir": [
    5,
-   "USaPeko irakurgaia (Bigarren sexua, Ondorioa); 2026ko ezohiko deialdiko 1. ariketako testua"
+   "USaPen sartzen da: Bigarren sexua liburuaren ondorioa irakurtzen da."
   ],
   "protagoras": [
    4,
-   "Dekretuko 5*: «sofistak eta Sokrates»; 2026ko USaPeko 3. ariketa (sofistei egindako kritikak)"
+   "Sofistei egindako kritikak USaPen atera dira."
   ],
   "gorgias": [
    4,
-   "Sofistak (dekretuko 5*); 2026ko USaPeko 3. ariketa bera"
+   "Sofistei egindako kritikak USaPen atera dira."
   ],
   "socrates": [
    4,
-   "Dekretuko 5* eta 8*; intelektualismo morala (2026ko USaPeko disertazioa) eta sofistei egindako kritika (2026ko USaPeko 3. ariketa)"
+   "Intelektualismo morala eta sofistei egin zien kritika USaPen atera dira."
   ],
   "aspasia": [
    4,
-   "Dekretuan izenez aipatua (5*); 2026ko ezohiko deialdiak «emakumea Greziako eta Erdi Aroko kulturan» eskatu zuen"
+   "«Emakumea Greziako kulturan» gaia USaPen atera da."
   ],
   "diogenes": [
    4,
-   "P1: zinismoaren irudia (izartxodun eskola, 10*)"
+   "Zinismoaren figura ezagunena da, lau eskola helenistikoetako batena."
   ],
   "aristoteles": [
    4,
-   "Dekretuko 6*-9; Platonen ezinbesteko kontrapuntua 1.2 A ariketan"
+   "Platonen ezinbesteko kontrapuntua da."
   ],
   "pirron": [
    4,
-   "P1: eszeptizismoaren sortzailea (izartxodun eskola, 10*)"
+   "Eszeptizismoa sortu zuen, lau eskola helenistikoetako bat."
   ],
   "epicuro": [
    4,
-   "P1: epikureismoaren sortzailea (izartxodun eskola, 10*); zoriontasunari buruzko disertazioak"
+   "Epikureismoa sortu zuen, lau eskola helenistikoetako bat, eta zoriontasunari buruz idazten laguntzen du."
   ],
   "zenon": [
    4,
-   "P1: estoizismoaren sortzailea (izartxodun eskola, 10*)"
+   "Estoizismoa sortu zuen, lau eskola helenistikoetako bat."
   ],
   "agustin": [
    4,
-   "Dekretuko 11*; Jainkoaren hiria eta gaizkiaren arazoa, gehien galdetzen direnetakoak"
+   "Jainkoaren hiria eta gaizkiaren arazoa gehien galdetzen direnetakoak dira."
   ],
   "tomas": [
    4,
-   "Dekretuko 11*-12*; fedea eta arrazoia (2026ko ezohiko deialdiko 3. ariketa) eta bost bideak"
+   "Fedearen eta arrazoiaren arteko harremana USaPen atera da; bost bideak harenak dira."
   ],
   "ockham": [
    4,
-   "Dekretuan izenez aipatua (11*); fedearen eta arrazoiaren arteko bereizketa"
+   "Fedearen eta arrazoiaren arteko bereizketa ulertzeko beharrezkoa da."
   ],
   "hobbes": [
    4,
-   "Dekretuko 15 eta 16*: materialismoa eta kontratua"
+   "Materialismoa eta gizarte-kontratua ulertzeko beharrezkoa da."
   ],
   "locke": [
    4,
-   "Dekretuko 16*: kontratua eta eskubide naturalak; enpirismoa, Descartesekin alderatzeko"
+   "Gizarte-kontratua eta eskubide naturalak ulertzeko beharrezkoa da, eta enpirismoa Descartesekin alderatzeko ere bai."
   ],
   "hume": [
    4,
-   "Dekretuko 14*: Descartesen bikotea arrazionalismo-enpirismoan (2026ko ezohiko deialdiko 3. ariketa)"
+   "Descartesekin alderatzen da, eta alderaketa hori USaPen atera da."
   ],
   "rousseau": [
    4,
-   "Dekretuko 16*: borondate orokorra"
+   "Gizarte-kontratua eta borondate orokorra ulertzeko beharrezkoa da."
   ],
   "bentham": [
    4,
-   "Dekretuko 17* eta 20*: utilitarismoa"
+   "Utilitarismoa ulertzeko beharrezkoa da."
   ],
   "gouges": [
    4,
-   "Dekretuko 18*: lehen olatu feminista"
+   "Lehen olatu feministaren figuretako bat da."
   ],
   "wollstonecraft": [
    4,
-   "Dekretuko 18*: lehen olatu feminista; 2026ko USaPeko 3. ariketa, «pentsamendu feministaren ekarpenak»"
+   "Lehen olatu feministaren figuretako bat da; pentsamendu feminista USaPen atera da."
   ],
   "mill": [
    4,
-   "Dekretuko 17* eta 20*: utilitarismoa Kanten aurrean"
+   "Utilitarismoa Kanten etikarekin alderatzeko beharrezkoa da."
   ],
   "marx": [
    4,
-   "Dekretuko 21*-22*; alienazioa (USaP 2025), XIX. mendetik gehien galdetzen dena"
+   "XIX. mendeko gaien artean gehien galdetzen dena da; alienazioa USaPen atera da."
   ],
   "freud": [
    4,
-   "Dekretuko 21*: susmoaren maisuak"
+   "Hiru «susmoaren maisuetako» bat da, Marxekin eta Nietzscherekin batera."
   ],
   "ortega": [
    4,
-   "Dekretuko 25 (3) + P2: «proiektu irekia», 2026ko ezohiko deialdiko disertazioa"
+   "Gizakia proiektu irekia dela dioen ideia USaPen atera da."
   ],
   "horkheimer": [
    4,
-   "Dekretuko 22*: Frankfurteko Eskola"
+   "Frankfurteko Eskola ulertzeko beharrezkoa da."
   ],
   "adorno": [
    4,
-   "Dekretuko 22*: Frankfurteko Eskola"
+   "Frankfurteko Eskola ulertzeko beharrezkoa da."
   ],
   "zambrano": [
    4,
-   "Dekretuko 25, izartxo propioarekin (arrazoi poetikoa)"
+   "Arrazoi poetikoa ulertzeko beharrezkoa da."
   ],
   "sartre": [
    4,
-   "Dekretuko 25; Beauvoirrekin alderatzeko modu naturala; 2026ko ezohiko deialdiko disertazioa (proiektu irekia)"
+   "Beauvoirrekin alderatzen da, eta haren proiektu irekiaren ideia USaPen atera da."
   ],
   "arendt": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20): Hannah Arendt, USaP"
+   "USaPen sartzen da."
   ],
   "habermas": [
    4,
-   "Dekretuko 22-23*: Popperrekiko polemika eta modernitatearen erreforma"
+   "Modernitateari buruzko eztabaida eta Popperrekiko polemika ulertzeko beharrezkoa da."
   ],
   "tales": [
    3,
-   "Dekretuko 3-4; mitotik logoserako urratsa"
+   "Mitotik logoserako urratsa ulertzen laguntzen du."
   ],
   "anaximandro": [
    3,
-   "Presokratikoa: dekretuak «presokratikoak» aipatzen ditu (4); apeirona"
+   "Presokratikoa da; apeironaren ideia harena da."
   ],
   "anaximenes": [
    3,
-   "Presokratikoa (dekretuak aipatutako taldea, 4)"
+   "Presokratikoetako bat da, Greziako lehen filosofoetakoa."
   ],
   "pitagoras": [
    3,
-   "Dekretuko 4; matematika eta arima Platonengan"
+   "Matematika eta arima Platonengan ulertzen laguntzen du."
   ],
   "jenofanes": [
    3,
-   "Presokratikoa (aipatutako taldea, 3-4): erlijioaren kritika"
+   "Presokratikoa da, erlijioaren kritikagatik ezaguna."
   ],
   "heraclito": [
    3,
-   "Dekretuko 4; bilakaera, Platonen arazoaren beste erdia"
+   "Aldaketaren arazoa, Platonek jaso zuena, ulertzen laguntzen du."
   ],
   "parmenides": [
    3,
-   "Dekretuko 4 (presokratikoak); P1: izate aldaezina gabe ezin da Ideien teoria ulertu"
+   "Haren izate aldaezina gabe ezin da Platonen Ideien teoria ulertu."
   ],
   "anaxagoras": [
    3,
-   "Presokratikoa (aipatutako taldea, 4): nous"
+   "Presokratikoa da; nousaren ideia harena da."
   ],
   "empedocles": [
    3,
-   "Presokratikoa (aipatutako taldea, 4)"
+   "Presokratikoetako bat da, Greziako lehen filosofoetakoa."
   ],
   "zenon_elea": [
    3,
-   "Presokratikoa (aipatutako taldea, 4): paradoxak"
+   "Presokratikoa da, bere paradoxengatik ezaguna."
   ],
   "meliso": [
    3,
-   "Presokratiko eleatarra (aipatutako taldea, 4)"
+   "Presokratikoa da, Eleako eskolakoa."
   ],
   "leucipo": [
    3,
-   "Presokratikoa (aipatutako taldea, 4): atomismoa"
+   "Presokratikoa da; atomismoa harekin hasten da."
   ],
   "filolao": [
    3,
-   "Presokratiko pitagorikoa (aipatutako taldea, 4)"
+   "Presokratikoa da, eskola pitagorikokoa."
   ],
   "democrito": [
    3,
-   "Dekretuko 4; atomismoa, materialismo modernoaren erroa (15)"
+   "Haren atomismoa materialismo modernoaren erroa da."
   ],
   "antistenes": [
    3,
-   "Zinikoa (10*)"
+   "Zinismoa ulertzen laguntzen du."
   ],
   "arquitas": [
    3,
-   "Presokratiko pitagorikoa (aipatutako taldea, 4)"
+   "Presokratikoa da, eskola pitagorikokoa."
   ],
   "crates": [
    3,
-   "Zinikoa (10*)"
+   "Zinismoa ulertzen laguntzen du."
   ],
   "cleantes": [
    3,
-   "Estoikoa (10*)"
+   "Estoizismoa ulertzen laguntzen du."
   ],
   "timon": [
    3,
-   "Eszeptikoa (10*)"
+   "Eszeptizismoa ulertzen laguntzen du."
   ],
   "arcesilao": [
    3,
-   "Eszeptiko akademikoa (10*)"
+   "Eszeptizismoa ulertzen laguntzen du."
   ],
   "crisipo": [
    3,
-   "Estoikoa (10*)"
+   "Estoizismoa ulertzen laguntzen du."
   ],
   "carneades": [
    3,
-   "Eszeptiko akademikoa (10*)"
+   "Eszeptizismoa ulertzen laguntzen du."
   ],
   "seneca": [
    3,
-   "Dekretuko 10*: estoizismoa; zoriontasunari buruzko disertazioa"
+   "Estoizismoa ulertzen eta zoriontasunari buruz idazten laguntzen du."
   ],
   "epicteto": [
    3,
-   "Estoikoa (dekretuan izartxoa duen eskola, 10*)"
+   "Estoizismoa ulertzen laguntzen du."
   ],
   "marco_aurelio": [
    3,
-   "Estoikoa (10*)"
+   "Estoizismoa ulertzen laguntzen du."
   ],
   "hipatia": [
    3,
-   "Dekretuan izenez aipatua, 10. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "anselmo": [
    3,
-   "Dekretuko 11: Jainkoaren existentzia «autore desberdinengan»"
+   "Jainkoaren existentziari buruzko argudioak ulertzen laguntzen du."
   ],
   "hildegarda": [
    3,
-   "Dekretuan izenez aipatua, 11. puntuan; Erdi Aroko emakumea (2026ko ezohiko deialdia)"
+   "«Emakumea Erdi Aroko kulturan» gaia USaPen atera da."
   ],
   "averroes": [
    3,
-   "Dekretuko 12*: fedea eta arrazoia (egia bikoitza)"
+   "Fedearen eta arrazoiaren arteko eztabaida ulertzen laguntzen du."
   ],
   "maquiavelo": [
    3,
-   "Dekretuan izenez aipatua (16*)"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "copernico": [
    3,
-   "Dekretuko 13*: iraultza zientifikoa"
+   "Iraultza zientifikoa ulertzen laguntzen du."
   ],
   "lutero": [
    3,
-   "Dekretuko 13*: protestantismoa"
+   "Protestantismoa ulertzen laguntzen du."
   ],
   "calvino": [
    3,
-   "Dekretuko 13: protestantismoa"
+   "Protestantismoa ulertzen laguntzen du."
   ],
   "francis_bacon": [
    3,
-   "Dekretuko 13*: metodo induktiboa; Descartesekin alderatzeko"
+   "Metodo induktiboa defendatzen du, Descartesen metodoarekin alderatzen dena."
   ],
   "galileo": [
    3,
-   "Dekretuko 13*: iraultza zientifikoa"
+   "Iraultza zientifikoa ulertzen laguntzen du."
   ],
   "kepler": [
    3,
-   "Dekretuko 13: iraultza zientifikoa"
+   "Iraultza zientifikoa ulertzen laguntzen du."
   ],
   "newton": [
    3,
-   "Dekretuko 13*: iraultza zientifikoa"
+   "Iraultza zientifikoa ulertzen laguntzen du."
   ],
   "montesquieu": [
    3,
-   "Dekretuko 16 eta 18: botereen banaketa"
+   "Botereen banaketa ulertzen laguntzen du."
   ],
   "voltaire": [
    3,
-   "Dekretuko 18: proiektu ilustratua"
+   "Ilustrazioa ulertzen laguntzen du."
   ],
   "lamettrie": [
    3,
-   "Dekretuko 15: «materialismoa Hobbesengandik Ilustraziora»"
+   "Ilustrazioko materialismoa ulertzen laguntzen du."
   ],
   "diderot": [
    3,
-   "Dekretuko 18: proiektu ilustratua (Entziklopedia)"
+   "Ilustrazioa eta Entziklopedia ulertzen laguntzen du."
   ],
   "helvetius": [
    3,
-   "Dekretuko 15: materialismo ilustratua"
+   "Ilustrazioko materialismoa ulertzen laguntzen du."
   ],
   "dalembert": [
    3,
-   "Dekretuko 18: proiektu ilustratua (Entziklopedia)"
+   "Ilustrazioa eta Entziklopedia ulertzen laguntzen du."
   ],
   "holbach": [
    3,
-   "Dekretuko 15: materialismo ilustratua"
+   "Ilustrazioko materialismoa ulertzen laguntzen du."
   ],
   "smith": [
    3,
-   "Dekretuko 17*: liberalismoa eta kapitalismoaren jatorria"
+   "Liberalismoa eta kapitalismoaren jatorria ulertzen laguntzen du."
   ],
   "condorcet": [
    3,
-   "Dekretuko 18: proiektu ilustratua, aurrerapena eta eskubideak"
+   "Ilustrazioa eta hark aurrerapenaz eta eskubideez zuen ideia ulertzen laguntzen du."
   ],
   "hegel": [
    3,
-   "Aipatu gabea (2) + P1: Marxen dialektikaren giltza (21-22)"
+   "Haren dialektika gabe ezin da Marxena ulertu."
   ],
   "comte": [
    3,
-   "Dekretuan izenez aipatua, 13. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "feuerbach": [
    3,
-   "Aipatu gabea (2) + P1: alienazio erlijiosoa, Marxerako zubia (21)"
+   "Alienazio erlijiosoari buruzko haren ideia Marxerako zubia da."
   ],
   "unamuno": [
    3,
-   "Dekretuan izenez aipatua, 25. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "russell": [
    3,
-   "Dekretuko 24: filosofia analitikoa"
+   "Filosofia analitikoa ulertzen laguntzen du."
   ],
   "moore": [
    3,
-   "Dekretuko 24: filosofia analitikoa"
+   "Filosofia analitikoa ulertzen laguntzen du."
   ],
   "schlick": [
    3,
-   "Dekretuko 24: filosofia analitikoa (Vienako Zirkulua)"
+   "Filosofia analitikoa eta Vienako Zirkulua ulertzen laguntzen du."
   ],
   "wittgenstein": [
    3,
-   "Dekretuan izenez aipatua, 24. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "heidegger": [
    3,
-   "Dekretuan izenez aipatua, 25. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "carnap": [
    3,
-   "Dekretuko 24: filosofia analitikoa (Vienako Zirkulua)"
+   "Filosofia analitikoa eta Vienako Zirkulua ulertzen laguntzen du."
   ],
   "benjamin": [
    3,
-   "Frankfurteko Eskola (22*)"
+   "Frankfurteko Eskola ulertzen laguntzen du."
   ],
   "marcuse": [
    3,
-   "Frankfurteko Eskola (22*)"
+   "Frankfurteko Eskola ulertzen laguntzen du."
   ],
   "popper": [
    3,
-   "Dekretuko 22: Popper-Habermas polemika"
+   "Popperren eta Habermasen arteko polemika ulertzen laguntzen du."
   ],
   "camus": [
    3,
-   "Dekretuko 25: existentzialismoa"
+   "Existentzialismoa ulertzen laguntzen du."
   ],
   "rawls": [
    3,
-   "Dekretuan izenez aipatua, 22. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "lyotard": [
    3,
-   "Metakontakizunen amaiera (23*)"
+   "Metakontakizunen amaiera, postmodernitatearen ideia nagusietako bat, ulertzen laguntzen du."
   ],
   "bauman": [
    3,
-   "Dekretuko 27* (4) − P3: zerrendako bat aski da"
+   "XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "deleuze": [
    3,
-   "Dekretuko 23: ondare posmodernoa"
+   "Postmodernitatea ulertzen laguntzen du."
   ],
   "foucault": [
    3,
-   "Hausturaren aldekoak, Habermasen aurrean (23*)"
+   "Postmodernitatea ulertzen laguntzen du, Habermasen aldean."
   ],
   "txillardegi": [
    3,
-   "Dekretuan izenez aipatua, 24. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "baudrillard": [
    3,
-   "Dekretuko 23: ondare posmodernoa, simulakroa"
+   "Postmodernitatea eta simulakroaren ideia ulertzen laguntzen du."
   ],
   "derrida": [
    3,
-   "Dekretuko 23: ondare posmodernoa, dekonstrukzioa"
+   "Postmodernitatea eta dekonstrukzioa ulertzen laguntzen du."
   ],
   "rorty": [
    3,
-   "Dekretuko 23: ondare posmodernoa"
+   "Postmodernitatea ulertzen laguntzen du."
   ],
   "vattimo": [
    3,
-   "Dekretuko 23: ondare posmodernoa, pentsamendu ahula"
+   "Postmodernitatea eta pentsamendu ahula ulertzen laguntzen du."
   ],
   "azurmendi": [
    3,
-   "Dekretuan izenez aipatua, 20. puntuan"
+   "Ezagutu beharreko izenen artean dago."
   ],
   "nussbaum": [
    3,
-   "Dekretuko 27* (4) − P3: zerrendako bat aski da"
+   "XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "butler": [
    3,
-   "Dekretuko 27* (4) − P3 (zerrendako bat aski da); Beauvoirren jarraipena (26)"
+   "Beauvoirren ideiei jarraipena ematen die, eta XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "han": [
    3,
-   "Dekretuko 27* (4) − P3: zerrendako bat aski da"
+   "XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "herrero": [
    3,
-   "Dekretuko 27* (4) − P3: zerrendako bat aski da"
+   "XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "klein": [
    3,
-   "Dekretuko 27* (4) − P3: zerrendako bat aski da"
+   "XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "preciado": [
    3,
-   "Dekretuko 27* (4) − P3: zerrendako bat aski da"
+   "XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "homero": [
    2,
-   "Mitoaren testuingurua (3)"
+   "Mitoa ulertzen laguntzen du."
   ],
   "hesiodo": [
    2,
-   "Mitoaren testuingurua (3)"
+   "Mitoa ulertzen laguntzen du."
   ],
   "plotino": [
    2,
-   "Platonetik Agustinerako zubia (11-12)"
+   "Platonen eta Agustinen arteko zubia da."
   ],
   "boecio": [
    2,
-   "Unibertsalak eta fedea-arrazoia (11)"
+   "Unibertsalen arazoa eta fedearen eta arrazoiaren arteko eztabaida ulertzen laguntzen du."
   ],
   "avicena": [
    2,
-   "Fedea eta arrazoia islamean (12)"
+   "Fedea eta arrazoia islamean ulertzen laguntzen du."
   ],
   "abelardo": [
    2,
-   "Unibertsalen arazoa (11)"
+   "Unibertsalen arazoa ulertzen laguntzen du."
   ],
   "maimonides": [
    2,
-   "Fedea eta arrazoia judaismoan (12)"
+   "Fedea eta arrazoia judaismoan ulertzen laguntzen du."
   ],
   "pizan": [
    2,
-   "Erdi Aroko emakumea (11) eta utopiak"
+   "Emakumeak Erdi Aroan zuen lekua eta utopiak ulertzen laguntzen du."
   ],
   "pico": [
    2,
-   "Giza duintasuna Errenazimentuan (13)"
+   "Giza duintasuna Errenazimentuan ulertzen laguntzen du."
   ],
   "erasmo": [
    2,
-   "Humanismoa (13)"
+   "Humanismoa ulertzen laguntzen du."
   ],
   "tomas_moro": [
    2,
-   "Utopia (13, 16)"
+   "Utopiak ulertzen laguntzen du."
   ],
   "montaigne": [
    2,
-   "Eszeptizismo modernoa, Descartesen testuingurua (13-14)"
+   "Descartes, bere garaiko eszeptizismoari erantzun ziona, ulertzen laguntzen du."
   ],
   "isabel": [
    2,
-   "Descartesen solaskidea (14-15)"
+   "Descartesekin eztabaidatu zuen haren filosofiaz."
   ],
   "spinoza": [
    2,
-   "Substantziari buruzko eztabaida (15): monismoa Descartesen aurrean"
+   "Haren monismoa Descartesen dualismoaren aurkakoa da."
   ],
   "leibniz": [
    2,
-   "Substantziari buruzko eztabaida (15) eta arrazionalismoa (14)"
+   "Arrazionalismoa eta substantziari buruzko eztabaida ulertzen laguntzen du."
   ],
   "berkeley": [
    2,
-   "Enpirismoa (14)"
+   "Enpirismoa ulertzen laguntzen du."
   ],
   "schopenhauer": [
    2,
-   "Nietzscheren aurrekaria (21, 23)"
+   "Nietzsche ulertzen laguntzen du."
   ],
   "darwin": [
    2,
-   "Susmoaren aurrekaria (21)"
+   "«Susmoaren maisuak» ulertzen laguntzen du."
   ],
   "kierkegaard": [
    2,
-   "Existentzialismoaren aitzindaria (25)"
+   "Existentzialismoaren aitzindaria da."
   ],
   "zetkin": [
    2,
-   "Kapitalismoaren kritika (22)"
+   "Kapitalismoaren kritika ulertzen laguntzen du."
   ],
   "husserl": [
    2,
-   "Fenomenologia, Heideggerren aurrekaria (25)"
+   "Heidegger, haren fenomenologiatik abiatu zena, ulertzen laguntzen du."
   ],
   "salome": [
    2,
-   "Nietzscheren solaskidea (23)"
+   "Nietzsche ulertzen laguntzen du."
   ],
   "luxemburgo": [
    2,
-   "Kapitalismoaren kritika (22)"
+   "Kapitalismoaren kritika ulertzen laguntzen du."
   ],
   "maeztu": [
    2,
-   "Filosofia Euskal Herrian (25)"
+   "Filosofia Euskal Herrian ulertzen laguntzen du."
   ],
   "gramsci": [
    2,
-   "Hegemonia, kapitalismoaren kritika (22)"
+   "Hegemonia eta kapitalismoaren kritika ulertzen laguntzen du."
   ],
   "gaos": [
    2,
-   "Madrilgo Eskola eta erbestea (25)"
+   "Madrilgo Eskola eta erbestea ulertzen laguntzen du."
   ],
   "ricoeur": [
    2,
-   "«Susmoaren maisuak» esamoldea sortu zuen (21)"
+   "«Susmoaren maisuak» esamoldea sortu zuen."
   ],
   "kuhn": [
    2,
-   "Zientziaren filosofia (24)"
+   "Zientziaren filosofia ulertzen laguntzen du."
   ],
   "solon": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "lao_zi": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "confucio": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "policleto": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "buda": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "trasimaco": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "hipias": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "aristipo": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "espeusipo": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "mencio": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "teofrasto": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "hiparquia": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "straton": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "ciceron": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "quintiliano": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "tertuliano": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "isidoro": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "al_kindi": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "escoto_erigena": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "al_ghazali": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "avempace": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "eloisa": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "alberto_magno": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "buenaventura": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "roger_bacon": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "llull": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "porete": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "dante": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "duns_escoto": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "nicolas_cusa": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "leonardo": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "vitoria": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "las_casas": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "sepulveda": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "vives": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "servet": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "giordano_bruno": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "suarez": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "campanella": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "harvey": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "gracian": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "pascal": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "malebranche": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "bayle": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "feijoo": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "du_chatelet": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "euler": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "mably": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "baumgarten": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "morelly": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "lessing": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "mendelssohn": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "hamann": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "jefferson": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "jacobi": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "paley": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "lamarck": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "herder": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "jovellanos": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "goethe": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "roux": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "hamilton": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "godwin": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "hebert": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "schiller": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "babeuf": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "saint-simon": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "buonarroti": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "fichte": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "malthus": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "schleiermacher": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "holderlin": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "leclerc": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "owen": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "fourier": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "novalis": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "schlegel": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "laborde": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "thompson": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "schelling": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "lamennais": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "cabet": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "heine": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "balzac": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "de_morgan": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "gay": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "considerant": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "dezamy": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "proudhon": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "balmes": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "dickens": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "buchner": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "boole": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "mendel": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "wallace": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "tylor": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "venn": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "kropotkin": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "james": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "frege": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "bergson": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "dewey": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "whitehead": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "weber": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "curie": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "kollontai": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "scheler": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "einstein": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "jaspers": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "sapir": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "duchamp": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "whorf": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "gadamer": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "ryle": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "copleston": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "weil": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "turing": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "shannon": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "franklin": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "danto": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "feyerabend": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "dickie": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "wilson": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "heller": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "debord": [
    1,
-   "Ez da Filosofiaren Historiako teorian agertzen (jakingarria edo Batxilergoko 1. mailarako)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "ingham": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "chalmers": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ],
   "bostrom": [
    1,
-   "Esplorazioetan edo testuinguru gisa bakarrik (zabalkuntza)"
+   "Zabalkuntza da: gehiago jakiteko."
   ]
  },
  "temasHf": {
   "1": [
    3,
-   "Dekretuko jakintza, izartxorik gabe"
+   "Abiapuntua da: zergatik den filosofia aldi berean historikoa eta unibertsala."
   ],
   "2": [
    3,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Filosofiak nola lan egiten duen ulertzen laguntzen du."
   ],
   "3": [
    3,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Filosofia nola sortzen den ulertzen laguntzen du."
   ],
   "4": [
    3.5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Platon eta Aristoteles ulertzen laguntzen du."
   ],
   "5": [
    4,
-   "Dekretua: «sofistak eta Sokrates*»; 2026ko USaPeko 3. ariketa"
+   "Sofistei egindako kritikak USaPen atera dira."
   ],
   "6": [
    5,
-   "USaPeko irakurgaia: Errepublika VII"
+   "USaPen sartzen da: Errepublikaren VII. liburua irakurtzen da."
   ],
   "7": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Platon ulertzeko beharrezkoa da, eta Platon USaPen sartzen da."
   ],
   "8": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Platon ulertzeko beharrezkoa da, eta Platon USaPen sartzen da."
   ],
   "9": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Platon ulertzeko beharrezkoa da, eta Platon USaPen sartzen da."
   ],
   "10": [
    4,
-   "Dekretua: «estoizismoa, epikureismoa, zinismoa eta eszeptizismoa*»"
+   "Lau eskola helenistikoak azaltzen ditu."
   ],
   "11": [
    3,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Erdi Aroko filosofia ulertzen laguntzen du."
   ],
   "12": [
    3.5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Fedearen eta arrazoiaren arteko harremana USaPen atera da."
   ],
   "13": [
    3.5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Descartes eta filosofia modernoaren hasiera ulertzen laguntzen du."
   ],
   "14": [
    5,
-   "USaPeko irakurgaia: Metodoaren diskurtsoa II-IV"
+   "USaPen sartzen da: Metodoaren diskurtsoaren II., III. eta IV. zatiak irakurtzen dira."
   ],
   "15": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Descartes ulertzeko beharrezkoa da, eta Descartes USaPen sartzen da."
   ],
   "16": [
    4,
-   "Dekretua: «gizartearen eta boterearen jatorria eta oinarria*»"
+   "Gizarte-kontratua eta gizartearen eta boterearen jatorria ulertzeko beharrezkoa da."
   ],
   "17": [
    3.5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Marxek kapitalismoari egiten dion kritika ulertzen laguntzen du."
   ],
   "18": [
    5,
-   "USaPeko irakurgaia: Zer da Ilustrazioa?"
+   "USaPen sartzen da: «Zer da Ilustrazioa?» irakurtzen da."
   ],
   "19": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Kant ulertzeko beharrezkoa da, eta Kant USaPen sartzen da."
   ],
   "20": [
    4,
-   "Dekretua: «etika kantiarra utilitarismoaren aurrean*»"
+   "Utilitarismoa Kanten etikarekin alderatzeko beharrezkoa da."
   ],
   "21": [
    5,
-   "USaPeko irakurgaia: Ecce Homo (Nietzsche) eta Marx; irakaslearen berrikuspena (2026-10-20)"
+   "USaPen sartzen da: Nietzscheren Ecce homo irakurtzen da, eta Marx ere hor dago."
   ],
   "22": [
    4,
-   "Dekretua: «Frankfurteko Eskola*» eta «Hannah Arendt*»"
+   "Frankfurteko Eskola eta Hannah Arendt ulertzeko beharrezkoa da."
   ],
   "23": [
    3,
-   "Irakaslearen berrikuspena (2026-10-20): Nietzscheren USaPeko irakurgaia 21. gaian lantzen da"
+   "Nietzscherengandik zer geratzen den postmodernitatean ulertzen laguntzen du."
   ],
   "24": [
    3,
-   "Dekretua, izartxorik gabe"
+   "Filosofia analitikoa ulertzen laguntzen du."
   ],
   "25": [
    3.5,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "Sartre eta Beauvoir ulertzen laguntzen du."
   ],
   "26": [
    5,
-   "USaPeko irakurgaia: Bigarren sexua (Simone de Beauvoir)"
+   "USaPen sartzen da: Bigarren sexua liburuaren ondorioa irakurtzen da."
   ],
   "27": [
    3,
-   "Irakaslearen berrikuspena (2026-10-20)"
+   "XXI. mendeko erronkak ulertzen laguntzen du."
   ],
   "hf-ap": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20): Platon, USaPeko irakurgaia (Errepublika VII)"
+   "USaPen sartzen da: Errepublikaren VII. liburua irakurtzen da."
   ],
   "hf-aa": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20): Aristoteles, sistema osoa"
+   "Aristotelesen sistema osoa da, Platonen ezinbesteko kontrapuntua."
   ],
   "hf-descartes-makro": [
    5,
-   "Irakaslearen berrikuspena (2026-10-20): USaPeko irakurgaia (Metodoaren diskurtsoa II-IV)"
+   "USaPen sartzen da: Metodoaren diskurtsoaren II., III. eta IV. zatiak irakurtzen dira."
   ]
  },
  "diccionarioGrupos": {
@@ -1203,7 +1203,7 @@ const IMPRESCINDIBLES = {
   ],
   "3": [
    5,
-   "Intelektualismo morala: dekretua (izartxoarekin) eta 2026ko USaPeko disertazioa"
+   "Intelektualismo morala USaPen atera da, disertazioan."
   ],
   "4": [
    5,
@@ -1227,19 +1227,19 @@ const IMPRESCINDIBLES = {
   ],
   "9": [
    4,
-   "Dekretuko jakintza, izartxoarekin (A blokea: Greziatik helenismora)"
+   "Oinarrizko hiztegia, Greziatik helenismora."
   ],
   "10": [
    4,
-   "Dekretuko jakintza, izartxoarekin (B blokea: Erdi Arotik Modernitatera)"
+   "Oinarrizko hiztegia, Erdi Arotik Modernitatera."
   ],
   "11": [
    4,
-   "Dekretuko jakintza, izartxoarekin (C blokea: Modernitatetik posmodernitatera)"
+   "Oinarrizko hiztegia, Modernitatetik postmodernitatera."
   ],
   "12": [
    3,
-   "Curriculumak izartxorik gabe aipatzen du, edo aurrekoa ulertzeko behar da"
+   "Garrantzitsuena ulertzeko beharrezkoa da."
   ],
   "13": [
    2,
@@ -1251,7 +1251,7 @@ const IMPRESCINDIBLES = {
   ],
   "15": [
    4,
-   "Spinozaren Etikaren oinarrizko hiztegia (15. gaia, 5. maila, irakaslearen 2026-10-20ko berrikuspenean)"
+   "Spinozaren Etikaren oinarrizko hiztegia."
   ]
  }
 };
