@@ -177,7 +177,7 @@ const GENEALOGIAS = {
    "id": "sos",
    "name": "Susmoa eta postmodernitatea",
    "color": "#e377c2",
-   "desc": "Egiaren eta kontzientziaren atzean interesak, bulkadak eta boterea daude.",
+   "desc": "Egiaren eta kontzientziaren atzean interesak, pultsioak eta boterea daude.",
    "biografia": [
     "nietzsche",
     "freud",

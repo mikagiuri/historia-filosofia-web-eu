@@ -11,7 +11,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "CK",
   "tema": "Kanten filosofia",
-  "def": "Esperientzia konkretuaren aurretik balio duen baldintza edo egitura; ez du esan nahi jaiotzetiko ideia edukia denik.",
+  "def": "Esperientzia konkretuaren aurretik balio duen baldintza edo egitura; ez du esan nahi jaiotzatiko ideia edukia denik.",
   "biografia": [
    "kant"
   ]
@@ -1147,9 +1147,9 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 4,
   "impg": 11,
-  "t": "Proletalgoaren diktadura",
+  "t": "Proletariotzaren diktadura",
   "id": "g-dictadura-del-proletariado",
-  "et": "*Diktadura*, latinezko *dictator* hitzetik: denbora mugatu baterako salbuespenezko botereak zituen magistratu erromatarra; *proletalgoa*, *proles* hitzetik, «ondorengoak»: Erroman, seme-alabak beste ondasunik ez zuena.",
+  "et": "*Diktadura*, latinezko *dictator* hitzetik: denbora mugatu baterako salbuespenezko botereak zituen magistratu erromatarra; *proletariotza*, *proles* hitzetik, «ondorengoak»: Erroman, seme-alabak beste ondasunik ez zuena.",
   "area": "Politika",
   "bloque": "C",
   "unidad": "CM",
@@ -5439,7 +5439,7 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 5,
   "impg": 6,
-  "t": "Botere-nahia",
+  "t": "Boterearen nahimena",
   "id": "g-voluntad-de-poder",
   "et": "Alemanezko *Wille zur Macht*.",
   "area": "Politika",
@@ -6106,7 +6106,7 @@ const DICCIONARIO_TRAMPAS = {
    "Perspektibismoa"
   ],
   [
-   "Botere-nahia",
+   "Boterearen nahimena",
    "Borondate itsua"
   ],
   [

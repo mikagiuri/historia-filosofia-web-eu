@@ -101,11 +101,11 @@ const HEG = {
    "nom": "Descartes",
    "fechas": "1637-1641",
    "tema": 14,
-   "es": "Puntu bat: «pentsatzen dut, beraz banaiz». Norberaren kontzientzia da lehen ziurtasuna eta beste guztien oinarria.",
+   "es": "Puntu bat: «pentsatzen dut; beraz, banaiz». Norberaren kontzientzia da lehen ziurtasuna eta beste guztien oinarria.",
    "descubre": "Subjektuak dena zalantzan jar dezakeela, bere burua izan ezik: egia barruan hasten da.",
    "falta": "Ni abstraktu eta bakarti bat da, gorputz ziurrik gabe, besterik gabe eta historiarik gabe: edonor izan liteke edozein garaitan.",
    "cita": {
-    "t": "Pentsatzen dut, beraz existitzen naiz.",
+    "t": "Pentsatzen dut; beraz, existitzen naiz.",
     "ref": "Descartes, Metodoaren diskurtsoa (1637), IV. zatia"
    }
   },

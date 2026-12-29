@@ -564,7 +564,7 @@ const CITAS = [
   "uso": "Descartesen arrazionalismoak sexuen berdintasuna defendatzeko nola balio izan zuen erakusteko, edo aurreiritziei eta hezkuntzari buruzko eztabaidetan."
  },
  {
-  "c": "Pentsatzen dut, beraz existitzen naiz.",
+  "c": "Pentsatzen dut; beraz, existitzen naiz.",
   "a": "René Descartes",
   "o": "Metodoaren diskurtsoa (1637) IV",
   "e": "modernoa",
@@ -1047,7 +1047,7 @@ const CITAS = [
   "uso": "Nietzschek ezagutzari eta hizkuntzari egiten dien kritika azaltzeko, edo egia zer den buruzko disertazio batean."
  },
  {
-  "c": "Zer da ona? Gizakiarengan botere-sentimendua, botere-nahia, boterea bera areagotzen duen guztia. Zer da txarra? Ahuleziatik sortzen den guztia.",
+  "c": "Zer da ona? Gizakiarengan botere-sentimendua, boterearen nahimena, boterea bera areagotzen duen guztia. Zer da txarra? Ahuleziatik sortzen den guztia.",
   "a": "Friedrich Nietzsche",
   "o": "Antikristoa (1888), 2. §, itzulpen propioa",
   "e": "contemporanea",
@@ -1083,7 +1083,7 @@ const CITAS = [
   "e": "modernoa",
   "id": "descartes",
   "img": "media/retratos/museo/descartes.jpg",
-  "sen": "«Pentsatzen dut, beraz banaiz» esan ondoren, Descartesek bere buruari galdetzen dio zer den: pentsatzen duen gauza bat. Eta pentsatzeak kontzientzian gertatzen den guztia hartzen du: zalantza egitea, nahi izatea, irudikatzea edo sentitzea.",
+  "sen": "«Pentsatzen dut; beraz, banaiz» esan ondoren, Descartesek bere buruari galdetzen dio zer den: pentsatzen duen gauza bat. Eta pentsatzeak kontzientzian gertatzen den guztia hartzen du: zalantza egitea, nahi izatea, irudikatzea edo sentitzea.",
   "uso": "Res cogitans eta dualismo kartesiarra azaltzeko, edo adimena zer den buruzko disertazio batean."
  },
  {
@@ -1123,8 +1123,8 @@ const CITAS = [
   "e": "modernoa",
   "id": "locke",
   "img": "media/retratos/museo/locke.jpg",
-  "sen": "Lockerentzat, ez gara jaiotzetiko ideiekin jaiotzen: gogoa, hasieran, paper zuri bat bezalakoa da, eta daukan guztia esperientziatik dator, sentsazioaren edo hausnarketaren bidez.",
-  "uso": "Lockeren enpirismoa eta jaiotzetiko ideiei egiten dien kritika azaltzeko, edo enpirismoa eta arrazionalismoa alderatzean.",
+  "sen": "Lockerentzat, ez gara jaiotzatiko ideiekin jaiotzen: gogoa, hasieran, paper zuri bat bezalakoa da, eta daukan guztia esperientziatik dator, sentsazioaren edo hausnarketaren bidez.",
+  "uso": "Lockeren enpirismoa eta jaiotzatiko ideiei egiten dien kritika azaltzeko, edo enpirismoa eta arrazionalismoa alderatzean.",
   "trampa": "Esan ohi da Lockek «tabula rasa»-z hitz egiten duela, baina Saiakera-n irudia paper zuri batena da; latinezko esapidea tradizio aristotelikotik dator."
  },
  {
@@ -1134,8 +1134,8 @@ const CITAS = [
   "e": "modernoa",
   "id": "leibniz",
   "img": "media/retratos/museo2/leibniz.jpg",
-  "sen": "Leibnizek Lockeri erantzuten dio: onartzen du ezagutza zentzumenetatik hasten dela, baina arima bera, bere printzipio eta gaitasunekin, ez dator esperientziatik, jaiotzetikoa da.",
-  "uso": "Arrazionalismoaren eta enpirismoaren arteko eztabaida jaiotzetiko ideiei buruz azaltzeko, edo Leibniz Lockerekin alderatzean.",
+  "sen": "Leibnizek Lockeri erantzuten dio: onartzen du ezagutza zentzumenetatik hasten dela, baina arima bera, bere printzipio eta gaitasunekin, ez dator esperientziatik, jaiotzatikoa da.",
+  "uso": "Arrazionalismoaren eta enpirismoaren arteko eztabaida jaiotzatiko ideiei buruz azaltzeko, edo Leibniz Lockerekin alderatzean.",
   "trampa": "Leibnizek esperientzia baztertzen duela uste izan ohi da; egiaz, axioma eskolastiko zaharra onartzen du eta adimenaren beraren salbuespena baino ez dio gehitzen («nisi ipse intellectus»)."
  },
  {

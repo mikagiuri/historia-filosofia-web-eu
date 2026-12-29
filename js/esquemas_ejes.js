@@ -173,7 +173,7 @@ const EA_EJES = {
     "c": [
      "Arrazionalistak: Descartes, Spinoza eta Leibniz; enpiristak: Bacon (aurrekaria), Locke, Berkeley eta Hume.",
      "Descartes: Jainko ez-engainatzaileak ideia argi eta bereiziak eta mundua bermatzen ditu; Hume: esperientziak mugatzen du metafisika; Berkeley: izatea hautemana izatea da.",
-     "Jatorria: arrazoia eta jaiotzetiko ideiak ala esperientzia eta inpresioak; kausalitatea, arrazoiarentzat ebidentea ala ohituraren emaitza; ziurtasuna ala probabilitatea.",
+     "Jatorria: arrazoia eta jaiotzatiko ideiak ala esperientzia eta inpresioak; kausalitatea, arrazoiarentzat ebidentea ala ohituraren emaitza; ziurtasuna ala probabilitatea.",
      "Nia: gauza pentsatzailea eta lehen ziurtasuna (Descartes) ala pertzepzioen multzoa (Hume); Descartes: errorea adimenetik haratago doan borondatetik dator.",
      "Descartes: zuhurtziazko behin-behineko morala; Hume: sentimenduaren eta sinpatiaren morala (emotibismoa); Humeren legea: «da»-tik ezin da «behar» ondorioztatu.",
      "Matematika, dedukzioa eta lau arauak (ebidentzia, analisia, sintesia, berrikuspena) ala behaketa eta indukzioa; Hume: indukzioa ezin da logikoki frogatu.",
@@ -270,7 +270,7 @@ const EA_EJES = {
     "c": [
      "Marx, Nietzsche eta Freud, Ricoeurren arabera «susmoaren maisuak»; aurrekariak: Hegel, Feuerbach, Schopenhauer eta Darwin.",
      "Kontzientzia ez da gardena: ideologia eta kontzientzia faltsua (Marx), perspektibismoa (Nietzsche); kontzientzia, icebergaren punta baino ez (Freud).",
-     "Subjektua ez da «bere etxeko jabe»: langile alienatua (Marx), botere-nahia (Nietzsche), Elloa, Nia eta Supernia (Freud).",
+     "Subjektua ez da «bere etxeko jabe»: langile alienatua (Marx), boterearen nahimena (Nietzsche), Elloa, Nia eta Supernia (Freud).",
      "Morala gainegitura gisa (Marx); esklaboen morala eta balioen transmutazioa (Nietzsche); Supernia, barneratutako arau moralak (Freud).",
      "Azpiegitura ekonomikoa, klase-borroka, gainbalioa eta alienazioa (Marx); kulturaren ondoeza: zibilizazioak desirak erreprimitzea eskatzen du (Freud).",
      "«Jainkoa hil da»: balio gorenak erortzen dira; genealogia Platonen eta kristautasunaren aurka; modernitatearen subjektu gardenaren aurka.",

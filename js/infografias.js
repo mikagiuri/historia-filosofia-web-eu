@@ -59,7 +59,7 @@ const INFOGRAFIAS = {
    {
     "type": "quote",
     "label": "Lehen ziurtasuna",
-    "big": "Pentsatzen dut, beraz banaiz",
+    "big": "Pentsatzen dut; beraz, banaiz",
     "text": "Jeinu gaiztoak guztian engainatuko banindu ere, <b>engainatua izateko pentsatu egin behar dut</b>, eta pentsatzeko existitu egin behar dut. Zalantzak, dena ukatzean, zalantzaezina den gauza bakarrarekin egiten du topo: pentsatzen duen subjektuarekin. Eta harekin batera egiaren irizpidea jaiotzen da: <b>argia eta bereizia</b>."
    },
    {
@@ -163,7 +163,7 @@ const INFOGRAFIAS = {
     "items": [
      {
       "emoji": "🔥",
-      "t": "Botere-nahia",
+      "t": "Boterearen nahimena",
       "p": "Bizitza, bere burua baieztatzen, hazten eta sortzen duen bulkada gisa."
      },
      {
@@ -345,7 +345,7 @@ const INFOGRAFIAS = {
     "items": [
      {
       "emoji": "🧠",
-      "t": "Animalia arrazoiduna",
+      "t": "Animalia arrazionala",
       "p": "Haren berezko funtziorik gorena arrazoia erabiltzea da."
      },
      {
@@ -574,7 +574,7 @@ const INFOGRAFIAS = {
      },
      {
       "t": "Iraultza",
-      "p": "Proletalgoak, jada kontziente, kapitalismoa eraisten du."
+      "p": "Proletariotzak, jada kontziente, kapitalismoa eraisten du."
      },
      {
       "t": "Klaserik gabeko gizartea",

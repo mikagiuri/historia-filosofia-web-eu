@@ -816,12 +816,12 @@ const RESUMENES = [
     "heading": "Ezagutzaren jatorria",
     "items": [
      {
-      "t": "Arrazoia eta haren jaiotzetiko ideiak",
+      "t": "Arrazoia eta haren jaiotzatiko ideiak",
       "d": "Jainkoa, egia matematikoak: gogoak jaiotzetik ditu."
      },
      {
       "t": "Esperientzia: inpresioak",
-      "d": "Ez dago jaiotzetiko ideiarik; ideia sinple oro inpresio baten kopia da."
+      "d": "Ez dago jaiotzatiko ideiarik; ideia sinple oro inpresio baten kopia da."
      }
     ]
    },
@@ -856,7 +856,7 @@ const RESUMENES = [
     "items": [
      {
       "t": "Pentsatzen duen gauza bat",
-      "d": "«Pentsatzen dut, beraz banaiz»: nia substantzia pentsatzailea da, lehen ziurtasuna."
+      "d": "«Pentsatzen dut; beraz, banaiz»: nia substantzia pentsatzailea da, lehen ziurtasuna."
      },
      {
       "t": "Pertzepzio-sorta bat",
@@ -1334,7 +1334,7 @@ const RESUMENES = [
      },
      {
       "t": "Gaingizakia",
-      "d": "Bere balioak sortzen ditu botere-nahiaren bidez: balioen transmutazioa."
+      "d": "Bere balioak sortzen ditu boterearen nahimenaren bidez: balioen transmutazioa."
      }
     ]
    },
@@ -1347,7 +1347,7 @@ const RESUMENES = [
      },
      {
       "t": "Inkontzientea",
-      "d": "Gobernatzen gaituzten desira erreprimituak; Eros (bizitza) eta Tanatos (heriotza) bulkadak.",
+      "d": "Gobernatzen gaituzten desira erreprimituak; Eros (bizitza) eta Tanatos (heriotza) pultsioak.",
       "c": [
        {
         "t": "Elloa, Nia eta Supernia",
@@ -1471,7 +1471,7 @@ const RESUMENES = [
      },
      {
       "t": "Gaingizakia",
-      "d": "Bere balioak botere-nahiaren bidez sortzen dituena."
+      "d": "Bere balioak boterearen nahimenaren bidez sortzen dituena."
      }
     ],
     "d": "Bizitza ukatzen duten balioak irauli eta hura baieztatzen dutenak sortu.",

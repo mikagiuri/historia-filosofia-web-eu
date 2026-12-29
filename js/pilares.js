@@ -488,7 +488,7 @@ const PILARES = {
      "epoca": "mod",
      "titulo": "Ideia pentsatzen dudan guztia da",
      "quien": "Descartes (1596-1650)",
-     "dice": "Descartesekin hitzak mundua aldatzen du: ideia ez da jada gauzen forma bat, ezta Jainkoaren pentsamendu bat ere, <strong>nire gogoan dagoena</strong> baizik zerbait pentsatzen dudanean, gauzaren irudi bat bezala. Eta arazoa beste bat bihurtzen da: nire ideietara bakarrik badut zuzeneko sarbidea, nola dakit kanpoan haien antzeko zerbait dagoela? Descartesek hiru mota bereizten ditu: <strong>jaiotzetikoak</strong> (nirekin jaiotzen dira: egiaren, pentsamenduaren, Jainkoaren ideia), <strong>kanpotik etorriak</strong> (kanpotik datozela dirudi: ikusten dudan eguzkia) eta <strong>egindakoak</strong> (nik egiten ditut: sirena bat).",
+     "dice": "Descartesekin hitzak mundua aldatzen du: ideia ez da jada gauzen forma bat, ezta Jainkoaren pentsamendu bat ere, <strong>nire gogoan dagoena</strong> baizik zerbait pentsatzen dudanean, gauzaren irudi bat bezala. Eta arazoa beste bat bihurtzen da: nire ideietara bakarrik badut zuzeneko sarbidea, nola dakit kanpoan haien antzeko zerbait dagoela? Descartesek hiru mota bereizten ditu: <strong>jaiotzatikoak</strong> (nirekin jaiotzen dira: egiaren, pentsamenduaren, Jainkoaren ideia), <strong>kanpotik etorriak</strong> (kanpotik datozela dirudi: ikusten dudan eguzkia) eta <strong>egindakoak</strong> (nik egiten ditut: sirena bat).",
      "cita": {
       "t": "«Nire pentsamenduetako batzuk gauzen irudiak bezalakoak dira, eta horiei bakarrik dagokie berez ideia izena.»",
       "ref": "Descartes, <em>Meditazio metafisikoak</em> III (AT VII 37)."
@@ -497,7 +497,7 @@ const PILARES = {
      "enlaza": "Descartesek berak jarritako tranpa-kasua: mila aldeko poligono bat (kiliogono bat) ulertzen dugu eta 999 aldekotik bereizten dugu, baina ezin dugu irudikatu (<em>Meditazioak</em> VI, AT VII 72). Erabili 1. mailara itzultzeko: ideia ez da irudia. Eta begiratu zer egiten duen Descartesen arrazoiak ideiekin <a href='#pilares/razon-6'>Arrazoia, 6. maila</a> atalean.",
      "comprueba": "Zergatik sortzen du «ideia = gauzaren forma»-tik «ideia = nire gogoaren edukia»-rako urratsak Platonek eta Aristotelesek ez zuten arazo bat?",
      "sale": "Gogoaren eta munduaren artean bitartekari bat agertzen delako: nire ideiak bakarrik ezagutzen baditut, frogatu behar da kanpoko zerbaiti dagozkiola (Descartesek Jainkoaren bidez egiten du). Kanpoko munduaren arazoa sortzen dela ikusi baduzu, igo duzu.",
-     "limite": "Descartesek uste du ideia garrantzitsuenak jaiotzetikoak direla. Enpiristek galdetuko dute: eta denak esperientziatik badatoz?",
+     "limite": "Descartesek uste du ideia garrantzitsuenak jaiotzatikoak direla. Enpiristek galdetuko dute: eta denak esperientziatik badatoz?",
      "enl": [
       {
        "t": "Descartes eta arrazionalismoa: unitate osoa (FH)",

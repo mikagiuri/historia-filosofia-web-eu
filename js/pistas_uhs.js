@@ -1043,7 +1043,7 @@ const PISTAS = [
       [
        "Jainkoak gizakiak zigortzeko sortutako zerbait.",
        false,
-       "Jainkoak sortzen duen guztia ona da: gaizkia ez da haren sorkari bat.",
+       "Jainkoak sortzen duen guztia ona da: gaizkia ez da haren kreatura bat.",
        "g-mal-como-privacion"
       ]
      ],
@@ -1169,7 +1169,7 @@ const PISTAS = [
       [
        "Gorputzetik, berez txarra delako.",
        false,
-       "Hori manikeismoaren antzekoa da; Agustinentzat gorputza, sorkari gisa, ona da.",
+       "Hori manikeismoaren antzekoa da; Agustinentzat gorputza, kreatura gisa, ona da.",
        "g-mal-como-privacion"
       ],
       [
@@ -1893,7 +1893,7 @@ const PISTAS = [
     "etiqueta": "Galdera berria",
     "pregunta": "Zein ziurtasunek eusten dio zalantzarik erradikalenari?",
     "repaso": [
-     "Esan al dut ziurtasuna «pentsatzen dut, beraz banaiz» (<em>cogito</em>) dela?",
+     "Esan al dut ziurtasuna «pentsatzen dut; beraz, banaiz» (<em>cogito</em>) dela?",
      "Justifikatu al dut zergatik eusten dion: zalantza egiteko, eta engainatua izateko ere, pentsatu egin behar dut, eta pentsatzeko, existitu?",
      "Esan al dut Descartesek ezagutza berreraikitzeko oinarri duen lehen printzipioa dela?"
     ],
@@ -1904,7 +1904,7 @@ const PISTAS = [
      "Gogoratu: engainua zein erradikala den axola gabe, jeinu maltzurrak <strong>norbait</strong> behar du engainatzeko.",
      "Erreparatu orain bertan egiten ari zarenari: zalantza egiten ari zara. Zalantza egitea ez da ezereza, <strong>jarduera</strong> bat da.",
      "Eta zalantza egitea <strong>pentsatzeko</strong> modu bat da. <em>Zer</em> pentsatzen duzun engainatzen bazaitu ere, ezin zaitu engainatu pentsatzen <em>duzula</em>.",
-     "Pentsatzen badut, pentsatzen duen ni bat existitu behar da: «<strong>pentsatzen dut, beraz banaiz</strong>» (<em>cogito, ergo sum</em>). Zenbat eta gehiago zalantza egin, orduan eta gehiago baieztatzen duzu."
+     "Pentsatzen badut, pentsatzen duen ni bat existitu behar da: «<strong>pentsatzen dut; beraz, banaiz</strong>» (<em>cogito, ergo sum</em>). Zenbat eta gehiago zalantza egin, orduan eta gehiago baieztatzen duzu."
     ],
     "comprobacion": {
      "pregunta": "Zergatik eusten dio cogitoak zalantzari?",
@@ -1946,7 +1946,7 @@ const PISTAS = [
       ],
       "definicion": [
        "Gainerako guztia zalantzagarria izan arren, bada ukatu ezin dudan zerbait: dudatzen ari naizela. Eta dudatzea pentsatzea da.",
-       "Pentsatzen badut, pentsatzen duen gauza gisa existitzen naiz: «<strong>pentsatzen dut, beraz banaiz</strong>» (<em>cogito, ergo sum</em>).",
+       "Pentsatzen badut, pentsatzen duen gauza gisa existitzen naiz: «<strong>pentsatzen dut; beraz, banaiz</strong>» (<em>cogito, ergo sum</em>).",
        "Cogitoa <strong>lehen egia</strong> eta ziurtasun ororen eredua da: <strong>argitasun eta bereiztasun</strong> berarekin hautematen dena egiazkoa izango da."
       ],
       "comprobacion": {
@@ -2011,7 +2011,7 @@ const PISTAS = [
      "Ez da gauza bera zartagin batekin erretzea eta erre zinela gogoratzea. Humek horrelako alde batetik abiatzen da. Saiatu azaltzen zein den, laguntza eskatu aurretik."
     ],
     "pistas": [
-     "Lurreratzeko: Hume <strong>enpiristea</strong> da, Descartesen aurka. Gogoan dagoen guztia esperientziaren bidez iristen da; ez dago jaiotzetiko ideiarik.",
+     "Lurreratzeko: Hume <strong>enpiristea</strong> da, Descartesen aurka. Gogoan dagoen guztia esperientziaren bidez iristen da; ez dago jaiotzatiko ideiarik.",
      "Gogoan dagoen guztiari <strong>pertzepzioak</strong> deitzen dio, eta bitan banatzen ditu: <strong>inpresioak</strong> (sentitzen, ikusten edo desiratzen duguna, bizi eta indartsuak) eta <strong>ideiak</strong> (haien kopia ahulagoak, gogoratzean edo irudikatzean).",
      "Gakoa: <strong>ideia sinple guztia inpresio baten kopia da</strong>. Urrezko mendi bat irudikatzen badugu ere, mendien eta urrearen inpresioekin osatzen dugu.",
      "Hortik <strong>irizpide</strong> bat: hitz filosofiko baten aurrean, galdetu «zer inpresiotatik dator?». Bat ere ez badago, hitzak ez du edukirik. Horrela erasotzen ditu <strong>substantzia</strong> edo <strong>ni</strong>a bezalako ideiak, pertzepzioen multzo bat baino ez dena."
@@ -2026,7 +2026,7 @@ const PISTAS = [
       [
        "Arrazoitik, jaiotzatik dituenetik.",
        false,
-       "Hori da Descartesen jaiotzetiko ideien teoria, Humek baztertzen duena.",
+       "Hori da Descartesen jaiotzatiko ideien teoria, Humek baztertzen duena.",
        "g-empirismo"
       ],
       [
@@ -2115,9 +2115,9 @@ const PISTAS = [
          "Hori da Descartesen jarrera, Humek zalantzan jartzen duena."
         ],
         [
-         "Jaiotzetiko ideia bat dela.",
+         "Jaiotzatiko ideia bat dela.",
          false,
-         "Humek jaiotzetiko ideiak baztertzen ditu."
+         "Humek jaiotzatiko ideiak baztertzen ditu."
         ],
         [
          "Edozein objektu bezala zentzumenekin hautematen dela.",
@@ -2233,7 +2233,7 @@ const PISTAS = [
    "titulo": "Humeren enpirismoa azaltzeko gai zara jada",
    "parrafos": [
     "Gure ideia guztiak inpresioen kopiak dira; hitz batek inpresiorik aipatzen ez badu, edukirik gabe dago. Kausalitatea egitate-gai bat da: segida eta konjuntzio konstantea ikusten ditugu, baina ez lotura beharrezkoa, ohiturak sortzen duena. Horregatik ezin dugu frogatu etorkizuna iraganaren antzekoa izango denik.",
-    "USaPerako: konparatu Descartesekin, puntuz puntu: ideien jatorria (jaiotzetikoak edo esperientziakoak), egiaren irizpidea (ebidentzia edo inpresioa) eta arrazoiaren irismena."
+    "USaPerako: konparatu Descartesekin, puntuz puntu: ideien jatorria (jaiotzatikoak edo esperientziakoak), egiaren irizpidea (ebidentzia edo inpresioa) eta arrazoiaren irismena."
    ],
    "siguiente": "descartes-metodo"
   }
@@ -2258,7 +2258,7 @@ const PISTAS = [
      "Definitu al ditut atributu esentzialak: <em>res cogitans</em>-en pentsamendua eta <em>res extensa</em>-ren hedadura?"
     ],
     "intro": [
-     "Zalantzaren ondoren, Descartesi ziurtasun bakarra geratzen zaio: «pentsatzen dut, beraz banaiz». Hortik abiatuta, mundu osoa berriro eraiki behar du. Pentsa ezazu zer behar duen bere gogotik irteteko."
+     "Zalantzaren ondoren, Descartesi ziurtasun bakarra geratzen zaio: «pentsatzen dut; beraz, banaiz». Hortik abiatuta, mundu osoa berriro eraiki behar du. Pentsa ezazu zer behar duen bere gogotik irteteko."
     ],
     "pistas": [
      "Lurreratzeko: Descartesek <strong>substantzia</strong> bere kabuz existitzen dena bezala definitzen du, existitzeko beste gauzarik behar izan gabe.",

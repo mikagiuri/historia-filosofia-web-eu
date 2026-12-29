@@ -324,7 +324,7 @@ const DILEMAS = [
    {
     "quien": "Descartes (arrazionalismoa)",
     "elige": "A",
-    "porque": "Zalantza metodikoa borondatezkoa, behin-behinekoa eta erradikala da, eta hondo bat aurkitzen du: zalantza egiten dut, beraz pentsatzen dut, beraz banaiz. Hortik, Jainkoaren bermearekin, dena ziurtasunez berreraikitzen da.",
+    "porque": "Zalantza metodikoa borondatezkoa, behin-behinekoa eta erradikala da, eta hondo bat aurkitzen du: zalantza egiten dut; beraz, pentsatzen dut; beraz, banaiz. Hortik, Jainkoaren bermearekin, dena ziurtasunez berreraikitzen da.",
     "biografia": "descartes"
    },
    {
@@ -352,7 +352,7 @@ const DILEMAS = [
    "unidad": "hf-racionalismo"
   },
   "preguntas": [
-   "«Pentsatzen dut, beraz banaiz» horrek pentsatzen duena salbatzen du. Eta gainerakoa? Descartesek Jainkoa behar du mundua berreskuratzeko: tranpa da ala zintzotasuna?",
+   "«Pentsatzen dut; beraz, banaiz» horrek pentsatzen duena salbatzen du. Eta gainerakoa? Descartesek Jainkoa behar du mundua berreskuratzeko: tranpa da ala zintzotasuna?",
    "Dakizunetik zenbat dakizu zeure kabuz eta zenbat konfiantzaz? Bigarrenaz zalantza egin zenezake erotu gabe?",
    "Albiste faltsuak intentsitate txikiko jeinu maltzur bat dira. Zalantza kartesiarra haien aurkako metodo bat da, ala «dena da gezurra» delakorako ate bat?"
   ],

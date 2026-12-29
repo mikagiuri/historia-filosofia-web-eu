@@ -1393,7 +1393,7 @@ const POLEMICAS = [
   ],
   "pregunta": "Ba al dago giza naturarik? Justizia ideal erreal bat da, ala boterearen mozorro bat?",
   "contexto": "Fons Elders filosofoak eztabaida-sorta bat antolatu zuen Herbehereetako telebistarako, ikusleen aurrean. Chomsky, hizkuntzalari estatubatuarra, Vietnamgo gerraren aurka egoteagatik zen ezaguna; Foucaultek, filosofo frantziarrak, jakintzak eta boterek pertsonak nola moldatzen dituzten aztertzen zuen. 68ko Maiatzetik hiru urtera izan zen.",
-  "tesis_a": "Chomskyk zioen haurrek hain datu gutxirekin ikasten dutela hitz egiten, ezen jaiotzetiko gaitasun batekin jaio behar baitute. Era berean, badago giza natura bat, sormen- eta askatasun-desio bat duena, eta hortik abiatuta indarrean dauden legeena baino justizia hobe batera jo daiteke.",
+  "tesis_a": "Chomskyk zioen haurrek hain datu gutxirekin ikasten dutela hitz egiten, ezen jaiotzatiko gaitasun batekin jaio behar baitute. Era berean, badago giza natura bat, sormen- eta askatasun-desio bat duena, eta hortik abiatuta indarrean dauden legeena baino justizia hobe batera jo daiteke.",
   "tesis_b": "Foucaultek mesfidantza zion «giza natura» ideiari: garai bakoitzak fabrikatzen duen kontzeptu gisa ikusten zuen. Justiziaren ideiak klase-gizarte baten barruan sortzen dira, eta borroka politikoa hobeto ulertzen da botere-terminoetan.",
   "cita_b": {
    "t": "Gerra irabazteko egiten da, ez zuzena delako.",

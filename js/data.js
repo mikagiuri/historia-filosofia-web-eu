@@ -412,7 +412,7 @@ const DECKS = {
    ],
    [
     "💡",
-    "«Pentsatzen dut, beraz banaiz.»",
+    "«Pentsatzen dut; beraz, banaiz.»",
     "Descartes — Cogito ergo sum (Meditazioak II)"
    ],
    [
@@ -900,7 +900,7 @@ const DECKS = {
    ],
    [
     "🧠",
-    "Jaiotzetiko ideiak",
+    "Jaiotzatiko ideiak",
     "Arrazoiak jaiotzatik dituen ideiak (arrazionalismoa); Kantek baztertu egiten ditu."
    ],
    [
@@ -1022,8 +1022,8 @@ const DECKS = {
    ],
    [
     "🧠",
-    "Zein da Descartesen eta Kanten arteko alde nagusia jaiotzetiko ideiei dagokienez?",
-    "Descartesek uste du jaiotzetiko ideiek eduki objektiboa ematen dutela (adib., Jainkoa); Kantek, aldiz, dio «a priori» formek ez dutela edukirik eta esperientzia posiblea egituratzeko baino ez dutela balio."
+    "Zein da Descartesen eta Kanten arteko alde nagusia jaiotzatiko ideiei dagokienez?",
+    "Descartesek uste du jaiotzatiko ideiek eduki objektiboa ematen dutela (adib., Jainkoa); Kantek, aldiz, dio «a priori» formek ez dutela edukirik eta esperientzia posiblea egituratzeko baino ez dutela balio."
    ],
    [
     "🧠",
@@ -1185,7 +1185,7 @@ const DECKS = {
    [
     "⚖️",
     "Descartesen arabera, zein da ezagutza-modurik fidagarriena?",
-    "Jaiotzetiko ideiak, esperientziatik eratortzen ez direnak, existitze hutsagatik ditugunak."
+    "Jaiotzatiko ideiak, esperientziatik eratortzen ez direnak, existitze hutsagatik ditugunak."
    ],
    [
     "⚖️",
@@ -1224,13 +1224,13 @@ const DECKS = {
    ],
    [
     "⚖️",
-    "Zein da Descartesen «Cogito, ergo sum» («Pentsatzen dut, beraz banaiz») argudioaren oinarria?",
+    "Zein da Descartesen «Cogito, ergo sum» («Pentsatzen dut; beraz, banaiz») argudioaren oinarria?",
     "Zalantzan nagoen bitartean, zalantza egiten duen subjektu pentsatzaile baten existentzia ukaezina da, eta hori da ezagutzaren lehen egia ziurra."
    ],
    [
     "⚖️",
-    "Zein da enpirismoaren jarrera ezagutzaren teorian jaiotzetiko ideien aurrean?",
-    "Jaiotzetiko ideien existentzia erabat ukatzen du."
+    "Zein da enpirismoaren jarrera ezagutzaren teorian jaiotzatiko ideien aurrean?",
+    "Jaiotzatiko ideien existentzia erabat ukatzen du."
    ],
    [
     "⚖️",
@@ -1249,7 +1249,7 @@ const DECKS = {
    ],
    [
     "⚖️",
-    "Zer dira «jaiotzetiko ideiak» arrazionalistentzat?",
+    "Zer dira «jaiotzatiko ideiak» arrazionalistentzat?",
     "Esperientziatik ez datozen ideiak, gizakiak berez dituenak, perfekzioaren ideia esaterako."
    ],
    [
@@ -1260,7 +1260,7 @@ const DECKS = {
    [
     "⚖️",
     "Zerk definitzen du arrazionalismoa filosofia modernoan?",
-    "Ezagutzaren iturri nagusia arrazoia dela eta jaiotzetiko ideiak existitzen direla dioen korronte filosofikoa."
+    "Ezagutzaren iturri nagusia arrazoia dela eta jaiotzatiko ideiak existitzen direla dioen korronte filosofikoa."
    ],
    [
     "⚖️",
@@ -1280,7 +1280,7 @@ const DECKS = {
    [
     "🧠",
     "Innatismoa",
-    "Jaiotzetiko ideien doktrina (arrazionalismoa)."
+    "Jaiotzatiko ideien doktrina (arrazionalismoa)."
    ],
    [
     "🧠",
@@ -2208,7 +2208,7 @@ const DECKS = {
    ],
    [
     "💪",
-    "Botere-nahia",
+    "Boterearen nahimena",
     "Gainditzeko eta baieztatzeko bulkada."
    ],
    [
@@ -3573,7 +3573,7 @@ const QUIZZES = {
      "Egiazko ezagutza enpirikoki egiazta daitekeena baino ez da.",
      "Metafisika zientzia gorena da.",
      "Zientzia teologiaren mende jartzen da.",
-     "Jaiotzetiko ideiak nahikoa dira."
+     "Jaiotzatiko ideiak nahikoa dira."
     ],
     "a": 0,
     "fb": "Positibismoak jakintza gertaera egiaztagarrietara murrizten du, metafisika baztertuz."
@@ -3795,7 +3795,7 @@ const QUIZZES = {
      "Adimena Jainkoak programatuta dagoela."
     ],
     "a": 2,
-    "fb": "Tabula rasa gogoa jaiotzean orri zuri bat dela esatea da: ideia guztiak esperientziatik datoz, ez jaiotzetiko ideietatik."
+    "fb": "Tabula rasa gogoa jaiotzean orri zuri bat dela esatea da: ideia guztiak esperientziatik datoz, ez jaiotzatiko ideietatik."
    },
    {
     "q": "Zein dira, Lockeren arabera, esperientziaren bi iturburuak?",
@@ -3845,12 +3845,12 @@ const QUIZZES = {
     "q": "Zer da Lockeren tabula rasa?",
     "o": [
      "Adimena, jaiotzean, esperientziaz betetzen den orri zuria da.",
-     "Adimenak jaiotzetiko ideiak ditu.",
+     "Adimenak jaiotzatiko ideiak ditu.",
      "Adimenak ideiak bakarrik sortzen ditu.",
      "Adimena jada idatzitako orri bat da."
     ],
     "a": 0,
-    "fb": "Lockerentzat ez dago jaiotzetiko ideiarik: ezagutza guztia esperientziatik dator."
+    "fb": "Lockerentzat ez dago jaiotzatiko ideiarik: ezagutza guztia esperientziatik dator."
    },
    {
     "q": "Zein dira esperientziaren bi iturriak Lockerengan?",
@@ -3940,12 +3940,12 @@ const QUIZZES = {
     "q": "Zein da Humeren enpirismoaren tesi nagusia?",
     "o": [
      "Ezagutza guztia esperientziatik dator.",
-     "Jaiotzetiko ideiak daude.",
+     "Jaiotzatiko ideiak daude.",
      "Arrazoiak esperientziarik gabe ezagutzen du.",
      "Metafisika zientzia gorena da."
     ],
     "a": 0,
-    "fb": "Humerentzat ez dago jaiotzetiko ideiarik: jakintza oro esperientziatik jaiotzen da."
+    "fb": "Humerentzat ez dago jaiotzatiko ideiarik: jakintza oro esperientziatik jaiotzen da."
    },
    {
     "q": "Zer dira inpresioak Humerengan?",
@@ -3974,7 +3974,7 @@ const QUIZZES = {
     "o": [
      "Pertzepzio aldakorren sorta edo jario bat.",
      "Substantzia aldaezin bat.",
-     "Jaiotzetiko ideia bat.",
+     "Jaiotzatiko ideia bat.",
      "Arima hilezkorra."
     ],
     "a": 0,
@@ -4012,13 +4012,13 @@ const QUIZZES = {
    {
     "q": "Zer azpimarratzen du enpirismoak?",
     "o": [
-     "Jaiotzetiko ideia guztiak onartzea.",
+     "Jaiotzatiko ideia guztiak onartzea.",
      "Esperientzia, behaketa eta zentzumenetatik abiatzea.",
      "Matematikak munduaren eduki osoa ematen duela.",
      "Substantzia bakarra dela ezagutza guztien abiapuntua."
     ],
     "a": 1,
-    "fb": "Enpirismoak defendatzen du ezagutza esperientziatik, behaketatik eta zentzumenetatik abiatzen dela, ez jaiotzetiko ideietatik."
+    "fb": "Enpirismoak defendatzen du ezagutza esperientziatik, behaketatik eta zentzumenetatik abiatzen dela, ez jaiotzatiko ideietatik."
    },
    {
     "q": "Zergatik da Humeren kausalitatearen kritika garrantzitsua?",
@@ -5436,7 +5436,7 @@ const QUIZZES = {
      "Generoa arauen eta ekintzen errepikapenaren bidez ekoizten dela.",
      "Generoa biologikoa eta finkoa dela.",
      "Ekonomikoa soilik dela.",
-     "Jaiotzetikoa dela."
+     "Jaiotzatikoa dela."
     ],
     "a": 0,
     "fb": "Performatibitateak erakusten du generoa egin egiten dela."
@@ -6888,16 +6888,16 @@ const QUIZZES = {
    {
     "q": "\"Cogito ergo sum\" esan nahi du:",
     "o": [
-     "Pentsatzen dut, beraz existitzen naiz.",
+     "Pentsatzen dut; beraz, existitzen naiz.",
      "Existitzen naiz, beraz pentsatzen dut.",
      "Zalantzatzen dut, beraz akats egiten dut.",
      "Pentsatzen dut, beraz Jainkoa existitzen da."
     ],
     "a": 0,
-    "fb": "Erantzun zuzena: Pentsatzen dut, beraz existitzen naiz."
+    "fb": "Erantzun zuzena: Pentsatzen dut; beraz, existitzen naiz."
    },
    {
-    "q": "Jaiotzetiko ideiak (innatae) dira:",
+    "q": "Jaiotzatiko ideiak (innatae) dira:",
     "o": [
      "Jainkoa eta triangelua.",
      "Eguzkia eta beroa.",
@@ -10169,7 +10169,7 @@ const QUIZZES = {
     "o": [
      "Platon: ezagutza eta purifikazioa; Aristoteles: ohitura eta erdibidea",
      "Platon: ohitura eta erdibidea; Aristoteles: ezagutza eta purifikazioa",
-     "Platon: hiriaren hitzarmena; Aristoteles: dohain natural eta jaiotzetikoa",
+     "Platon: hiriaren hitzarmena; Aristoteles: dohain natural eta jaiotzatikoa",
      "Platon: jainkoei obeditzea; Aristoteles: plazerren kalkulua"
     ],
     "a": 0,
@@ -12041,7 +12041,7 @@ const QUIZZES = {
      "Ezagutza arrazoian edo esperientzian sortzen den"
     ],
     "a": 3,
-    "fb": "Talka epistemologikoa da: arrazionalismoak jakintzaren jatorria arrazoian eta jaiotzetiko ideietan kokatzen du; enpirismoak, esperientzian eta inpresioetan."
+    "fb": "Talka epistemologikoa da: arrazionalismoak jakintzaren jatorria arrazoian eta jaiotzatiko ideietan kokatzen du; enpirismoak, esperientzian eta inpresioetan."
    },
    {
     "q": "Zergatik eusten dio cogitoak jeinu gaiztoaren hipotesiari ere?",
@@ -12070,14 +12070,14 @@ const QUIZZES = {
     "o": [
      "Batzuetan engainatzen dutelako eta, beraz, ez dutelako ziurtasun absoluturik ematen",
      "Elizak debekatzen zuelako zentzumen-esperientzian oinarritzea",
-     "Haien datuak jaiotzetiko ideien kopia ahulak direlako",
+     "Haien datuak jaiotzatiko ideien kopia ahulak direlako",
      "Ohiturak hautematen duten guztia desitxuratzen duelako"
     ],
     "a": 0,
     "fb": "Descartesek zalantza orotik haragoko jakintza bilatzen du; zentzumenek batzuetan engainatzen dutenez, ezin dute oinarri seguru gisa balio."
    },
    {
-    "q": "Zergatik dira jaiotzetiko ideiak jakintza seguruaren oinarria Descartesentzat?",
+    "q": "Zergatik dira jaiotzatiko ideiak jakintza seguruaren oinarria Descartesentzat?",
     "o": [
      "Behaketa errepikatu ugariren ondoren lortzen direlako",
      "Inpresio bizien kopia fidelak direlako",
@@ -12085,7 +12085,7 @@ const QUIZZES = {
      "Arrazoiak jaiotzetik dituelako"
     ],
     "a": 3,
-    "fb": "Jaiotzetiko ideiak (Jainkoarena edo egia matematikoak, esaterako) ez daude engainatzen duten zentzumenen menpe: arrazoiak jaiotzetik ditu."
+    "fb": "Jaiotzatiko ideiak (Jainkoarena edo egia matematikoak, esaterako) ez daude engainatzen duten zentzumenen menpe: arrazoiak jaiotzetik ditu."
    },
    {
     "q": "Zer esan nahi du matematika Descartesentzat ezagutzaren eredua izateak?",
@@ -12112,7 +12112,7 @@ const QUIZZES = {
    {
     "q": "Humeren arabera, zer ordenatan agertzen dira gogoan inpresioak eta ideiak?",
     "o": [
-     "Lehenik, jaiotzetiko ideiak; gero, haiek berresten dituzten inpresioak",
+     "Lehenik, jaiotzatiko ideiak; gero, haiek berresten dituzten inpresioak",
      "Biak batera sortzen dira, indar eta bizitasun berarekin",
      "Ideiak arrazoitik sortzen dira, eta inpresioak, irudimenetik",
      "Lehenik, inpresioak; haietatik gogoak ideiak osatzen ditu"
@@ -12123,7 +12123,7 @@ const QUIZZES = {
    {
     "q": "Zer irizpide eskaintzen du Humek ideia batek edukia duen jakiteko?",
     "o": [
-     "Jaiotzetiko ideia batetik dedukitu ahal izatea",
+     "Jaiotzatiko ideia batetik dedukitu ahal izatea",
      "Pentsatzean kontraesanik ez sortzea",
      "Aurretiko inpresioren batetik etortzea",
      "Pertsona gehienek onartzea"
@@ -12146,7 +12146,7 @@ const QUIZZES = {
     "q": "Zerk ezaugarritzen ditu egitate-kontuak Humerengan?",
     "o": [
      "Beharrezkoak dira eta haien ezeztapena kontraesankorra da",
-     "Jaiotzetikoak dira eta inolako esperientziarik gabe ezagutzen dira",
+     "Jaiotzatikoak dira eta inolako esperientziarik gabe ezagutzen dira",
      "Kontingenteak dira eta a posteriori ezagutzen dira",
      "Egia matematikoak dira, a priori ezagutzen direnak"
     ],
@@ -12158,7 +12158,7 @@ const QUIZZES = {
     "o": [
      "Bihar aterako ez dela pentsatzea ez delako kontraesankorra",
      "A priori froga daitekeen egia matematikoa delako",
-     "Arrazoiak berez duen jaiotzetiko ideia delako",
+     "Arrazoiak berez duen jaiotzatiko ideia delako",
      "Iraganeko esperientzian inolako oinarririk ez duelako"
     ],
     "a": 0,
@@ -12168,7 +12168,7 @@ const QUIZZES = {
     "q": "Zer dio Humeren emotibismoak judizio moralei buruz?",
     "o": [
      "Munduko egitate objektiboak deskribatzen dituztela",
-     "Arrazoiaren jaiotzetiko egietatik ondorioztatzen direla",
+     "Arrazoiaren jaiotzatiko egietatik ondorioztatzen direla",
      "Jainkoak errebelatutako legearen mende daudela",
      "Sentimenduak adierazten dituztela, ez egitateak"
     ],
@@ -12184,7 +12184,7 @@ const QUIZZES = {
      "Esperientziatik lortutako egitatezko egia bat da"
     ],
     "a": 1,
-    "fb": "Cogitoa da lehen ziurtasun zalantzaezina; hartatik abiatuta berreraikitzen du Descartesek jakintza, jaiotzetiko ideietan oinarrituta."
+    "fb": "Cogitoa da lehen ziurtasun zalantzaezina; hartatik abiatuta berreraikitzen du Descartesek jakintza, jaiotzatiko ideietan oinarrituta."
    },
    {
     "q": "Zertan dira kontrakoak Descartes eta Hume kausalitateari dagokionez?",
@@ -12203,7 +12203,7 @@ const QUIZZES = {
      "Biek kontingentetzat dituzte, baina Humek bakarrik oinarritzen ditu esperientzian",
      "Descartesek betiko uzten ditu zalantzan, eta Humek ohituran oinarritzen ditu",
      "Biek beharrezkotzat dituzte, baina Humek ez ditu jakintza osoaren eredu egiten",
-     "Humek jaiotzetikotzat ditu, eta Descartesek, a posteriori egiatzat"
+     "Humek jaiotzatikotzat ditu, eta Descartesek, a posteriori egiatzat"
     ],
     "a": 2,
     "fb": "Humerentzat matematikak ideien arteko harremanak dira, beharrezkoak eta a priori, baina haren ezagutza-eredua behaketa da, ez matematika, Descartesengan bezala."
@@ -12234,7 +12234,7 @@ const QUIZZES = {
     "q": "Zer dute komunean Descartesek eta Humek, desberdintasunak gorabehera?",
     "o": [
      "Biak gogoan dagoenetik abiatzen dira: ideiak edo pertzepzioak",
-     "Biek onartzen dituzte jaiotzetiko ideiak ezagutza osoaren oinarri",
+     "Biek onartzen dituzte jaiotzatiko ideiak ezagutza osoaren oinarri",
      "Biek behaketa enpirikoa hartzen dute jakintzaren eredutzat",
      "Biek uste dute lotura kausala arrazoiarentzat ebidentea dela"
     ],
@@ -12244,13 +12244,13 @@ const QUIZZES = {
    {
     "q": "Descartesen innatismoaren aurrean, zer dio Humek?",
     "o": [
-     "Jainkoaren ideia bakarrik dela jaiotzetikoa eta gainerako guztiak eskuratuak direla",
-     "Jaiotzetiko ideiak indukzioaren bidez aurkitzen direla",
-     "Matematikak direla jaiotzetiko ideia bakarrak",
-     "Ez dagoela jaiotzetiko ideiarik: dena esperientziatik dator"
+     "Jainkoaren ideia bakarrik dela jaiotzatikoa eta gainerako guztiak eskuratuak direla",
+     "Jaiotzatiko ideiak indukzioaren bidez aurkitzen direla",
+     "Matematikak direla jaiotzatiko ideia bakarrak",
+     "Ez dagoela jaiotzatiko ideiarik: dena esperientziatik dator"
     ],
     "a": 3,
-    "fb": "Humek kontrako aldetik erantzuten du: ez dago jaiotzetiko ideiarik, eta ezagutza oro esperientziatik dator."
+    "fb": "Humek kontrako aldetik erantzuten du: ez dago jaiotzatiko ideiarik, eta ezagutza oro esperientziatik dator."
    },
    {
     "q": "Amets oso errealista baten ondoren, pertsona batek galdetzen dio bere buruari ea orain ere filosofia-klasea amesten ari ez ote den. Zalantza kartesiarraren zein urrats erreproduzitzen du?",
@@ -12267,7 +12267,7 @@ const QUIZZES = {
     "q": "Haur batek askotan ikusten du suak erretzen duela, eta hurrengoan ere erreko duela espero du. Nola azalduko luke Humek itxaropen hori?",
     "o": [
      "Arrazoiak atzematen duen lotura beharrezko baten bidez",
-     "Kausa eta efektuaren jaiotzetiko ideia baten bidez",
+     "Kausa eta efektuaren jaiotzatiko ideia baten bidez",
      "Errepikapenak sortzen duen ohituraren bidez",
      "A priori ideien arteko harreman baten bidez"
     ],
@@ -12277,7 +12277,7 @@ const QUIZZES = {
    {
     "q": "Marcosek bere bizitza gidatzen duen «patuaz» hitz egiten du, baina ez du ideia hori zer esperientziatik datorren adierazteko gai. Zer esango luke Humek?",
     "o": [
-     "Jaiotzetiko ideia bat dela eta, beraz, segurua",
+     "Jaiotzatiko ideia bat dela eta, beraz, segurua",
      "Ideia hutsa dela, atzean inpresiorik gabe",
      "Ideien arteko harreman beharrezkoa dela",
      "Egiazkoa dela kontraesankorra ez bada"
@@ -12334,7 +12334,7 @@ const QUIZZES = {
     "o": [
      "Enpirismoa, bere metodo induktiboarekin",
      "Arrazionalismoa, bere metodo deduktiboarekin",
-     "Innatismoa, jaiotzetiko ideietatik abiatzen dena",
+     "Innatismoa, jaiotzatiko ideietatik abiatzen dena",
      "Zalantza metodikoa, oinarri bat bilatzen duena"
     ],
     "a": 0,
@@ -12345,7 +12345,7 @@ const QUIZZES = {
     "o": [
      "Aldaketen azpian berdin irauten duen ni substantzial bat",
      "Intuizio arrazionalaren bidez ezagutzen den substantzia pentsatzailea",
-     "Arrazoiak jaiotzetik duen jaiotzetiko ideia bat",
+     "Arrazoiak jaiotzetik duen jaiotzatiko ideia bat",
      "Pertzepzio-sorta bat, substantzia iraunkorrik gabe"
     ],
     "a": 3,
@@ -13548,13 +13548,13 @@ const QUIZZES = {
    {
     "q": "Zer esan nahi du arrazoi ilustratua enpirikoa eta analitikoa izateak?",
     "o": [
-     "Dena jaiotzetiko ideietatik deduzitzen duela, esperientziara jo gabe.",
+     "Dena jaiotzatiko ideietatik deduzitzen duela, esperientziara jo gabe.",
      "Gertaerak zuzen interpretatzeko errebelazioan oinarritzen dela.",
      "Gertaera behagarrietatik abiatzen dela eta ulertzeko zatitu egiten dituela.",
      "Errealitatea azaltzeari uko egin eta sentimenduak deskribatzera mugatzen dela."
     ],
     "a": 2,
-    "fb": "Arrazoi ilustratua enpirikoa eta analitikoa da: gertaeretatik abiatzen da, jaiotzetiko ideietatik deduzitzen duen arrazionalismoa ez bezala."
+    "fb": "Arrazoi ilustratua enpirikoa eta analitikoa da: gertaeretatik abiatzen da, jaiotzatiko ideietatik deduzitzen duen arrazionalismoa ez bezala."
    },
    {
     "q": "Arrazoi ilustratua kritikoa da. Zer jartzen du azterketaren mende?",
@@ -14006,7 +14006,7 @@ const QUIZZES = {
    {
     "q": "Kanten arabera, ezagutzak bi baldintza behar ditu. Zeintzuk dira?",
     "o": [
-     "Jaiotzetiko ideiak eta frogapen deduktiboa",
+     "Jaiotzatiko ideiak eta frogapen deduktiboa",
      "Inpresio sentikorrak eta ohitura edo usadioa",
      "Fede errebelatua eta arrazoimen naturala",
      "A posteriori materia eta a priori forma"
@@ -14019,7 +14019,7 @@ const QUIZZES = {
     "o": [
      "Materia, esperientziatik jasotzen duena",
      "Forma, a priori ezartzen duena",
-     "Jainkoak sortutako jaiotzetiko ideiak",
+     "Jainkoak sortutako jaiotzatiko ideiak",
      "Objektuek uzten dituzten inpresioak"
     ],
     "a": 1,
@@ -14053,7 +14053,7 @@ const QUIZZES = {
      "Errealitatea bere baitan, esperientzia posibletik kanpo dagoena",
      "Errealitatea esperientzian agertzen zaigun bezala",
      "Adimenaren kontzeptu huts bat, kausalitatea bezalakoa",
-     "Arrazoimenak argi atzematen duen jaiotzetiko ideia bat"
+     "Arrazoimenak argi atzematen duen jaiotzatiko ideia bat"
     ],
     "a": 0,
     "fb": "Noumenoa errealitatea bere baitan da, ezagutezina. Errealitatea agertzen den bezala fenomenoa da."
@@ -14072,7 +14072,7 @@ const QUIZZES = {
    {
     "q": "Fenomenoa errealitatea agertzen zaigun bezala da. Zerk antolatzen du, Kanten arabera?",
     "o": [
-     "Jainkoak adimenean jartzen dituen jaiotzetiko ideiek",
+     "Jainkoak adimenean jartzen dituen jaiotzatiko ideiek",
      "Espazioak, denborak eta kategoriek",
      "Inpresioak elkartzeko ohiturak",
      "Mundu adigarriko forma betierekoek"
@@ -14151,7 +14151,7 @@ const QUIZZES = {
     "o": [
      "Kantek arrazoimena esperientziaren eremura mugatzen du",
      "Kantek ukatu egiten du inolako a priori ezagutzarik dagoenik",
-     "Kantek jakintza guztia jaiotzetiko ideietatik dedukitzen du",
+     "Kantek jakintza guztia jaiotzatiko ideietatik dedukitzen du",
      "Kantek ezagutza inpresio sentigarrietara murrizten du"
     ],
     "a": 0,
@@ -14184,7 +14184,7 @@ const QUIZZES = {
     "o": [
      "Zentzumenek engainatu egiten gaituztela eta arrazoimenaz soilik fidatu behar dugula",
      "Gauzak subjektuaren formen bidez soilik ezagutzen ditugula",
-     "Kolorea Jainkoak jarritako jaiotzetiko ideia bat dela",
+     "Kolorea Jainkoak jarritako jaiotzatiko ideia bat dela",
      "Errealitatea bere baitan kolore urdinekoa dela"
     ],
     "a": 1,
@@ -14206,7 +14206,7 @@ const QUIZZES = {
     "o": [
      "Metafisika ezin da zientzia izan",
      "Arrazoimenak a priori frogatzen du Jainkoa existitzen dela",
-     "Dena jaiotzetiko ideietatik dator",
+     "Dena jaiotzatiko ideietatik dator",
      "Arima a priori forma bat da"
     ],
     "a": 0,
@@ -14261,7 +14261,7 @@ const QUIZZES = {
     "o": [
      "Ezagutza oro esperientziatik dator",
      "Dena arrazoimenetik dedukitzen da a priori",
-     "Jainkoak jarritako jaiotzetiko ideiak daude",
+     "Jainkoak jarritako jaiotzatiko ideiak daude",
      "Fenomenoak baino ez ditugu ezagutzen, ez gauzak bere baitan"
     ],
     "a": 3,
@@ -14836,11 +14836,11 @@ const QUIZZES = {
     "o": [
      "Oinarri ekonomikoa eta gainegitura",
      "Plazer-printzipioa eta errealitate-printzipioa",
-     "Bizitzaren eta heriotzaren bulkadak",
+     "Bizitzaren eta heriotzaren pultsioak",
      "Dionisiakoa eta apolineoa"
     ],
     "a": 2,
-    "fb": "Freudek oinarrizko bi bulkada bereizten ditu: Eros, bizitzaren bulkada, eta Tanatos, heriotzarena."
+    "fb": "Freudek oinarrizko bi pultsio bereizten ditu: Eros, bizitzaren pultsioa, eta Tanatos, heriotzarena."
    },
    {
     "q": "Freuden arabera, zergatik ez da gizakia inoiz guztiz zoriontsu izango zibilizazioan?",
@@ -14939,7 +14939,7 @@ const QUIZZES = {
      "Klaseak ezabatuko dituen iraultza proposatzen dute"
     ],
     "a": 2,
-    "fb": "Nietzschek instintua goresten du (dionisiakoa), eta Freudek erakusten du Elloak eta bulkadek psikearen zati handi bat gobernatzen dutela."
+    "fb": "Nietzschek instintua goresten du (dionisiakoa), eta Freudek erakusten du Elloak eta pultsioek psikearen zati handi bat gobernatzen dutela."
    },
    {
     "q": "Langile batek pieza bera errepikatzen du egun osoan, ez du ezer erabakitzen eta ez du inoiz azken produktua ikusten, beste batek irabaziz saltzen duena. Marxen zer kontzeptuk deskribatzen du haren egoera?",
@@ -15011,7 +15011,7 @@ const QUIZZES = {
     "q": "Politikari batek dio pobrezia Jainkoaren nahia dela eta pobreak zeruan sarituko dituztela. Nola interpretatuko luke Marxek diskurtso hori?",
     "o": [
      "Matxinada galgatzen duen kontsolamendu erlijioso gisa",
-     "Heriotzaren bulkadaren sintoma gisa",
+     "Heriotzaren pultsioaren sintoma gisa",
      "Bizitza den bezala baieztatzeko modu gisa",
      "Guztientzat unibertsala eta beharrezkoa den egia moral gisa"
     ],
@@ -15105,13 +15105,13 @@ const QUIZZES = {
    {
     "q": "Zer testuingurutan idazten du Marxek kapitalismoaren kritika?",
     "o": [
-     "XIX. mendean, Industria Iraultzaren betean, proletalgoaren esplotazioaren aurrean.",
+     "XIX. mendean, Industria Iraultzaren betean, proletariotzaren esplotazioaren aurrean.",
      "Mundu-gerren, holokaustoaren eta totalitarismoen ondoren.",
      "Ilustrazioan, absolutismo monarkikoaren aurrean.",
      "Gerra Hotzean, mehatxu nuklearraren aurrean."
     ],
     "a": 0,
-    "fb": "Marxek XIX. mendean idazten du, Industria Iraultzaren betean, eta proletalgoaren esplotazioan jartzen du kritikaren ardatza."
+    "fb": "Marxek XIX. mendean idazten du, Industria Iraultzaren betean, eta proletariotzaren esplotazioan jartzen du kritikaren ardatza."
    },
    {
     "q": "Teoriaren arabera, alienazioak hainbat gauzatatik bereizten du langilea. Zein EZ da horien artean agertzen?",
@@ -15136,7 +15136,7 @@ const QUIZZES = {
     "fb": "Gainbalioa langileak jasotzen duenaz gain ekoizten duen balioa da, eta ekoizpen-bitartekoen jabeak gordetzen du."
    },
    {
-    "q": "Kapitalismoan, Marxen arabera, zer du proletalgoak?",
+    "q": "Kapitalismoan, Marxen arabera, zer du proletariotzak?",
     "o": [
      "Ekoizpen-bitartekoak eta lantegiak.",
      "Bere lan-indarra soilik.",
@@ -15144,7 +15144,7 @@ const QUIZZES = {
      "Gurasoengandik heredatutako lur txikiak."
     ],
     "a": 1,
-    "fb": "Burgesiak ditu ekoizpen-bitartekoak; proletalgoak bere lan-indarra baino ez du, eta soldata baten truke saltzen du."
+    "fb": "Burgesiak ditu ekoizpen-bitartekoak; proletariotzak bere lan-indarra baino ez du, eta soldata baten truke saltzen du."
    },
    {
     "q": "Nola proposatzen du Marxek esplotazio kapitalista gainditzea?",
@@ -15155,7 +15155,7 @@ const QUIZZES = {
      "Pobreenei laguntzen dien ongizate-estatu batekin."
     ],
     "a": 2,
-    "fb": "Marxek klaserik gabeko gizarte komunista batera eramango duen proletalgoaren iraultza defendatzen du; beste bideak Popper, Habermas eta Rawlsenak dira."
+    "fb": "Marxek klaserik gabeko gizarte komunista batera eramango duen proletariotzaren iraultza defendatzen du; beste bideak Popper, Habermas eta Rawlsenak dira."
    },
    {
     "q": "Norena da esaldi hau: «Filosofoek mundua interpretatu besterik ez dute egin; kontua, ordea, hura eraldatzea da»?",
@@ -15359,7 +15359,7 @@ const QUIZZES = {
     "q": "Nola bereizten dira Marx eta Habermas emantzipaziorako bideari dagokionez?",
     "o": [
      "Marxek iraultzan du konfiantza; Habermasek, demokrazia deliberatiboan.",
-     "Marxek elkarrizketan du konfiantza; Habermasek, proletalgoaren iraultzan.",
+     "Marxek elkarrizketan du konfiantza; Habermasek, proletariotzaren iraultzan.",
      "Biek erreforma txiki, mailakatu eta esperimentaletan dute konfiantza.",
      "Marxek ongizate-estatuan du konfiantza; Habermasek, merkatuan."
     ],
@@ -15391,7 +15391,7 @@ const QUIZZES = {
    {
     "q": "Gaiaren arabera, zer dute komunean Popperrek eta Arendtek?",
     "o": [
-     "Biek proletalgoaren iraultza defendatzen dute.",
+     "Biek proletariotzaren iraultza defendatzen dute.",
      "Biek legeak ezjakintasunaren estalkiarekin aukeratzea proposatzen dute.",
      "Biek kultura-industrian zentratzen dute beren analisia.",
      "Biek totalitarismoaren inguruan hausnartzen dute kritikoki."
@@ -15576,7 +15576,7 @@ const QUIZZES = {
     "o": [
      "Frantziako Iraultzak eta Antzinako Erregimenaren erorketak",
      "Mundu-gerrek eta XX. mendeko totalitarismoek",
-     "Industria Iraultzak eta proletalgoaren sorrerak",
+     "Industria Iraultzak eta proletariotzaren sorrerak",
      "Katolikoen eta protestanteen arteko erlijio-gerrek"
     ],
     "a": 1,
@@ -16334,7 +16334,7 @@ const QUIZZES = {
     "fb": "Larritasunak agerian uzten du ez dagoela oinarri absoluturik eta gure aukeren arduradun garela."
    },
    {
-    "q": "Zer adierazi nahi du Unamunok «Maite dut, beraz banaiz» esatean?",
+    "q": "Zer adierazi nahi du Unamunok «Maite dut; beraz, banaiz» esatean?",
     "o": [
      "Jainkoarenganako maitasuna Jainkoa existitzen denaren froga dela.",
      "Arrazoiak frogatzen duela arima hilezkorra dela.",
@@ -16342,7 +16342,7 @@ const QUIZZES = {
      "Norbaitek hautematen duena bakarrik existitzen dela."
     ],
     "a": 2,
-    "fb": "Unamunok «pentsatzen dut, beraz banaiz» esaldiari kontrajartzen dio bere formula: hezur-haragizko gizakia definitzen duena sentitzea da, ez arrazoitze abstraktua."
+    "fb": "Unamunok «pentsatzen dut; beraz, banaiz» esaldiari kontrajartzen dio bere formula: hezur-haragizko gizakia definitzen duena sentitzea da, ez arrazoitze abstraktua."
    },
    {
     "q": "Zergatik proposatzen du Ortegak «bizi-arrazoia»?",
@@ -16894,7 +16894,7 @@ const QUIZZES = {
     "q": "Iragarki batean neskatoak panpinak zaintzen ageri dira «berez ateratzen zaielako». Zer objekzio egingo luke Beauvoirrek?",
     "o": [
      "Neskatoek mutikoen jostailuekin bakarrik jolastu beharko luketela",
-     "Zaintzeko sena jaiotzetikoa dela eta horregatik ez dagoela iragarri beharrik",
+     "Zaintzeko sena jaiotzatikoa dela eta horregatik ez dagoela iragarri beharrik",
      "Rol hori kulturan ikasten dela eta ez duela emakumearen biologiak agintzen",
      "Jolasak ez duela eraginik helduaren identitatearen eraketan"
     ],
@@ -19620,7 +19620,7 @@ const QUIZZES = {
    {
     "q": "Descartesen ezagutzaren egituran, zer eginkizun dute, hurrenez hurren, intuizioak eta dedukzioak?",
     "o": [
-     "Lehenak zentzumenak aztertzen ditu; bigarrenak, jaiotzetiko ideiak",
+     "Lehenak zentzumenak aztertzen ditu; bigarrenak, jaiotzatiko ideiak",
      "Lehenak printzipioak ematen ditu; bigarrenak, ondorioak",
      "Lehena beti da zalantzagarria; bigarrena, beti zalantzaezina",
      "Lehena moralari aplikatzen zaio; bigarrena, fisikari"
@@ -19687,7 +19687,7 @@ const QUIZZES = {
     "q": "Ikasle batek sirena bat irudikatzen du emakume baten irudia arrain batenarekin batuz. Descartesentzat, zer ideia mota da hori?",
     "o": [
      "Ideia adbentizio bat",
-     "Jaiotzetiko ideia bat",
+     "Jaiotzatiko ideia bat",
      "Ideia sinple bat",
      "Ideia faktizio bat"
     ],
@@ -19699,7 +19699,7 @@ const QUIZZES = {
     "o": [
      "Jatorri duen inpresio argirik ez duen kontzeptu bat",
      "Gainerako guztiari eusten dion oinarrizko errealitatea",
-     "Giza arrazoiaren jaiotzetiko printzipio bat",
+     "Giza arrazoiaren jaiotzatiko printzipio bat",
      "Materiaren oinarri beharrezkoa"
     ],
     "a": 0,
@@ -19731,7 +19731,7 @@ const QUIZZES = {
     "q": "Zer dira, Leibnizentzat, monadak?",
     "o": [
      "Ziurtasuna lortzeko metodoaren arauak",
-     "Giza adimenaren jaiotzetiko ideiak",
+     "Giza adimenaren jaiotzatiko ideiak",
      "Substantziaren hiru maila kartesiarrak",
      "Substantzia sinpleak, aktiboak eta zatiezinak"
     ],
@@ -19837,7 +19837,7 @@ const QUIZZES = {
     "q": "Gai honetako terminoen taularen arabera, zerk ezaugarritzen du errealitatearen azken oinarria metafisika modernoan?",
     "o": [
      "Bere kabuz existitu ahal izateak, beste ezeren beharrik gabe",
-     "Jainkoak adimenean grabatutako jaiotzetiko ideia bat izateak",
+     "Jainkoak adimenean grabatutako jaiotzatiko ideia bat izateak",
      "Objektuen bigarren mailako kualitate bat izateak",
      "Natura bakarraren modu zehatz bat izateak"
     ],
@@ -19891,7 +19891,7 @@ const QUIZZES = {
    {
     "q": "Nola deskribatzen du Lockek adimena jaiotzen garen unean?",
     "o": [
-     "Jaiotzetiko ideiaz betetako biltegi gisa",
+     "Jaiotzatiko ideiaz betetako biltegi gisa",
      "Esperientziak pixkanaka betetzen duen orri zuri gisa",
      "Jada osatuta dagoen substantzia pentsatzaile gisa",
      "Aldez aurretiko printzipio logikoen multzo gisa"
@@ -19900,7 +19900,7 @@ const QUIZZES = {
     "fb": "Lockek dio jaiotzean adimena tabula rasa dela, esperientziak idazten duen orri zuri bat."
    },
    {
-    "q": "Zer argudio erabiltzen du Lockek jaiotzetiko ideiak ukatzeko?",
+    "q": "Zer argudio erabiltzen du Lockek jaiotzatiko ideiak ukatzeko?",
     "o": [
      "Arrazoia dela jakintzaren iturri seguru bakarra",
      "Jainkoak zuzenean bermatzen dituela",
@@ -19908,7 +19908,7 @@ const QUIZZES = {
      "Irudimenak esperientziarik gabe fabrikatzen dituela"
     ],
     "a": 2,
-    "fb": "Lockek jaiotzetiko ideiak ukatzen ditu adostasun unibertsalik ez dagoela adieraziz: haurrek eta beste herri batzuek ez dituzte."
+    "fb": "Lockek jaiotzatiko ideiak ukatzen ditu adostasun unibertsalik ez dagoela adieraziz: haurrek eta beste herri batzuek ez dituzte."
    },
    {
     "q": "Lockeren arabera, zer bi iturritatik dator adimenaren eduki guztia?",
@@ -19937,7 +19937,7 @@ const QUIZZES = {
     "o": [
      "Objektuan bertan, hautematen dugun bezala",
      "Gure pertzepzioan, efektu subjektibo gisa",
-     "Substantzia pentsatzailean, jaiotzetiko ideia gisa",
+     "Substantzia pentsatzailean, jaiotzatiko ideia gisa",
      "Naturan, propietate objektibo gisa"
     ],
     "a": 1,
@@ -19969,7 +19969,7 @@ const QUIZZES = {
     "q": "Zer ondorio erradikal ateratzen du Berkeleyk enpirismotik?",
     "o": [
      "Materia ez dela substantzia independente gisa existitzen",
-     "Ezagutza matematikoa jaiotzetikoa dela",
+     "Ezagutza matematikoa jaiotzatikoa dela",
      "Arima substantzia materiala dela",
      "Materia eta mugimendua baino ez daudela"
     ],
@@ -20025,7 +20025,7 @@ const QUIZZES = {
     "o": [
      "Intuizioari eta dedukzioari",
      "Oroimenari eta irudimenari",
-     "Jaiotzetiko ideiei eta ideia abentizioei",
+     "Jaiotzatiko ideiei eta ideia abentizioei",
      "Sentsazioari eta hausnarketari"
     ],
     "a": 3,
@@ -20687,7 +20687,7 @@ const QUIZZES = {
     "fb": "Ezagutza ez da osagai bakarra: sentimenak datuak ematen ditu, adimenak kategorien bidez pentsatzen ditu eta arrazoimenak batasuna bilatzen du."
    },
    {
-    "q": "Kantentzat, egitura batzuei «a priori» deitzeak ez du esan nahi jaiotzetiko ideiak direnik. Zer esan nahi du benetan?",
+    "q": "Kantentzat, egitura batzuei «a priori» deitzeak ez du esan nahi jaiotzatiko ideiak direnik. Zer esan nahi du benetan?",
     "o": [
      "Esperientzia errepikatuaren bidez ikasten direla",
      "Esperientzia zehatzaren aurretik balio duten egiturak direla",
@@ -20695,7 +20695,7 @@ const QUIZZES = {
      "Subjektutik kanpoko gauza gisa existitzen direla"
     ],
     "a": 1,
-    "fb": "«A priori»-k esperientzia zehatzaren aurretik balio duen baldintza edo egitura bat izendatzen du, ez eduki bat edo jaiotzetiko ideia bat."
+    "fb": "«A priori»-k esperientzia zehatzaren aurretik balio duen baldintza edo egitura bat izendatzen du, ez eduki bat edo jaiotzatiko ideia bat."
    }
   ]
  },
@@ -21053,7 +21053,7 @@ const QUIZZES = {
     "fb": "Freudentzat, lapsusak, ametsak eta sintomak ez dira kasualak: zentzu baten aztarnak izan daitezke; beraz, bizitza psikikoan ezer ez da zori hutsa."
    },
    {
-    "q": "Bulkada bat zuzenean ase ezin denean eta artera edo jakintzara bideratzen denean, nola deitzen dio Freudek prozesu horri?",
+    "q": "Pultsio bat zuzenean ase ezin denean eta artera edo jakintzara bideratzen denean, nola deitzen dio Freudek prozesu horri?",
     "o": [
      "Sublimazioa",
      "Errepresioa",
@@ -21061,7 +21061,7 @@ const QUIZZES = {
      "Desplazamendua"
     ],
     "a": 0,
-    "fb": "Sublimazioak bulkada ase gabe bat artea edo jakintza bezalako jardueretara bideratzen du; kultura, neurri batean, energia bulkadazkoaren eraldaketa hori da."
+    "fb": "Sublimazioak pultsio ase gabe bat artea edo jakintza bezalako jardueretara bideratzen du; kultura, neurri batean, energia pultsionalaren eraldaketa hori da."
    },
    {
     "q": "Freuden arabera, zer dago amets baten eduki agerikoaren azpian?",
@@ -21079,11 +21079,11 @@ const QUIZZES = {
     "o": [
      "Errealitatearekin bitartekari lana egiten duen arrazoia",
      "Barneratutako arau moralak",
-     "Asebetetzea bilatzen duen bulkaden eremua",
+     "Asebetetzea bilatzen duen pultsioen eremua",
      "Subjektuaren kontzientzia gardena"
     ],
     "a": 2,
-    "fb": "Hura (id) bulkaden eta sena-joeren eremua da, plazer-printzipioari eta berehalako asebetetzearen bilaketari lotua."
+    "fb": "Hura (id) pultsioen eta sena-joeren eremua da, plazer-printzipioari eta berehalako asebetetzearen bilaketari lotua."
    },
    {
     "q": "Marxentzat, zer da Estatua?",

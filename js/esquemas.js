@@ -307,7 +307,7 @@ const ESQUEMAS = {
     {
      "rel": "zentzumenetan hasten da",
      "t": "Ezagutza",
-     "d": "Jaiotzetiko ideiarik ez.",
+     "d": "Jaiotzatiko ideiarik ez.",
      "c": [
       {
        "rel": "iruditik kontzeptura",
@@ -434,7 +434,7 @@ const ESQUEMAS = {
      "a": "Kontzeptua"
     }
    ],
-   "idea": "Ez dago jaiotzetiko ideiarik ez argitze berezirik: irudia eta kontzeptua gauzak ezagutzeko bidea dira, ez ezagutzen duguna."
+   "idea": "Ez dago jaiotzatiko ideiarik ez argitze berezirik: irudia eta kontzeptua gauzak ezagutzeko bidea dira, ez ezagutzen duguna."
   }
  },
  "BD-REL-01": {
@@ -493,7 +493,7 @@ const ESQUEMAS = {
        "rel": "lehen ziurtasuna",
        "t": "Cogitoa",
        "k": true,
-       "d": "Pentsatzen dut, beraz existitzen naiz."
+       "d": "Pentsatzen dut; beraz, existitzen naiz."
       },
       {
        "rel": "bermea",
@@ -544,7 +544,7 @@ const ESQUEMAS = {
   "block": "B",
   "tema": "Descartes",
   "title": "Descartes: zalantzatik Jainkoarengana eta mundura",
-  "mermaid": "flowchart TD\n  r[\"ZALANTZATIK MUNDURA\"]:::axis\n  n1[\"Zalantza metodikoa\"]\n  r -->|\"1. honetatik hastea\"| n1\n  n2[\"Zentzumenak\"]\n  n1 -->|\"lehen arrazoia\"| n2\n  n3[\"Ametsa\"]\n  n1 -->|\"bigarren arrazoia\"| n3\n  n4[\"Jeinu gaiztoa\"]\n  n1 -->|\"hirugarren arrazoia\"| n4\n  n5[\"Pentsatzen dut, beraz banaiz\"]:::key\n  r -->|\"2. eusten dio\"| n5\n  n6[\"Ziurtasun-irizpidea\"]\n  n5 -->|\"hortik ateratzen da\"| n6\n  n7[\"Ideiak\"]\n  r -->|\"3. barrura begiratzea\"| n7\n  n8[\"Kanpotikoak (abentizioak)\"]\n  n7 -->|\"kanpotik datozela dirudite\"| n8\n  n9[\"Artifizialak (faktizioak)\"]\n  n7 -->|\"nik asmatuak\"| n9\n  n10[\"Jaiotzetikoak\"]:::key\n  n7 -->|\"gogoan daude\"| n10\n  n11[\"Jainkoa existitzen da\"]:::key\n  r -->|\"4. nitik ateratzea\"| n11\n  n12[\"Infinituaren ideiaren kausa\"]\n  n11 -->|\"III. meditazioa\"| n12\n  n13[\"Nire existentziaren kausa\"]\n  n11 -->|\"III. meditazioa\"| n13\n  n14[\"Argudio ontologikoa\"]\n  n11 -->|\"V. meditazioa\"| n14\n  n15[\"Gorputzak existitzen dira\"]\n  r -->|\"5. berreskuratzea\"| n15\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  r[\"ZALANTZATIK MUNDURA\"]:::axis\n  n1[\"Zalantza metodikoa\"]\n  r -->|\"1. honetatik hastea\"| n1\n  n2[\"Zentzumenak\"]\n  n1 -->|\"lehen arrazoia\"| n2\n  n3[\"Ametsa\"]\n  n1 -->|\"bigarren arrazoia\"| n3\n  n4[\"Jeinu gaiztoa\"]\n  n1 -->|\"hirugarren arrazoia\"| n4\n  n5[\"Pentsatzen dut; beraz, banaiz\"]:::key\n  r -->|\"2. eusten dio\"| n5\n  n6[\"Ziurtasun-irizpidea\"]\n  n5 -->|\"hortik ateratzen da\"| n6\n  n7[\"Ideiak\"]\n  r -->|\"3. barrura begiratzea\"| n7\n  n8[\"Kanpotikoak (abentizioak)\"]\n  n7 -->|\"kanpotik datozela dirudite\"| n8\n  n9[\"Artifizialak (faktizioak)\"]\n  n7 -->|\"nik asmatuak\"| n9\n  n10[\"Jaiotzatikoak\"]:::key\n  n7 -->|\"gogoan daude\"| n10\n  n11[\"Jainkoa existitzen da\"]:::key\n  r -->|\"4. nitik ateratzea\"| n11\n  n12[\"Infinituaren ideiaren kausa\"]\n  n11 -->|\"III. meditazioa\"| n12\n  n13[\"Nire existentziaren kausa\"]\n  n11 -->|\"III. meditazioa\"| n13\n  n14[\"Argudio ontologikoa\"]\n  n11 -->|\"V. meditazioa\"| n14\n  n15[\"Gorputzak existitzen dira\"]\n  r -->|\"5. berreskuratzea\"| n15\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Nola igarotzen da denaz zalantza egitetik mundua existitzen dela ziur egotera?",
    "raiz": "ZALANTZATIK MUNDURA",
@@ -574,7 +574,7 @@ const ESQUEMAS = {
     },
     {
      "rel": "2. eusten dio",
-     "t": "Pentsatzen dut, beraz banaiz",
+     "t": "Pentsatzen dut; beraz, banaiz",
      "k": true,
      "d": "Zalantza egiten dudan bitartean, pentsatzen dut; eta pentsatzen badut, banaiz.",
      "c": [
@@ -601,7 +601,7 @@ const ESQUEMAS = {
       },
       {
        "rel": "gogoan daude",
-       "t": "Jaiotzetikoak",
+       "t": "Jaiotzatikoak",
        "k": true,
        "d": "Jainkoa, triangelua."
       }
@@ -637,7 +637,7 @@ const ESQUEMAS = {
    ],
    "cruces": [
     {
-     "de": "Jaiotzetikoak",
+     "de": "Jaiotzatikoak",
      "rel": "honen ideia dute barnean:",
      "a": "Jainkoa existitzen da"
     },
@@ -967,11 +967,11 @@ const ESQUEMAS = {
   "block": "B",
   "tema": "Hume",
   "title": "Ezagutza Humerengan",
-  "mermaid": "flowchart TD\n  ezag[\"EZAGUTZA\"]:::axis\n  lock[\"Locke eta Descartes\"]:::key\n  pertz[\"PERTZEPZIOAK\"]:::axis\n  eduk[\"buruko eduki guztiak\"]\n  inpr[\"inpresioak\"]:::key\n  trin[\"biziak eta indartsuak\"]\n  ideiak[\"ideiak\"]:::key\n  ahul[\"ahulak eta lausoak\"]\n  esper[\"ESPERIENTZIA\"]:::axis\n  desc[\"Descartes\"]:::key\n  sortz[\"jaiotzetiko ideiak, kanpotikoak eta faktizioak\"]\n  ezag -->|\"hauentzat bezala\"| lock\n  ezag -->|\"hau izatea da\"| pertz\n  pertz -->|\"hauek dira\"| eduk\n  pertz -->|\"hauek izan daitezke\"| inpr\n  pertz -->|\"hauek izan daitezke\"| ideiak\n  inpr -->|\"horrelakoak badira\"| trin\n  inpr -->|\"hauek sortzen dituzte\"| ideiak\n  ideiak -->|\"horrelakoak badira\"| ahul\n  pertz -->|\"jatorri hau dute\"| esper\n  esper -->|\"honen aldean\"| desc\n  desc -->|\"hau onartzen zuena\"| sortz\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  ezag[\"EZAGUTZA\"]:::axis\n  lock[\"Locke eta Descartes\"]:::key\n  pertz[\"PERTZEPZIOAK\"]:::axis\n  eduk[\"buruko eduki guztiak\"]\n  inpr[\"inpresioak\"]:::key\n  trin[\"biziak eta indartsuak\"]\n  ideiak[\"ideiak\"]:::key\n  ahul[\"ahulak eta lausoak\"]\n  esper[\"ESPERIENTZIA\"]:::axis\n  desc[\"Descartes\"]:::key\n  sortz[\"jaiotzatiko ideiak, kanpotikoak eta faktizioak\"]\n  ezag -->|\"hauentzat bezala\"| lock\n  ezag -->|\"hau izatea da\"| pertz\n  pertz -->|\"hauek dira\"| eduk\n  pertz -->|\"hauek izan daitezke\"| inpr\n  pertz -->|\"hauek izan daitezke\"| ideiak\n  inpr -->|\"horrelakoak badira\"| trin\n  inpr -->|\"hauek sortzen dituzte\"| ideiak\n  ideiak -->|\"horrelakoak badira\"| ahul\n  pertz -->|\"jatorri hau dute\"| esper\n  esper -->|\"honen aldean\"| desc\n  desc -->|\"hau onartzen zuena\"| sortz\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Nondik datoz gure ideiak, eta zer ezagutza mota lor ditzakegu haiekin?",
    "raiz": "EZAGUTZA HUMEREN ARABERA",
-   "raiz_d": "Enpirismoa: ez dago jaiotzetiko ideiarik; gogoaren eduki oro esperientziatik dator.",
+   "raiz_d": "Enpirismoa: ez dago jaiotzatiko ideiarik; gogoaren eduki oro esperientziatik dator.",
    "ramas": [
     {
      "rel": "lehengaia",
@@ -1005,7 +1005,7 @@ const ESQUEMAS = {
       },
       {
        "rel": "baztertzen ditu",
-       "t": "Jaiotzetiko ideiak",
+       "t": "Jaiotzatiko ideiak",
        "a": "Descartes",
        "d": "Gogoak ez du edukirik ekartzen jaiotzetik."
       }
@@ -1607,7 +1607,7 @@ const ESQUEMAS = {
       {
        "rel": "honetan oinarritzen da",
        "t": "Ekoizpen-bitartekoen jabetza pribatua",
-       "d": "Burgesiak ditu ekoizpen-bitartekoak; proletalgoak, bere lan-indarra soilik."
+       "d": "Burgesiak ditu ekoizpen-bitartekoak; proletariotzak, bere lan-indarra soilik."
       },
       {
        "rel": "hortik",
@@ -1638,7 +1638,7 @@ const ESQUEMAS = {
       },
       {
        "rel": "hemendik igarotzen da",
-       "t": "Proletalgoaren diktadura",
+       "t": "Proletariotzaren diktadura",
        "d": "Trantsizio-aldia: fabrikak, lurra eta kapitala guztienak izatera igarotzen dira."
       },
       {
@@ -4148,7 +4148,7 @@ const ESQUEMAS = {
   "block": "B",
   "tema": "Arrazionalismoa eta enpirismoa",
   "title": "Arrazionalismoa eta enpirismoa",
-  "mermaid": "flowchart TD\n  center[\"ARRAZIONALISMOA ETA ENPIRISMOA\"]:::axis\n  rac[\"ARRAZIONALISMOA<br>(Descartes)\"]:::key\n  emp[\"ENPIRISMOA<br>(Hume)\"]:::key\n  center --> rac\n  center --> emp\n  rac -->|\"arrazoia ala esperientzia?\"| emp\n  rac --> r1[\"iturria arrazoia da\"]\n  rac --> r2[\"jaiotzetiko ideiak daude (a priori)\"]\n  rac --> r3[\"metodo matematiko-deduktiboa\"]\n  rac --> r4[\"«cogito ergo sum»\"]\n  emp --> e1[\"iturria esperientzia da\"]\n  emp --> e2[\"gogamena tabula rasa da\"]\n  emp --> e3[\"ezagutza probablea soilik\"]\n  emp --> e4[\"kausalitatearen kritika\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  center[\"ARRAZIONALISMOA ETA ENPIRISMOA\"]:::axis\n  rac[\"ARRAZIONALISMOA<br>(Descartes)\"]:::key\n  emp[\"ENPIRISMOA<br>(Hume)\"]:::key\n  center --> rac\n  center --> emp\n  rac -->|\"arrazoia ala esperientzia?\"| emp\n  rac --> r1[\"iturria arrazoia da\"]\n  rac --> r2[\"jaiotzatiko ideiak daude (a priori)\"]\n  rac --> r3[\"metodo matematiko-deduktiboa\"]\n  rac --> r4[\"«cogito ergo sum»\"]\n  emp --> e1[\"iturria esperientzia da\"]\n  emp --> e2[\"gogamena tabula rasa da\"]\n  emp --> e3[\"ezagutza probablea soilik\"]\n  emp --> e4[\"kausalitatearen kritika\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Zertan kontrajartzen dira zehazki Descartes eta Hume ezagutza azaltzean?",
    "raiz": "DESCARTES HUMEREN AURREAN",
@@ -4161,13 +4161,13 @@ const ESQUEMAS = {
      "c": [
       {
        "rel": "Descartesen arabera",
-       "t": "Arrazoia eta haren jaiotzetiko ideiak",
+       "t": "Arrazoia eta haren jaiotzatiko ideiak",
        "d": "Jainkoa, egia matematikoak: gogoak jaiotzetik ditu."
       },
       {
        "rel": "Humeren arabera",
        "t": "Esperientzia: inpresioak",
-       "d": "Ez dago jaiotzetiko ideiarik; ideia sinple oro inpresio baten kopia da."
+       "d": "Ez dago jaiotzatiko ideiarik; ideia sinple oro inpresio baten kopia da."
       }
      ]
     },
@@ -4211,7 +4211,7 @@ const ESQUEMAS = {
       {
        "rel": "Descartesen arabera",
        "t": "Pentsatzen duen gauza bat",
-       "d": "«Pentsatzen dut, beraz banaiz»: nia substantzia pentsatzailea da, lehen ziurtasuna."
+       "d": "«Pentsatzen dut; beraz, banaiz»: nia substantzia pentsatzailea da, lehen ziurtasuna."
       },
       {
        "rel": "Humeren arabera",
@@ -4240,7 +4240,7 @@ const ESQUEMAS = {
    ],
    "cruces": [
     {
-     "de": "Arrazoia eta haren jaiotzetiko ideiak",
+     "de": "Arrazoia eta haren jaiotzatiko ideiak",
      "rel": "ahalbidetzen du",
      "a": "Matematika eta dedukzioa"
     },
@@ -4949,7 +4949,7 @@ const ESQUEMAS = {
       {
        "rel": "hau proposatzen du",
        "t": "Gaingizakia",
-       "d": "Bere balioak sortzen ditu botere-nahiaren bidez: balioen transmutazioa."
+       "d": "Bere balioak sortzen ditu boterearen nahimenaren bidez: balioen transmutazioa."
       }
      ]
     },
@@ -4966,7 +4966,7 @@ const ESQUEMAS = {
       {
        "rel": "atzean dago",
        "t": "Inkontzientea",
-       "d": "Gobernatzen gaituzten desira erreprimituak; Eros (bizitza) eta Tanatos (heriotza) bulkadak.",
+       "d": "Gobernatzen gaituzten desira erreprimituak; Eros (bizitza) eta Tanatos (heriotza) pultsioak.",
        "c": [
         {
          "rel": "honela egituratzen da",
@@ -5151,7 +5151,7 @@ const ESQUEMAS = {
       {
        "rel": "hark gorpuzten du",
        "t": "Gaingizakia",
-       "d": "Bere balioak botere-nahiaren bidez sortzen dituena."
+       "d": "Bere balioak boterearen nahimenaren bidez sortzen dituena."
       }
      ]
     },

@@ -137,14 +137,14 @@ const GEN_TESIS = {
   {
    "id": "des-cogito",
    "biografia": "descartes",
-   "t": "Pentsatzen dut, beraz existitzen naiz.",
+   "t": "Pentsatzen dut; beraz, existitzen naiz.",
    "ref": "Metodoaren diskurtsoa IV (AT VI 32)",
    "forma": "literala"
   },
   {
    "id": "des-innatas",
    "biografia": "descartes",
-   "t": "Badira jaiotzetiko ideiak, Jainkoarena kasu, zentzumenetatik ez datozenak.",
+   "t": "Badira jaiotzatiko ideiak, Jainkoarena kasu, zentzumenetatik ez datozenak.",
    "ref": "Meditazio metafisikoak III (AT VII 37-38 eta 51)",
    "forma": "parafrasia"
   },
@@ -165,7 +165,7 @@ const GEN_TESIS = {
   {
    "id": "loc-tabla",
    "biografia": "locke",
-   "t": "Ez dago jaiotzetiko ideiarik: hasieran gogoa paper zuri bat bezalakoa da, eta dena esperientziatik datorkio.",
+   "t": "Ez dago jaiotzatiko ideiarik: hasieran gogoa paper zuri bat bezalakoa da, eta dena esperientziatik datorkio.",
    "ref": "Giza adimenari buruzko saiakera I eta II 1, § 2",
    "forma": "parafrasia"
   },
@@ -352,7 +352,7 @@ const GEN_TESIS = {
   {
    "k": "des-innatas|loc-tabla",
    "tipo": "desacuerdo",
-   "por": "Lockeren Saiakeraren lehen liburua jaiotzetiko ideien aurkako erasoa da: gogoa hutsik hasten da."
+   "por": "Lockeren Saiakeraren lehen liburua jaiotzatiko ideien aurkako erasoa da: gogoa hutsik hasten da."
   },
   {
    "k": "loc-tabla|hum-impr",
