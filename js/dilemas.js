@@ -503,7 +503,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1887",
    "texto": "«Esklaboen matxinada moralean erresumina bera sortzaile bihurtzen denean eta balioak sortzen dituenean hasten da. […] Moral noble oro bere buruari esandako bai garaile batetik jaiotzen den bitartean, esklaboen moralak ez esaten dio kanpoan dagoenari.»",
-   "fuente": "Nietzsche, Moralaren genealogia, I, 10 (USaPeko testua).",
+   "fuente": "Nietzsche, Moralaren genealogia, I, 10.",
    "unidad": "hf-sospecha"
   },
   "preguntas": [

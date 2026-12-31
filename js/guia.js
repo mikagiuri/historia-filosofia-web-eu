@@ -314,7 +314,7 @@ const GUIA = {
    "rows": [
     {
      "nombre": "Prestatu USaP",
-     "texto": "6 talde tolesgarriko aurkibide bat, azterketaren hurrenkeran: <strong>Ezagutu azterketa</strong>, <strong>1. ariketa · Testu-ulermena</strong>, <strong>2. ariketa · Disertazioa</strong>, <strong>3. ariketa · Filosofiaren Historia berriz pentsatzen</strong>, <strong>Bost irakurgaiak</strong> eta <strong>Praktikatu: simulakroak</strong>. Ireki gida bakoitza bere estekatik eta pasatu batetik bestera <strong>Aurrekoa</strong> eta <strong>Hurrengoa</strong> botoiekin. <strong>Ariketa ebatziak</strong> ere badaude: 1. ariketaren, disertazioaren eta 3. ariketaren eredu ebatziak.",
+     "texto": "6 talde tolesgarriko aurkibide bat, azterketaren hurrenkeran: <strong>Ezagutu azterketa</strong>, <strong>1. ariketa · Testu-ulermena</strong>, <strong>2. ariketa · Disertazioa</strong>, <strong>3. ariketa · Filosofiaren Historia berraztertzen</strong>, <strong>Bost irakurgaiak</strong> eta <strong>Praktikatu: simulakroak</strong>. Ireki gida bakoitza bere estekatik eta pasatu batetik bestera <strong>Aurrekoa</strong> eta <strong>Hurrengoa</strong> botoiekin. <strong>Ariketa ebatziak</strong> ere badaude: 1. ariketaren, disertazioaren eta 3. ariketaren eredu ebatziak.",
      "view": "prepara_PAU"
     },
     {

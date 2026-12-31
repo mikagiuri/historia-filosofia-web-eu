@@ -702,13 +702,6 @@ const CRONOGRAMAS = [
     "note": "Museoa eta Liburutegia, Ptolomeoek sortuak (K.a. 295 inguru); Museoaren auzoa K.o. 272an suntsitu zen"
    },
    {
-    "name": "Atenasko katedrak",
-    "start": 176,
-    "end": null,
-    "grp": 2,
-    "note": "Marko Aureliok lau katedra sortu zituen Atenasen: platonikoa, aristotelikoa, estoikoa eta epikureoa (K.o. 176)"
-   },
-   {
     "name": "Plotinoren eskola Erroman",
     "start": 244,
     "end": 270,
@@ -721,37 +714,6 @@ const CRONOGRAMAS = [
     "end": 610,
     "grp": 2,
     "note": "Alexandriako neoplatonikoak: Hipatiarengandik (415ean hila) Esteban Alexandriakoarengana, Konstantinoplara joan zena (610 inguru)"
-   }
-  ],
-  "events": []
- },
- {
-  "id": "A9-KRO-01",
-  "code": "A9-KRO-01",
-  "title": "A9 · Ibilbide kronologikoa",
-  "type": "timeline",
-  "start": -508,
-  "end": -322,
-  "axes": [
-   {
-    "name": "Atenasko demokrazia",
-    "start": -508,
-    "end": -322
-   },
-   {
-    "name": "Platon",
-    "start": -427,
-    "end": -347
-   },
-   {
-    "name": "Aristoteles",
-    "start": -384,
-    "end": -322
-   },
-   {
-    "name": "Polisaren krisia",
-    "start": -431,
-    "end": -322
    }
   ],
   "events": []
@@ -781,9 +743,6 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Pentsamendu politikoa"
-   },
-   {
-    "name": "Gertaerak"
    }
   ],
   "axes": [
@@ -921,81 +880,6 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "Bakearen defendatzailea",
     "grp": 5
-   },
-   {
-    "name": "Kristautasuna, ofizial",
-    "start": 380,
-    "note": "Teodosio I.a enperadorearen Tesalonikako Ediktua",
-    "grp": 6
-   },
-   {
-    "name": "Erromaren arpilatzea",
-    "start": 410,
-    "note": "Agustinek Jainkoaren hiria lanarekin erantzuten du",
-    "grp": 6
-   },
-   {
-    "name": "Mendebaldeko Erroma erortzen da",
-    "start": 476,
-    "note": "Mendebaldeko Erromatar Inperioaren amaiera",
-    "grp": 6
-   },
-   {
-    "name": "San Benitoren erregela",
-    "start": 530,
-    "note": "530 inguruan: Mendebaldeko monasterioen oinarria",
-    "grp": 6
-   },
-   {
-    "name": "Islama, Penintsulan",
-    "start": 711,
-    "note": "Al-Andalus hasten da",
-    "grp": 6
-   },
-   {
-    "name": "Karlomagno, enperadore",
-    "start": 800,
-    "note": "Eskolak, latin zaindua eta liburuen kopia bere erresuma osoan",
-    "grp": 6
-   },
-   {
-    "name": "Ekialdeko Zisma",
-    "start": 1054,
-    "note": "Erromako eta Konstantinoplako Elizak bereizten dira",
-    "grp": 6
-   },
-   {
-    "name": "Gurutzadak",
-    "start": 1096,
-    "end": 1291,
-    "note": "Lehen gurutzadatik Akre galtzera arte",
-    "grp": 6
-   },
-   {
-    "name": "Pariseko Unibertsitatea",
-    "start": 1215,
-    "note": "Haren estatutuen urtea; lehenagotik irakasten zuen",
-    "grp": 6
-   },
-   {
-    "name": "Parisko kondena",
-    "start": 1277,
-    "note": "Tempier apezpikuak 219 tesi kondenatzen ditu",
-    "grp": 6
-   },
-   {
-    "name": "Aita santuak, Avignonen",
-    "start": 1309,
-    "end": 1377,
-    "note": "Aita santutzak Erroma uzten du",
-    "grp": 6
-   },
-   {
-    "name": "Izurri Beltza",
-    "start": 1347,
-    "end": 1351,
-    "note": "Europako biztanleriaren zati handi bat hiltzen da",
-    "grp": 6
    }
   ],
   "events": [],
@@ -1666,6 +1550,12 @@ const CRONOGRAMAS = [
     "grp": 0
    },
    {
+    "name": "Entziklopedia",
+    "start": 1751,
+    "end": 1772,
+    "grp": 0
+   },
+   {
     "name": "David Hume",
     "start": 1711,
     "end": 1776,
@@ -1741,68 +1631,6 @@ const CRONOGRAMAS = [
   ],
   "events": [],
   "groupsLabel": "Korronteak"
- },
- {
-  "id": "B2-KRO-01",
-  "code": "B2-KRO-01",
-  "title": "B2 · Ibilbide kronologikoa",
-  "type": "timeline",
-  "start": 354,
-  "end": 1347,
-  "axes": [
-   {
-    "name": "Agustin",
-    "start": 354,
-    "end": 430
-   },
-   {
-    "name": "Aristotelesen harrera latinoa",
-    "start": 1120,
-    "end": 1270
-   },
-   {
-    "name": "Tomas Akinokoa",
-    "start": 1225,
-    "end": 1274
-   },
-   {
-    "name": "Ockham",
-    "start": 1287,
-    "end": 1347
-   }
-  ],
-  "events": []
- },
- {
-  "id": "B7-KRO-01",
-  "code": "B7-KRO-01",
-  "title": "B7 · Ibilbide kronologikoa",
-  "type": "timeline",
-  "start": 1650,
-  "end": 1800,
-  "axes": [
-   {
-    "name": "Lehen Ilustrazioa",
-    "start": 1650,
-    "end": 1750
-   },
-   {
-    "name": "Entziklopedia",
-    "start": 1751,
-    "end": 1772
-   },
-   {
-    "name": "Rousseau",
-    "start": 1712,
-    "end": 1778
-   },
-   {
-    "name": "Frantziako Iraultza",
-    "start": 1789,
-    "end": 1799
-   }
-  ],
-  "events": []
  },
  {
   "id": "C-XIX-KRO-01",
@@ -2606,14 +2434,9 @@ const CRONOGRAMAS = [
   "code": "C10-KRO-01",
   "title": "XXI. mendeko erronken kronograma",
   "type": "timeline",
-  "start": 1980,
+  "start": 1985,
   "end": 2026,
   "axes": [
-   {
-    "name": "Globalizazio neoliberala",
-    "start": 1980,
-    "end": 2026
-   },
    {
     "name": "Kleinen kapitalismoaren kritika",
     "start": 1999,

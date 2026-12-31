@@ -1199,7 +1199,7 @@ const IMPRESCINDIBLES = {
   ],
   "2": [
    5,
-   "Arima Platonengan: USaPen gehien atera den epigrafea"
+   "Arima Platonengan: USaPen haren epigrafeetatik gehien atera dena"
   ],
   "3": [
    5,

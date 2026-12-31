@@ -2,13 +2,11 @@
 const EJE_CRONOLOGICO = {
  "subject": "hf",
  "title": "Filosofiaren Historia",
- "sub": "Aldiak, gertakariak eta egileak",
+ "sub": "Aldiak eta egileak",
  "txt": {
   "filtro": "Ardatz orokorra",
   "siglos": "Mendeak",
-  "evento": "Aldia irekitzen duen gertakaria",
   "reps": "Ordezkariak",
-  "leyenda": "Aldi batetik besterako igarobidea markatzen duten gertakariak",
   "desliza": "Arrastatu ardatz osoa ikusteko →"
  },
  "ticks": [
@@ -294,43 +292,6 @@ const EJE_CRONOLOGICO = {
      ]
     }
    ]
-  }
- ],
- "events": [
-  {
-   "name": "Mitotik logoserako urratsa",
-   "date": "K.a. VI. mendea",
-   "year": -600,
-   "fila": 0,
-   "lado": 1
-  },
-  {
-   "name": "Erromaren erorketa",
-   "date": "476",
-   "year": 476,
-   "fila": 0,
-   "lado": 0
-  },
-  {
-   "name": "Kolon Amerikara iristea",
-   "date": "1492",
-   "year": 1492,
-   "fila": 0,
-   "lado": -1
-  },
-  {
-   "name": "Iraultza zientifikoa",
-   "date": "XVI. – XVII. mendeak",
-   "year": 1600,
-   "fila": 1,
-   "lado": -1
-  },
-  {
-   "name": "Arrazoi ilustratuaren krisia",
-   "date": "1800 ing.",
-   "year": 1800,
-   "fila": 0,
-   "lado": 1
   }
  ]
 };

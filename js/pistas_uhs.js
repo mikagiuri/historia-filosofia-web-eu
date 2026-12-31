@@ -502,7 +502,7 @@ const PISTAS = [
   "unidad": "hf-antropologia",
   "materia": "Filosofia · Platon",
   "titulo": "Nolakoa da arima Platonen arabera, eta zer da justua izatea?",
-  "lede": "USaPen gehien erori den atala: arimaren hiru atalak, haien bertuteak eta hirian duten islada. Eskatu behar dituzun pistak bakarrik.",
+  "lede": "Platonen epigrafeetatik USaPen gehien atera dena: arimaren hiru atalak, haien bertuteak eta hirian duten islada. Eskatu behar dituzun pistak bakarrik.",
   "ciclos": [
    {
     "fase": "1. fasea · Berreskuratzea",
