@@ -173,7 +173,7 @@ const PARADOJAS = [
   "enunciado": "Atenastarrek Teseoren ontzia gordetzen zuten eta ohol ustelak berriekin ordezkatzen zituzten, jatorrizkoetatik bat ere geratu ez zen arte. Teseoren ontzia izaten jarraitzen du? Eta norbaitek ohol zaharrak gorde eta berriro muntatuko balitu, bietatik zein litzateke Teseoren ontzia?",
   "problema": "Identitatea materiaren araberakoa bada, ohol zaharrekin berreraikitako ontzia da Teseorena. Jarraitasunaren araberakoa bada (ez zion inoiz nabigatzeari eta zaintzeari utzi), konpondutakoa da. Ezin dira biak izan, bi ontzi baitira.",
   "salidas": "<ul><li>Identitatea <strong>formaren eta funtzioaren</strong> araberakoa da, ez materiaren (Aristotelesengandik hurbileko ideia).</li><li>Identitatea denboran zehar duen <strong>jarraitasunaren</strong> araberakoa da.</li><li>«Bera izatea» neurri batean <strong>hitzarmen</strong> bat da: zertarako galdetzen dugun araberakoa da (museo bat, ontzien erregistro bat, epaiketa bat).</li></ul>",
-  "pensar": "Zure gorputzeko zelula ia guztiak urte gutxitan behin berritzen dira. Zerk egiten du zu izaten jarraitzea?"
+  "pensar": "Zure gorputzeko zelula asko urte gutxitan behin berritzen dira, baina ia neurona guztiek bizitza osoa irauten dute. Zerk egiten du zu izaten jarraitzea?"
  },
  {
   "id": "sivispacem",

@@ -195,7 +195,7 @@ const CITAS = [
   "uso": "Metodo sokratikoa eta filosofia bizimodu gisa azaltzeko, edo pentsatzea zertarako den buruzko disertazio batean."
  },
  {
-  "c": "Egia ez zaio egiari kontrajartzen, baizik eta harekin bat dator eta haren lekuko da.",
+  "c": "Egiak ez dio egiari kontra egiten, baizik eta harekin bat dator eta haren alde lekukotasuna ematen du.",
   "a": "Averroes",
   "o": "Tratatu erabakigarria (1179 ing.)",
   "e": "medieval",

@@ -1909,7 +1909,7 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "Totalitarismoen mendea",
     "big": "Gaizkiaren banalitatea",
-    "text": "Eichmannen epaiketa behatuz, Arendtek ikusten du muturreko gaizkia ez datorrela beti munstroengandik, <b>pentsatzeari uzten dionarengandik</b> baizik, «aginduak betetzen» besterik ez duenarengandik: gaizkia <b>hausnarketarik eza</b> gisa."
+    "text": "Eichmannen epaiketa behatuz, Arendtek ikusten du muturreko gaizkia ez datorrela beti munstroengandik, egiten duenaz <b>pentsatzeari uzten dionarengandik</b> baizik: gaizkia <b>hausnarketarik eza</b> gisa."
    },
    {
     "type": "split",

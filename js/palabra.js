@@ -279,7 +279,7 @@ const PALABRA = {
   "materia": "Filosofia",
   "texto": [
    "Atenas demokratikoan, hitz egiten zekienak agintzen zuen: batzarrean legeak eta gerra bozkatzen ziren, eta auzitegietan bakoitzak bere burua defendatzen zuen, bakarrik. <strong>Sofistek</strong> jakintza hori saltzen zuten: Gorgiasek harro esaten zuen edozertaz konbentzi zezakeela.",
-   "Platonek ez zuen botere horretaz fidatu. <em>Gorgias</em> elkarrizketan, erretorika kosmetikarekin alderatzen du: osasun-itxura ematen du, osasunik eman gabe. Aristotelesek, haren ikasleak, ez du ukatzen, baina urrats bat harago doa: tranpekin konbentzi badaiteke, arrazoiekin ere konbentzi daiteke, eta hori <strong>irakats daiteke</strong>. Horregatik idazten ditu <em>Erretorika</em> eta <em>Poetika</em>: bi <em>tékhnai</em>, arauak dituzten bi arte."
+   "Platonek ez zuen botere horretaz fidatu. <em>Gorgias</em> elkarrizketan, erretorika sukaldaritzarekin alderatzen du: atsegina ematen du, baina ez osasuna. Aristotelesek, haren ikasleak, ez du ukatzen, baina urrats bat harago doa: tranpekin konbentzi badaiteke, arrazoiekin ere konbentzi daiteke, eta hori <strong>irakats daiteke</strong>. Horregatik idazten ditu <em>Erretorika</em> eta <em>Poetika</em>: bi <em>tékhnai</em>, arauak dituzten bi arte."
   ],
   "cuidado": "Kontuz: grekoentzat <em>tékhne</em> ez da «teknika», makinen zentzuan. Zergatik funtzionatzen duen azal dezakeen egiten jakite oro da: medikuntza, nabigazioa, arotzeria… eta baita hitz egitea eta idaztea ere.",
   "lineaTit": "Sofistetatik eskolara",

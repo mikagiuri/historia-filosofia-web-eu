@@ -146,7 +146,7 @@ const PILARES = {
      "epoca": "med",
      "titulo": "Arrazoia eta fedea",
      "quien": "Agustin Hiponakoa eta Tomas Akinokoa (IV-XIII. mendeak)",
-     "dice": "Erdi Aroak arrazoi grekoa erlijio errebelatu baten barruan jasotzen du, eta galdera aldatu egiten da: Jainkoak errebelatutako egiak badaude, zer geratzen zaio arrazoiari? Agustinek dio fedeak eta arrazoiak elkar laguntzen dutela: fedeak bideratzen du, eta arrazoiak sinesten dena ulertu nahi du. Tomas Akinokoak bi bide bereizten ditu: arrazoi naturala bere kabuz iristen da egia batzuetara (lehen motor bat dagoela, adibidez), eta beste batzuk, Trinitatea esaterako, errebelazioaren bidez bakarrik ezagutzen dira. Baina ezin dute elkar kontraesan, egiak ez duelako egia kontraesaten: fedeak ez du arrazoia ezabatzen, osatu egiten du.",
+     "dice": "Erdi Aroak arrazoi grekoa erlijio errebelatu baten barruan jasotzen du, eta galdera aldatu egiten da: Jainkoak errebelatutako egiak badaude, zer geratzen zaio arrazoiari? Agustinek dio fedeak eta arrazoiak elkar laguntzen dutela: fedeak bideratzen du, eta arrazoiak sinesten dena ulertu nahi du. Tomas Akinokoak bi bide bereizten ditu: arrazoi naturala bere kabuz iristen da egia batzuetara (lehen motor bat dagoela, adibidez), eta beste batzuk, Trinitatea esaterako, errebelazioaren bidez bakarrik ezagutzen dira. Baina ezin diote elkarri kontra egin, egiak ez diolako egiari kontra egiten: fedeak ez du arrazoia ezabatzen, osatu egiten du.",
      "cita": {
       "t": "«Graziak natura ezabatzen ez duenez, baizik eta perfekzionatu egiten duenez, komeni da arrazoi naturalak fedeari zerbitzatzea.»",
       "ref": "Tomas Akinokoa, <em>Summa Theologiae</em> I, q. 1, a. 8, ad 2."
@@ -162,7 +162,7 @@ const PILARES = {
        "h": "#teoria/hf-fe-razon"
       },
       {
-       "t": "Esplorazioa: egiak ez du egia kontraesaten",
+       "t": "Esplorazioa: egiak ez dio egiari kontra egiten",
        "h": "#teoria/hf-verdad-no-contradice"
       },
       {

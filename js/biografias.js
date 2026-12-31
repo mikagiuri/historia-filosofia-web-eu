@@ -164,10 +164,12 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-preso",
    "hf-renacimiento-magia",
+   "hf-racionalismo",
    "hf-kant"
   ],
   "primeros": [
-   "hf-renacimiento-magia"
+   "hf-renacimiento-magia",
+   "hf-racionalismo"
   ]
  },
  "jenofanes": {
@@ -369,7 +371,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-preso"
+  ]
  },
  "protagoras": {
   "name": "Protagoras Abderakoa",
@@ -394,6 +398,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beefs",
    "hf-sofistas",
+   "hf-ap",
    "hf-fe-razon",
    "hf-kant-juicios",
    "hf-posmodernidad"
@@ -934,7 +939,6 @@ const BIOGRAFIAS = {
    "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-renacimiento-magia",
-   "hf-racionalismo",
    "hf-kant-juicios",
    "hf-descartes-makro"
   ]
@@ -1484,6 +1488,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-ap",
    "hf-platon",
    "hf-medieval",
    "hf-platon-agustin",
@@ -1726,6 +1731,7 @@ const BIOGRAFIAS = {
   ],
   "primeros": [
    "hf-medieval",
+   "hf-fe-razon",
    "hf-cinco-vias"
   ]
  },
@@ -1895,9 +1901,9 @@ const BIOGRAFIAS = {
   "place": "Kordoba (al-Andalus)",
   "role": "filosofo, legelari eta mediku andalusiarra",
   "idea": "Egiak ezin dio egiari kontraesanik egin: froga filosofikoa eta errebelazioa bat datoz, nahiz eta bakoitza pertsona mota desberdin bati zuzendu.",
-  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, Mendebaldean Averroes izenez ezaguna, Kordoban jaio zen 1126an. Sevillako eta Kordobako kadi (epailea) izan zen, eta gorte almohadeko medikua. Kalifaren aginduz Aristotelesen lanak iruzkindu zituen, eta horregatik <strong>Iruzkingilea</strong> ezizena eman zioten. 1195 inguruan ospea galdu eta Lucenara erbesteratu zuten; gero birgaitu bazuten ere, Marrakechen hil zen 1198an.</p>\n<p>Averroesek benetako Aristoteles berreskuratu nahi izan zuen, eta filosofia defendatu zuen islamaren aurkakoa zela leporatzen ziotenen aurrean, al-Ghazali kasu. <em>Doktrina erabakigarria</em> lanean esan zuen arrazoiak eta errebelazioak ezin diotela elkarri kontraesanik egin, egia ez baitzaio egiari kontrajartzen. Testu sakratu batek froga batekin talka egiten duela dirudienean, modu alegorikoan interpretatu behar da. Gainera, bereizten zituen frogen bidez konbentzitzen direnak (filosofoak) eta argudio erretoriko edo dialektikoen bidez konbentzitzen direnak. Hortik sortu zen <strong>egia bikoitzaren</strong> teoria, bata fedearentzat eta bestea arrazoiarentzat. Hala ere, formulazio hori haren jarraitzaile latinoei, <strong>averroistei</strong>, zor zaie batez ere, Averroesi berari baino gehiago.</p>\n<p>Haren iruzkinak, latinera itzuliak, erabakigarriak izan ziren Mendebalde kristauak Aristoteles XIII. mendean ezagut zezan. Tomas Akinokoak arretaz irakurri zuen, nahiz eta haren tesi batzuk baztertu, hala nola gizateria osoarentzako adimen bakarrarena.</p>",
+  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, Mendebaldean Averroes izenez ezaguna, Kordoban jaio zen 1126an. Sevillako eta Kordobako kadi (epailea) izan zen, eta gorte almohadeko medikua. Kalifaren aginduz Aristotelesen lanak iruzkindu zituen, eta horregatik <strong>Iruzkingilea</strong> ezizena eman zioten. 1195 inguruan ospea galdu eta Lucenara erbesteratu zuten; gero birgaitu bazuten ere, Marrakechen hil zen 1198an.</p>\n<p>Averroesek benetako Aristoteles berreskuratu nahi izan zuen, eta filosofia defendatu zuen islamaren aurkakoa zela leporatzen ziotenen aurrean, al-Ghazali kasu. <em>Tratatu erabakigarria</em> lanean (<em>Doktrina erabakigarria</em> gisa ere itzulia) esan zuen arrazoiak eta errebelazioak ezin diotela elkarri kontraesanik egin, egia ez baitzaio egiari kontrajartzen. Testu sakratu batek froga batekin talka egiten duela dirudienean, modu alegorikoan interpretatu behar da. Gainera, bereizten zituen frogen bidez konbentzitzen direnak (filosofoak) eta argudio erretoriko edo dialektikoen bidez konbentzitzen direnak. Geroago <strong>egia bikoitzaren</strong> teoria egotzi zitzaion, bata fedearentzat eta bestea arrazoiarentzat, baina hark kontrakoa zioen. Haren jarraitzaile latinoei, <strong>averroistei</strong>, Parisko apezpikuak leporatu zien 1277an, eta ez dago jasota haiek ere horrela defendatu zutenik.</p>\n<p>Haren iruzkinak, latinera itzuliak, erabakigarriak izan ziren Mendebalde kristauak Aristoteles XIII. mendean ezagut zezan. Tomas Akinokoak arretaz irakurri zuen, nahiz eta haren tesi batzuk baztertu, hala nola gizateria osoarentzako adimen bakarrarena.</p>",
   "obras": [
-   "Doktrina erabakigarria",
+   "Tratatu erabakigarria",
    "Inkoherentziaren inkoherentzia",
    "Aristotelesi buruzko iruzkinak",
    "Medikuntzaren orokortasunen liburua"
@@ -2267,6 +2273,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-medieval",
    "hf-utopias-autoras",
    "hf-filosofas-dialogo"
   ]
@@ -3109,6 +3116,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-racionalismo",
    "hf-filosofas-dialogo",
    "hf-descartes-makro"
   ]
@@ -3922,6 +3930,7 @@ const BIOGRAFIAS = {
    "hf-etica-deber",
    "hf-sospecha",
    "hf-filosofas-dialogo",
+   "hf-capitalismo",
    "hf-existencialismo",
    "hf-descartes-makro"
   ],
@@ -4268,7 +4277,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-utopias-autoras",
    "hf-ilustracion",
-   "hf-filosofas-dialogo"
+   "hf-filosofas-dialogo",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -4432,10 +4442,12 @@ const BIOGRAFIAS = {
    "hf-canon",
    "hf-beefs",
    "hf-utopias-autoras",
+   "hf-contrato",
    "hf-ilustracion",
    "hf-marx-biblioteca",
    "hf-filosofas-dialogo",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -5175,7 +5187,8 @@ const BIOGRAFIAS = {
    "hf-utilitarismo",
    "hf-etica-deber",
    "hf-sospecha",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-sospecha"
@@ -5665,7 +5678,6 @@ const BIOGRAFIAS = {
    "hf-posmodernidad"
   ],
   "primeros": [
-   "hf-ilustracion",
    "hf-sospecha"
   ]
  },
@@ -6524,8 +6536,7 @@ const BIOGRAFIAS = {
    "hf-beauvoir"
   ],
   "primeros": [
-   "hf-beefs",
-   "hf-fe-razon"
+   "hf-beefs"
   ]
  },
  "arendt": {
@@ -6616,7 +6627,9 @@ const BIOGRAFIAS = {
    "hf-existencialismo",
    "hf-beauvoir"
   ],
-  "primeros": []
+  "primeros": [
+   "hf-ilustracion"
+  ]
  },
  "weil": {
   "name": "Simone Weil",
@@ -7376,6 +7389,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-descartes-simulacion",
    "hf-descartes-makro"
-  ]
+  ],
+  "primeros": []
  }
 };

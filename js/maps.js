@@ -154,6 +154,6 @@ const MAPS = {
   "subject": "hf",
   "tema": "Filosofiaren Historia · Feminismoa",
   "title": "Simone de Beauvoir eta feminismoa",
-  "md": "# Beauvoir eta feminismoa\n## «Ez da emakume jaiotzen, emakume bihurtzen da»\n- Ez dago emakumezko **esentzia** finkorik\n- Generoa **eraikuntza kulturala** da\n## Alteritatea — *Bigarren sexua*\n- Gizonezkoa **subjektu** absolutu gisa definitzen da\n- Emakumea, **«Bestea»** gisa, bigarren mailakoa\n- Generoari aplikatutako **jaunaren eta esklaboaren** dialektika\n## Emantzipazioa\n- **Hezkuntza** berdintasunean\n- Lanaren bidezko **autonomia ekonomikoa**\n- Norberaren gorputzaren gaineko eskubideak\n## Feminismoaren olatuak\n- **Ilustratua** — Wollstonecraft, De Gouges\n- **Sufragista**\n- **Garaikidea** — Beauvoir, Butler, Amorós"
+  "md": "# Beauvoir eta feminismoa\n## «Ez da emakume jaiotzen, emakume bihurtzen da»\n- Ez dago emakumezko **esentzia** finkorik\n- Generoa **eraikuntza kulturala** da\n## Alteritatea — *Bigarren sexua*\n- Gizonezkoa **subjektu** absolutu gisa definitzen da\n- Emakumea, **«Bestea»** gisa, bigarren mailakoa\n- Generoari aplikatutako **jaunaren eta esklaboaren** dialektika\n## Emantzipazioa\n- **Hezkuntza** berdintasunean\n- Lanaren bidezko **autonomia ekonomikoa**\n- Norberaren gorputzaren gaineko eskubideak\n## Feminismoaren olatuak\n- **Lehen olatua** — Ilustraziotik (Wollstonecraft, De Gouges) sufragismora\n- **Bigarren olatua** — Friedan eta Millett, Beauvoirren oinarriaren gainean; Espainian, Amorós\n- **Hirugarren olatua** — Butler"
  }
 };

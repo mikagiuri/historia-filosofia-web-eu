@@ -2836,8 +2836,8 @@ const ESQUEMAS = {
     {
      "rel": "lehen olatua",
      "t": "Eskubide-berdintasuna",
-     "a": "Sufragistak",
-     "d": "XIX. eta XX. mendeak: botoa, hezkuntza eta lege-eskubideak emakumeentzat.",
+     "a": "Gouges, Wollstonecraft eta sufragistak",
+     "d": "Ilustraziotik XX. mendera: hezkuntza, lege-eskubideak eta botoa emakumeentzat.",
      "c": [
       {
        "rel": "muga",

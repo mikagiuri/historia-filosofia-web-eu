@@ -3848,7 +3848,7 @@ const PISTAS = [
        "<strong>Promesa</strong> → Ilustrazioak eskubide naturalak aldarrikatzen ditu, guztientzat berdinak, Antzinako Erregimenaren pribilegioen aurrean.",
        "<strong>Arrakala</strong> → praktikan, «herritarra» gizonezkoa da: emakumeak bototik, karguetatik eta legearen aurreko berdintasunetik kanpo geratzen dira.",
        "<strong>De Gougesen erantzuna</strong> → Adierazpena berridaztea emakumea barne hartzeko, eta Ilustrazioaren arrazoiari berari dei egitea. Beste kausa batzuk ere batzen ditu: pobrezia eta esklabotzaren aurkako jarrera.",
-       "<strong>Lehen olatua</strong> → hala deitzen zaio XVIII. eta XIX. mendeetako lehen feminismo honi, eskubide zibil, politiko eta hezkuntzakoen berdintasunean ardaztua."
+       "<strong>Lehen olatua</strong> → hala deitzen zaio Ilustraziotik sufragismora doan feminismoari (XVIII. mendetik XX.era), eskubide zibil, politiko eta hezkuntzakoen berdintasunean ardaztua."
       ],
       "comprobacion": {
        "boton": "Ulermena egiaztatu",

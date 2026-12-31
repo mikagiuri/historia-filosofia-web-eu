@@ -265,16 +265,22 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Egia eta agintaritza",
   "titulo": "Egia bikoitza",
-  "situacion": "Parisko unibertsitateko irakaslea zara 1270ean. Aristoteles irakasten duzu, eta hark argudio onekin frogatzen du mundua betierekoa dela. Zure fedeak irakasten du sortua izan zela. Lankide batek Averroesi egozten zaion irtenbidea proposatzen du: filosofo gisa arrazoiak frogatzen duena irakasten duzu, fededun gisa fedeak agerian jartzen duena sinesten duzu, eta bi egiak ez dira nahasten. Apezpikua irtenbide hori debekatzear dago.",
+  "situacion": "Parisko unibertsitateko irakaslea zara 1270ean. Aristoteles irakasten duzu, eta hark argudio onekin frogatzen du mundua betierekoa dela. Zure fedeak irakasten du sortua izan zela. Lankide batek irtenbide hau proposatzen du: filosofo gisa arrazoiak frogatzen duena irakasten duzu, fededun gisa fedeak agerian jartzen duena sinesten duzu, eta bi egiak ez dira nahasten. Apezpikua irtenbide hori debekatzear dago.",
   "a": "Egia bikoitza onartu: arrazoiak bere eremua du eta fedeak berea; bata bestearen mende jartzera behartzea biak suntsitzea da.",
-  "b": "Baztertu: egia bakarra da; arrazoia eta fedea kontraesanean badaude, bietako bat oker dago, eta non bilatu behar da.",
+  "b": "Baztertu: egia bakarra da; arrazoiak eta fedeak elkarri kontra egiten diotela badirudi, akatsen bat dago nonbait, eta non dagoen bilatu behar da.",
   "pregunta": "Egon al daitezke bi egia bateraezin eta biak baliozkoak? Zintzoa al da gauza bat sinestea zientzialari gisa eta beste bat pertsona gisa?",
   "enjuego": "Egiaren batasuna, ikerketaren askatasuna agintearen aurrean, eta jakitearen eta sinestearen arteko bereizketaren jaiotza.",
   "escuelas": [
    {
-    "quien": "Averroes eta averroista latindarrak (Siger Brabantekoa)",
+    "quien": "Averroista latindarrak (Siger Brabantekoa), salatzaileen arabera",
     "elige": "A",
-    "porque": "Filosofia jakite demostratiboa da; erlijioa, eduki bera irudietan herriarentzat. Bakoitzak bere publikoari hitz egiten dio; gatazka itxurazkoa da."
+    "porque": "Filosofo gisa, arrazoiak ondorioztatzen duena azaltzen dute; fededun gisa, fedeak irakasten duena sinesten dute. Apezpikuak bi egia kontrajarri onartzea leporatu zien, baina ez dago jasota horrela defendatu zutenik."
+   },
+   {
+    "quien": "Averroes",
+    "elige": "B",
+    "porque": "Egiak ez dio egiari kontra egiten. Frogapen batek testu sakratu baten hitzez hitzeko zentzuarekin talka egiten badu, testua interpretatu egin behar da. Egia bakarra dago, eta hainbat bide hartara iristeko.",
+    "biografia": "averroes"
    },
    {
     "quien": "Tomas Akinokoa",
@@ -289,8 +295,8 @@ const DILEMAS = [
    },
    {
     "quien": "Galileo, mendeak geroago",
-    "elige": "A",
-    "porque": "«Eskriturak zerura nola joan irakasten du, ez zerua nola dabilen»: bi liburu, errebelazioarena eta naturarena, bi hizkuntzarekin. Egia bikoitza zientziaren askatasun-gutuna bihurtzen da."
+    "elige": "B",
+    "porque": "«Eskriturak zerura nola joan irakasten du, ez zerua nola dabilen»: bi liburu daude, errebelazioarena eta naturarena, bi hizkuntzarekin. Baina biek egia diote, eta ezin diote elkarri kontra egin. Talka egiten dutela badirudi, hobeto interpretatu behar da Eskritura."
    }
   ],
   "debate": {
@@ -524,14 +530,14 @@ const DILEMAS = [
   "titulo": "Aginduak betetzen baino ez zuen egiten",
   "situacion": "Jerusalem, 1961. Adolf Eichmannek, sarraski-esparruetarako trenak antolatu zituen funtzionarioak, bere burua defendatzen du: ez zuen inor gorroto, ez zuen inor hil bere eskuez, bere Estatuaren legeak eta nagusien aginduak bete zituen; desobeditzea izango zen, bere munduan, inmorala. Hannah Arendtek, epaiketan dagoela, idazten du ez zela munstro bat, pentsatzeari utzi zion gizon bat baizik. Zu epaimahaiko kide zara.",
   "a": "Erruduna, aringarririk gabe: obeditzeak ez du erantzukizunetik salbuesten; pertsona bakoitza egiten duenaren erantzule da, eta «aginduak betetzea» borrero guztien aitzakia da.",
-  "b": "Erruduna, baina epaia ez da nahikoa: gizaki normal batek hau egin ahal izan bazuen pentsatu ez zuelako soilik, arazoa ez da bera, obedienteak fabrikatzen dituen sistema bat baizik; bera epaitzea erosoegia da.",
+  "b": "Erruduna, baina epaia ez da nahikoa: gizaki normal batek hau egin ahal izan bazuen pentsatu ez zuelako soilik, galdetu behar da, halaber, zer sistemak fabrikatzen dituen obedienteak; bera bakarrik epaitzea erosoegia da.",
   "pregunta": "Izan al daiteke pertsona bat obedituz egiten duen gaizkiaren erantzule? Gaizkia aukera bat da, ala pentsamendu-falta bat?",
   "enjuego": "Gaizkiaren banalitatea, sistema baten barruko erantzukizun indibiduala, eta pentsatzearen eta ondo jokatzearen arteko harremana.",
   "escuelas": [
    {
     "quien": "Hannah Arendt",
     "elige": "B",
-    "porque": "Eichmann erruduna zen eta hil behar zuen; baina izugarria bere normaltasuna zen: beste baten ikuspuntutik pentsatzeko ezintasuna. Gaizki erradikalak ez du gaiztakeriarik behar, epaitzeari uztea baino ez. Eta hori edonori gerta dakioke.",
+    "porque": "Eichmann erruduna zen eta hil behar zuen; baina izugarria bere normaltasuna zen: beste baten ikuspuntutik pentsatzeko ezintasuna. Gaizki izugarri handi batek ez du gaiztakeriarik behar: nahikoa da pentsatzeari uztea. Eta hori edonori gerta dakioke.",
     "biografia": "arendt"
    },
    {

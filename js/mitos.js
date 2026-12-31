@@ -171,7 +171,7 @@ const MITOS = [
   "nom": "Θησεύς, Atenasko erregea",
   "rel": "Teseo Atenasera itzultzen da, Kretan Minotauroa hil ondoren, hogeita hamar arraunetako ontzi batean. Ateniarrek, hura ohoratzeko, ontzi hori mendeetan zehar gordetzen dute. Ohol bat usteltzen denean, kendu eta berri bat jartzen dute. Denborarekin, jatorrizko ontziaren ohol bakar bat ere ez da geratzen. Teseoren ontzia da oraindik?",
   "o": "Plutarko, Teseoren bizitza 23, 1; kontatzen du filosofoek eztabaidatzen zutela haren gainean, hazi eta aldatzen denaren adibide gisa. Thomas Hobbesek, De corpore lanean (II, 11, 7), beste bira bat gehitu zion: eta norbaitek ohol zaharrak gordetzen baditu eta haiekin beste ontzi bat muntatzen badu?",
-  "sen": "Aldaketan zeharreko identitateari buruzko galdera da: zerk egiten du zerbait bera izaten jarraitzea, haren zati guztiak aldatzen direnean? Materia da, forma, historia, izena? Berdin balio du pertsonentzat: gure gorputzeko ia zelula guztiak berritu egiten dira urteekin, eta «ni» esaten jarraitzen dugu.",
+  "sen": "Aldaketan zeharreko identitateari buruzko galdera da: zerk egiten du zerbait bera izaten jarraitzea, haren zati guztiak aldatzen direnean? Materia da, forma, historia, izena? Berdin balio du pertsonentzat: gure gorputzeko zelula asko berritu egiten dira urteekin, eta «ni» esaten jarraitzen dugu.",
   "uso": "Metafisikan (identitatea, aldaketa eta iraunkortasuna), Heraklito eta Aristotelesekin, eta niaren eta identitate pertsonalaren gaian.",
   "p": "Bost urte zenituenean zinen pertsona bera zara? Baietz esaten baduzu, zer da iraun duena?",
   "amb": "realidad",

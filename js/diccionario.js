@@ -408,7 +408,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C5B",
   "tema": "Hannah Arendt",
-  "def": "Gaizkia ez da beti asmo gaizto batetik sortzen; batzuetan pentsatzeari uko egitearen ondorioa da. Eichmann da adibide klasikoa: burokrazia zale, obedientzia itsua.",
+  "def": "Gaizkia ez da beti asmo gaizto batetik sortzen; batzuetan pentsatzeari uko egitearen ondorioa da. Eichmann da adibide klasikoa: burokrata saiatu bat, egiten ari zenaz pentsatzera gelditzen ez zena.",
   "biografia": [
    "arendt"
   ]
@@ -2982,7 +2982,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C9",
   "tema": "Feminismoa",
-  "def": "Feminismo modernoaren fase historiko nagusiak izendatzeko modua: sufragismotik gaur egungo aniztasunetara."
+  "def": "Feminismo modernoaren fase historiko nagusiak izendatzeko modua: Ilustraziotik eta sufragismotik (lehen olatua) gaur egungo aniztasunetara."
  },
  {
   "subject": "hf",

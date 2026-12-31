@@ -149,7 +149,7 @@ const EA_EJES = {
     "c": [
      "Tertuliano, Agustin Hiponakoa, Avicena, Averroes, Tomas Akinokoa eta Guillermo Ockhamekoa.",
      "Agustin: Jainkoa Egia bera da, barnean aurkitua; Avicena eta Tomas: Jainkoa Beharrezko Izakia da, esentzia eta existentzia bat datozena; bost bide a posteriori.",
-     "«Absurdoa delako sinesten dut» (Tertuliano) eta «ulertzeko sinetsi» (Agustin) jarreretatik Tomasen lankidetzara eta Ockhamen bereizketara; Averroes: «egia bikoitza», bere jarraitzaile latindarren irakurketaren arabera.",
+     "«Absurdoa delako sinesten dut» (Tertuliano) eta «ulertzeko sinetsi» (Agustin) jarreretatik Tomasen lankidetzara eta Ockhamen bereizketara; Averroes: egiak ez dio egiari kontra egiten.",
      "Agustin: gaizkia ongiaren gabezia da eta borondate desordenatutik sortzen da; Tomas: arima gorputzaren forma da (hilemorfismoa); Avicena: gizon hegalaria.",
      "Agustin: bi hiriak, inperio batek ere ezin du gizakiaren azken zentzua ordezkatu; Tomas: arrazoiak aurkitzen duen lege naturala; Ockham: paparen boterearen mugak.",
      "Bost bideak esperientziatik abiatzen dira: mugimendua, kausazioa, kontingentzia, perfekzio-mailak eta helburutasuna; Ockhamen labana; Avicena, «medikuen printzea», eta haren Kanona.",

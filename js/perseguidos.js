@@ -232,7 +232,7 @@ const PERSEGUIDOS = [
   "ideas": "Medikua, epailea (kadia) eta filosofoa, Aristotelesen ia lan osoa iruzkindu zuen. Filosofia erlijioaren aurka ez doala defendatzen zuen: frogatutako arrazoibide batek testu sakratu baten hitzezko zentzuarekin talka egiten duela badirudi, testu hori interpretatu egin behar da.",
   "relato": "Averroesek urte asko eman zituen kalifa almohadeen zerbitzura: Sevillako eta Kordobako kadia izan zen eta, 1182tik aurrera, gorteko medikua. 1195ean haren zoria aldatu egin zen. Kordoban bildutako auzitegi batek hainbat kargurengatik epaitu zuen, haren irakaspenak kondenatu, haren liburuak erretzeko agindu eta ondoko Lucenara erbesteratu zuen. Denbora baten buruan kalifak barkatu eta Marrakechko bere gortera deitu zuen, eta han hil zen 1198ko abenduan.",
   "cita": {
-   "t": "Egiak ez dio egiari kontra egiten; aitzitik, harekin bat dator eta haren alde ematen du lekukotasuna.",
+   "t": "Egiak ez dio egiari kontra egiten, baizik eta harekin bat dator eta haren alde lekukotasuna ematen du.",
    "ref": "Averroes, Tratatu erabakigarria (Fasl al-maqal), 1180 inguruan"
   },
   "despues": "Haren lan asko arabieraz galdu ziren, baina Europara iritsi ziren hebreerara eta latinera itzulita. Unibertsitate kristauetan «Iruzkingilea» deitu zioten, eta haren irakurle latindarrek, averroistek, eztabaida handiak piztu zituzten Parisen XIII. mendean.",

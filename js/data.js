@@ -374,8 +374,8 @@ const DECKS = {
    ],
    [
     "💡",
-    "«Arrazoiak eta fedeak, biek, egiara daramate; ezin da kontrakotasunik egon errebelatutako egiaren eta frogatutako egiaren artean.»",
-    "Averroes — Egiak ez du egia ukatzen (Tahafut al-Tahafut I)"
+    "«Egiak ez dio egiari kontra egiten, baizik eta harekin bat dator eta haren alde lekukotasuna ematen du.»",
+    "Averroes — Egia bakarra (Tratatu erabakigarria, 12)"
    ],
    [
     "💡",
@@ -760,7 +760,7 @@ const DECKS = {
    ],
    [
     "🔗",
-    "Aperzepzio transzendentala",
+    "Apertzepzio transzendentala",
     "Errepresentazio guztiei laguntzen dien eta bateratzen dituen «nik pentsatzen dut»."
    ],
    [
@@ -998,7 +998,7 @@ const DECKS = {
    [
     "🧠",
     "Nola kritikatu zuen Kantek Descartesen «Cogitoa»?",
-    "Kantek argudiatu zuen «nia» ez dela substantzia pentsatzaile bat (noumeno bat), pertzepzio guztien batasun formala baizik, «aperzepzio transzendentala», ezagutzaren baldintza dena baina ez ezagutzaren objektu bat."
+    "Kantek argudiatu zuen «nia» ez dela substantzia pentsatzaile bat (noumeno bat), pertzepzio guztien batasun formala baizik, «apertzepzio transzendentala», ezagutzaren baldintza dena baina ez ezagutzaren objektu bat."
    ],
    [
     "🧠",
@@ -5398,7 +5398,7 @@ const QUIZZES = {
     "fb": "Zaintzaren etikak agerian uzten du, autonomiaren irudi abstraktuaren atzean, bizitza interdependentziaren eta ikusezin bihurtutako zaintza-lan baten gainean eusten dela («Zaintzaren etika eta interdependentzia» atala)."
    },
    {
-    "q": "Zer aldarrikatzen zuen lehen olatu feministak (sufragismoak)?",
+    "q": "Zer aldarrikatzen zuen sufragismoak, lehen olatu feministaren barruan?",
     "o": [
      "Generoa eraikuntza sozial eta kulturala dela, ez datu biologiko hutsa.",
      "Emakumeen boto eskubidea eta berdintasun juridikoa.",
@@ -5406,7 +5406,7 @@ const QUIZZES = {
      "Askatasuna ez delako abstraktua, baizik eta baldintza material eta sozialek baldintzatua."
     ],
     "a": 1,
-    "fb": "Lehen olatuak, sufragismoak, boto-eskubidean eta emakumeen berdintasun juridikoan zentratu zituen bere aldarrikapenak («Olatuak» kontzeptua)."
+    "fb": "Lehen olatua Ilustrazioan sortzen da eta sufragismoraino iristen da; hark boto-eskubidean eta emakumeen berdintasun juridikoan zentratu zituen bere aldarrikapenak («Olatuak» kontzeptua)."
    },
    {
     "q": "Zer esan nahi du Butlerrentzat generoa performatiboa dela?",
@@ -6693,7 +6693,7 @@ const QUIZZES = {
      "arrazoia alferrikakoa dela."
     ],
     "a": 1,
-    "fb": "Eremuak bereizten ditu: fede-egia eta arrazoi-egia bakoitza bere aldetik."
+    "fb": "Eremuak bereizten ditu: fedearen egia eta arrazoiaren egia, bakoitza bere aldetik. Ez dago jasota inork horrela defendatu zuenik, eta Averroesek, hari egotzi bazitzaion ere, kontrakoa zioen."
    },
    {
     "q": "Agustin santuarentzat, «sinetsi ulertzeko» esan nahi du…",
@@ -11396,7 +11396,7 @@ const QUIZZES = {
     "o": [
      "Tomas Akinokoaren fedearen eta arrazoiaren sintesiarekin.",
      "Agustinen «sinetsi ulertzeko» esaldiarekin.",
-     "Averroesi egotzitako «egia bikoitzarekin».",
+     "Averroistei leporatutako «egia bikoitzarekin».",
      "Tertulianoren «sinesten dut absurdoa delako» esaldiarekin."
     ],
     "a": 3,
@@ -11461,7 +11461,7 @@ const QUIZZES = {
     "q": "Zientzialari batek fenomeno bat berdin ondo azaltzen duten bi teoria ditu, eta entitate gutxien suposatzen dituena aukeratzen du. Zer printzipio aplikatzen du?",
     "o": [
      "Agustinen argiztapenaren teoria.",
-     "Averroisten egia bikoitza.",
+     "Averroistei leporatutako «egia bikoitza».",
      "Ockhamen labana.",
      "Kontingentziaren bide tomista."
     ],
@@ -11529,7 +11529,7 @@ const QUIZZES = {
      "Tertulianorena: fedeak ez du arrazoiaren beharrik.",
      "Tomasena: arrazoiak fedea prestatu eta defendatzen du.",
      "Ockhamena: arrazoia ez da federa iristen.",
-     "Averroesena: eremu bakoitzak bere egia du."
+     "Averroistei leporatu zitzaiena: eremu bakoitzak bere egia du."
     ],
     "a": 1,
     "fb": "Tomasek defendatzen du fedeak eta arrazoiak elkarlanean dihardutela: arrazoiak fedeari bidea prestatzen dio eta haren kritikarien aurrean defendatzen du."
@@ -11540,10 +11540,10 @@ const QUIZZES = {
      "Agustinen «sinetsi ulertzeko».",
      "Fedearen eta arrazoiaren arteko lankidetza tomista.",
      "Tertulianoren «sinesten dut absurdoa delako».",
-     "Averroesi egotzitako «egia bikoitza»."
+     "Averroistei leporatutako «egia bikoitza»."
     ],
     "a": 3,
-    "fb": "Jarraitzaile latindarrek Averroesi egotzitako «egia bikoitzak» egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat, bat ez badatoz ere."
+    "fb": "«Egia bikoitzak» egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat, bat ez badatoz ere. Averroistei leporatu zieten; Averroesek berak zioen egiak ez diola egiari kontra egiten."
    },
    {
     "q": "Zergatik dakar sorkuntza kristauak Jainko pertsonal bat, eta ez printzipio inpertsonal bat?",
@@ -11592,7 +11592,7 @@ const QUIZZES = {
    {
     "q": "Erdi Aroko irakaskuntzan, zer ziren trivium-a eta quadrivium-a?",
     "o": [
-     "Tomasen bost bideak eta Averroesen bi egiak.",
+     "Tomasen bost bideak eta Averroesen iruzkinak.",
      "Arimak Jainkorantz igotzean igarotzen dituen etapak.",
      "Zazpi arte liberalak, gramatikatik astronomiara.",
      "Kreaturen perfekzio-mailak, Tomasen arabera."
@@ -11645,7 +11645,7 @@ const QUIZZES = {
     "fb": "Plotinoren tesia da; Agustinek zuzendu egiten du, Jainkoak sortutako materia ona dela baieztatuz."
    },
    {
-    "q": "Zerk bereizten du Tomas Akinokoaren jarrera Averroesi egotzitako «egia bikoitzetik»?",
+    "q": "Zerk bereizten du Tomas Akinokoaren jarrera averroistei leporatutako «egia bikoitzetik»?",
     "o": [
      "Tomasentzat ez dago bi egiarik: fedeak eta arrazoiak elkarlanean dihardute.",
      "Tomasek bi egia kontrajarri onartzen ditu, bana eremu bakoitzeko.",
@@ -11653,12 +11653,12 @@ const QUIZZES = {
      "Tomasen arabera, arrazoia ez da Jainkoaz ezertara iristen."
     ],
     "a": 0,
-    "fb": "Averroesi egotzitako «egia bikoitzak» egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat; Tomasek dio biek elkarlanean dihardutela eta arrazoiak fedea prestatu eta defendatzen duela."
+    "fb": "«Egia bikoitzak» egia bat onartzen du fedearentzat eta beste bat arrazoiarentzat; Tomasek dio biek elkarlanean dihardutela eta arrazoiak fedea prestatu eta defendatzen duela. Averroesek ere, tesi hori egotzi bazioten ere, egia bakarra defendatzen zuen."
    },
    {
     "q": "Katekista batek azaltzen du lehenik fedea onartu behar dela eta gero arrazoiak sinesten dena ulertzen laguntzen duela. Zer jarrera darraio?",
     "o": [
-     "Averroesi egotzitako «egia bikoitza».",
+     "Averroistei leporatutako «egia bikoitza».",
      "Ockhamen bereizketa.",
      "Tertulianoren «sinesten dut absurdoa delako».",
      "Agustinen «sinetsi ulertzeko»."
@@ -13719,7 +13719,7 @@ const QUIZZES = {
      "Sexu bakoitzarentzat hezkuntza desberdina proposatzen dute, haren funtzioaren arabera."
     ],
     "a": 2,
-    "fb": "Biak dira lehen olatu feminista: unibertsaltasun ilustratua serio hartzen dute eta emakumeak ere barne har ditzala eskatzen dute."
+    "fb": "Haiekin hasten da lehen olatu feminista: unibertsaltasun ilustratua serio hartzen dute eta emakumeak ere barne har ditzala eskatzen dute."
    },
    {
     "q": "Zer harreman du Emakumearen Eskubideen Adierazpenak (1791) 1789ko Adierazpenarekin?",
@@ -21302,7 +21302,7 @@ const QUIZZES = {
     "fb": "Arendtentzat, terrorea ez da boterea mantentzeko tresna bat bakarrik: erabateko kontrola lortzeko mekanismoa da, beldurra eta isolamendua ereinez."
    },
    {
-    "q": "Eichmannen epaiketan, Arendtek ikusi zuen ez zela munstro sadiko bat, aginduak betetzera mugatzen zen burokrata bat baizik. Zer ondorio atera zuen horretatik?",
+    "q": "Eichmannen epaiketan, Arendtek ikusi zuen ez zela munstro sadiko bat, egiten zuenaz pentsatzera gelditzen ez zen burokrata bat baizik. Zer ondorio atera zuen horretatik?",
     "o": [
      "Gaizkia beti nahita gaiztoa den asmo batetik sortzen dela",
      "Fanatiko ideologikoek baino ez dituztela ankerkeriak egiten",
