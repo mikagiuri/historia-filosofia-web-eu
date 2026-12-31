@@ -13,7 +13,7 @@ const LZ_TXT = {   /* textos de interfaz: cadenas enteras (así las traduce web_
   pasado: "Bira gehiegi eman dituzu posizio honetan: biratu alderantziz kentzeko.",
   faltan: "Oraindik birak falta dira posizio honetan.",
   numero: "Zenbakia", sujeto: "Subjektua", predicado: "Predikatua", frase: "«{s} oro {p} da»",
-  verdad: "Egia: {s} ÷ {p} = {c}, hondarrik gabe.", falso: "Gezurra: {s} ÷ {p} ez da zehatza ({r} soberan).",
+  verdad: "Egia: {s} ÷ {p} = {c}, hondarrik gabe.", falso: "Gezurra: {s} ÷ {p} ez da zehatza ({r} sobran).",
   vale: "{t} = {n}",
   rectN: "Laukizuzenak: {n}", rectSuma: "Azaleren batura: {s}", rectExacta: "Azalera zehatza: ∫ x² dx = 1/3 ≈ {e}", rectAria: "Laukizuzen kopurua",
   serieN: "Batutako gaiak: {n}", serieSuma: "4 × (1 − 1/3 + 1/5 − …) = {s}", serieErr: "π-rekiko aldea = {e}", serieAria: "Gai kopurua"

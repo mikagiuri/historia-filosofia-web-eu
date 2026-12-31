@@ -746,7 +746,7 @@ const REP_DIAL = {
   "degenera": "Zure hiria endekatzen ari da",
   "seguir": "Jarraitu →",
   "dialogo": "Elkarrizketa",
-  "elige": "Elige tu postura y su razón:",
+  "elige": "Aukeratu zure jarrera eta haren arrazoia:",
   "porque": "Zergatik",
   "resultado": "Zure hirian gertatzen dena",
   "responde": "Platonek erantzuten duena",

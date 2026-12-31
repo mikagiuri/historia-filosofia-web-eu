@@ -2609,7 +2609,7 @@ const ESQUEMAS = {
        "d": "Etikaren eta logika ororen gainetik dago."
       },
       {
-       "rel": "modelo",
+       "rel": "eredua",
        "t": "Abraham",
        "d": "Isaak sakrifikatzea onartzen du Jainkoari obeditzeagatik, arrazoi etiko ororen aurka."
       }
@@ -3947,7 +3947,7 @@ const ESQUEMAS = {
   "block": "B",
   "tema": "Fedea eta arrazoia",
   "title": "Fedea eta arrazoia",
-  "mermaid": "flowchart TD\n  center[\"FEDEA ETA ARRAZOIA\"]:::axis\n  q[\"Elkarrekin joan daitezke fedea<br>eta arrazoia egiarantz?\"]\n  center --> q\n  agus[\"AGUSTIN\"]:::key\n  tom[\"TOMAS AKINOKOA\"]:::key\n  ter[\"TERTULIANO\"]:::key\n  q -->|\"batasuna\"| agus\n  q -->|\"harmonia\"| tom\n  q -->|\"oposizioa\"| ter\n  agus -->|\"lema\"| a1[\"«Sinetsi ulertzeko,<br>ulertu sinesteko»\"]\n  agus --> a2[\"fedeak eta arrazoiak elkar behar dute\"]\n  tom --> t1[\"bi eremu:<br>teologia eta filosofia\"]\n  tom -->|\"ez dira elkarren aurka\"| t2[\"arrazoiak fedea prestatzen du<br>(atariak)\"]\n  ter -->|\"«Sinesten dut absurdoa delako»\"| te1[\"fedea aski da,<br>arrazoia soberan dago\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  center[\"FEDEA ETA ARRAZOIA\"]:::axis\n  q[\"Elkarrekin joan daitezke fedea<br>eta arrazoia egiarantz?\"]\n  center --> q\n  agus[\"AGUSTIN\"]:::key\n  tom[\"TOMAS AKINOKOA\"]:::key\n  ter[\"TERTULIANO\"]:::key\n  q -->|\"batasuna\"| agus\n  q -->|\"harmonia\"| tom\n  q -->|\"oposizioa\"| ter\n  agus -->|\"lema\"| a1[\"«Sinetsi ulertzeko,<br>ulertu sinesteko»\"]\n  agus --> a2[\"fedeak eta arrazoiak elkar behar dute\"]\n  tom --> t1[\"bi eremu:<br>teologia eta filosofia\"]\n  tom -->|\"ez dira elkarren aurka\"| t2[\"arrazoiak fedea prestatzen du<br>(atariak)\"]\n  ter -->|\"«Sinesten dut absurdoa delako»\"| te1[\"fedea aski da,<br>arrazoia sobran dago\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Iritsi al daiteke arrazoia fedearen egietara, ala bide desberdinetatik doaz?",
    "raiz": "FEDEA ETA ARRAZOIA",
@@ -5105,7 +5105,7 @@ const ESQUEMAS = {
   "block": "C",
   "tema": "Postmodernitatea",
   "title": "Nietzsche eta postmodernitatea",
-  "mermaid": "flowchart TD\n  center[\"NIETZSCHE ETA POSMODERNITATEA\"]:::axis\n  niet[\"NIETZSCHE:<br>deseraikuntza\"]:::key\n  post[\"POSMODERNITATEA\"]:::key\n  hab[\"HABERMAS:<br>modernitatearen defentsa\"]:::key\n  center --> niet\n  niet -->|\"inspiratzen du\"| post\n  niet --> n1[\"egia objektiboaren kritika\"]\n  niet --> n2[\"metafisikaren kritika\"]\n  niet --> n3[\"dualismoaren kritika\"]\n  post --> p1[\"egia unibertsalen kritika<br>(metakontakizunen amaiera)\"]\n  post --> p2[\"aniztasuna eta aldea\"]\n  center --> hab\n  hab -->|\"honi erantzuten dio\"| post\n  hab --> h1[\"arrazoi komunikatiboa\"]\n  hab --> h2[\"modernitatea ez da agortu\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  center[\"NIETZSCHE ETA POSTMODERNITATEA\"]:::axis\n  niet[\"NIETZSCHE:<br>deseraikuntza\"]:::key\n  post[\"POSTMODERNITATEA\"]:::key\n  hab[\"HABERMAS:<br>modernitatearen defentsa\"]:::key\n  center --> niet\n  niet -->|\"inspiratzen du\"| post\n  niet --> n1[\"egia objektiboaren kritika\"]\n  niet --> n2[\"metafisikaren kritika\"]\n  niet --> n3[\"dualismoaren kritika\"]\n  post --> p1[\"egia unibertsalen kritika<br>(metakontakizunen amaiera)\"]\n  post --> p2[\"aniztasuna eta aldea\"]\n  center --> hab\n  hab -->|\"honi erantzuten dio\"| post\n  hab --> h1[\"arrazoi komunikatiboa\"]\n  hab --> h2[\"modernitatea ez da agortu\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Zergatik da Nietzsche modernitateari egindako kritika postmodernoaren abiapuntua?",
    "raiz": "NIETZSCHE ETA POSTMODERNITATEA",

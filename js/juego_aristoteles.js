@@ -2457,7 +2457,7 @@ const JUEGO_ARIS = {
      "r": "Denek dakite irrikaz zeundela."
     },
     {
-     "t": "Onartu eta soberan dagoen dirua gerrako umezurtzentzat izatea eskatu.",
+     "t": "Onartu eta sobran dagoen dirua gerrako umezurtzentzat izatea eskatu.",
      "car": 2,
      "rep": 1,
      "tags": [

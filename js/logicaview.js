@@ -11,7 +11,7 @@ const LOG_TXT = {
   formula: "Formula", borrar: "Ezabatu", ejemplos: "Adibideak:", verCircuito: "Ikusi zirkuitu gisa",
   ayudaFormula: "Idatzi formula bat p, q, r, s, t aldagaiekin eta ¬ ∧ ∨ → ↔ konektiboekin (edo botoiekin).",
   errVacia: "Idatzi formula bat.", errCar: "Ez dut «{c}» ikurra ulertzen.", errFalta: "Zerbait falta da formularen amaieran.",
-  errParen: "Parentesi bat ixteke dago.", errSobra: "Zerbait soberan dago «{c}» atzetik.", errVars: "Gehienez bost aldagai desberdin.",
+  errParen: "Parentesi bat ixteke dago.", errSobra: "Zerbait sobran dago «{c}» atzetik.", errVars: "Gehienez bost aldagai desberdin.",
   tautologia: "Tautologia: errenkada guztietan da egiazkoa, aldagaien balioa edozein dela ere.",
   contradiccion: "Kontraesana: errenkada guztietan da faltsua.",
   contingencia: "Kontingentzia: errenkada batzuetan egiazkoa da eta beste batzuetan faltsua.",

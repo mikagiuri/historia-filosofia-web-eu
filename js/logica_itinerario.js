@@ -4,7 +4,7 @@ const LOG_ITIN = {
  "intro": "Hamabi maila, Aristotelesen silogismotik Spinozaren Etikako proposizioak frogapen-laguntzaile batekin frogatzera arte. Poliki joaten da: maila bakoitzak esaten du amaitzean zer jakingo duzun, zer egin eta zein ordenatan, hurrengora pasa zaitezkeen nola egiaztatu eta ikasitakoa noraino iristen den. Maila bateko tresnak hurrengoan probatzen dira: batzuetan balio dute oraindik, eta beste batzuetan beren muga erakusten dute.",
  "tarjeta": "Hamabi maila ordenan, silogismotik Isabellerekin frogatzera. Hemendik hasi, nondik hasi ez badakizu.",
  "abrir": "Ikusi ibilbidea",
- "nivel": "Nivel {n}",
+ "nivel": "{n}. maila",
  "meta": "Amaitzean jakingo duzu:",
  "pasos": "Zer egin, ordena honetan",
  "control": "Kontrol-puntua:",
@@ -515,10 +515,10 @@ const LOG_ITIN = {
   {
    "n": 12,
    "titulo": "Isabelle, 3. maila: Spinozaren Etika",
-   "meta": "Etikaren I. zatia sistema gisa irakurtzea, egileak idazten ez dituen premisak aurkitzea, zeintzuk soberan dauden eta zeintzuk talka egiten duten ikustea, eta programa batek obra oso bat egiaztatzeak zer esan nahi duen ulertzea.",
+   "meta": "Etikaren I. zatia sistema gisa irakurtzea, egileak idazten ez dituen premisak aurkitzea, zeintzuk sobran dauden eta zeintzuk talka egiten duten ikustea, eta programa batek obra oso bat egiaztatzeak zer esan nahi duen ulertzea.",
    "pasos": [
     {
-     "t": "Laborategia, «Mundu posibleak», «Spinoza, Etika I» teoria: geruzak, «Soberan al dago premisaren bat?» eta «Idatzi zure proposizioa»",
+     "t": "Laborategia, «Mundu posibleak», «Spinoza, Etika I» teoria: geruzak, «Sobran al dago premisaren bat?» eta «Idatzi zure proposizioa»",
      "h": "#logica/mundos"
     }
    ],
@@ -526,10 +526,10 @@ const LOG_ITIN = {
     "t": "Proposizio bat aukeratzea, ahal diren premisa guztiak kentzea eta, idatziz, eztabaidagarriena onargarria den defendatzea."
    },
    "guia": {
-    "obj": "Etikaren I. zatia sistema gisa irakurtzea, Spinozak idazten ez dituen premisak aurkitzea, zein dauden soberan eta zeinek egiten duten talka ikustea, eta programa batek obra oso bat egiaztatzeak zer esan nahi duen ulertzea.",
+    "obj": "Etikaren I. zatia sistema gisa irakurtzea, Spinozak idazten ez dituen premisak aurkitzea, zein dauden sobran eta zeinek egiten duten talka ikustea, eta programa batek obra oso bat egiaztatzeak zer esan nahi duen ulertzea.",
     "rec": [
      "«Mundu posibleak» mahaia, «Spinoza, Etika I» teoria: hasi lehen geruzatik.",
-     "Aukeratu proposizio bat eta sakatu «Soberan al dago premisaren bat?».",
+     "Aukeratu proposizio bat eta sakatu «Sobran al dago premisaren bat?».",
      "Bilatu H_ hasiera duen premisa bat (Spinozak idazten ez dituenak) eta irakurri lasai.",
      "«✎ Idatzi zure proposizioa» Etikaren terminoekin."
     ],
@@ -544,7 +544,7 @@ const LOG_ITIN = {
     "rub": [
      "Proposizio bat aukeratzen du, ahal dituen premisa guztiak kentzen ditu kontraereduekin justifikatuz, eta idatziz defendatzen du premisa eztabaidagarriena onargarria den ala ez, logika eta filosofia bereiziz.",
      "Premisak kentzen ditu eta kontraereduak irakurtzen ditu, baina idatzizko defentsa laburra da edo ez ditu logika eta filosofia bereizten.",
-     "«Soberan al dago premisaren bat?» erabiltzen du eta ateratzen dena deskribatzen du, baloratu gabe.",
+     "«Sobran al dago premisaren bat?» erabiltzen du eta ateratzen dena deskribatzen du, baloratu gabe.",
      "Ez da iristen premisak Spinozaren frogapenarekin lotzera."
     ]
    },

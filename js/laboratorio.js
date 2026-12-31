@@ -21,7 +21,7 @@ const LAB = {
   "errCar": "Ez dut «{c}» ikurra ulertzen.",
   "errFalta": "Zerbait falta da formularen amaieran.",
   "errParen": "Parentesi bat itxi gabe dago.",
-  "errSobra": "Zerbait soberan dago formularen amaieran.",
+  "errSobra": "Zerbait sobran dago formularen amaieran.",
   "errConectiva": "Konektibo bat dago letra edo parentesi bat joan beharko litzatekeen lekuan.",
   "errMayus": "Idatzi letrak minuskulaz: p, q, r, s, t edo u.",
   "hbLede": "Hiztun batek ezagutzen ez duzun hitz bat erabiltzen du, {s}, bi esaldi lotzeko. Badakizu esaldi bakunek zer esan nahi duten; begiratu eszenari, entzun noiz esaten duen zerbait egia dela, eta aurkitu zer esan nahi duen haren hitzak.",
@@ -133,7 +133,7 @@ const LAB = {
   "foSolo": "Izen bat edo aldagai bat bakarrik ez dira perpaus bat.",
   "foMal": "Perpausa ez dago ondo eraikita.",
   "foFalta": "Zerbait falta da perpausaren amaieran.",
-  "foSobra": "Zerbait soberan dago perpausaren amaieran.",
+  "foSobra": "Zerbait sobran dago perpausaren amaieran.",
   "foCierraP": "Parentesi bat itxi gabe dago.",
   "foSuelta": "{v} aldagaia aske dago: ∀{v} edo ∃{v} bat falta da.",
   "foNoNombra": "«{v}» izenak ez du munduko objektu bat ere izendatzen.",
@@ -184,8 +184,8 @@ const LAB = {
   "xTabTit": "Saiatu hala ere",
   "xTab": "Sakatu lauki bat eta gero ondoko bat fitxa bat jartzeko; sakatu fitxa bat kentzeko. Begiratu koloreen zenbaketa.",
   "xTabCuenta": "Fitxak: {n} · lauki libreak: {c} argi eta {o} ilun.",
-  "xTabSinOsc": " Ez da ilunik geratzen: soberan dauden {c} argiak ezin dira jada estali.",
-  "xTabSobran": " Fitxa bakoitzak kolore bakoitzeko lauki bat estaltzen du; beraz, beti geratuko dira 2 argi soberan.",
+  "xTabSinOsc": " Ez da ilunik geratzen: sobran dauden {c} argiak ezin dira jada estali.",
+  "xTabSobran": " Fitxa bakoitzak kolore bakoitzeko lauki bat estaltzen du; beraz, beti geratuko dira 2 argi sobran.",
   "xTabVaciar": "Taula hustu",
   "xTabCasilla": "{r}. errenkada, {c}. zutabea",
   "xTabConFicha": ", fitxarekin",
@@ -217,7 +217,7 @@ const LAB = {
   "xAnsPaso": "{n}. urratsa",
   "xAnsTodo": "Argudio osoari",
   "xAnsBien": "<strong>Ondo ikusia.</strong> ",
-  "xAnsRevisa": "<strong>Revísalo.</strong> ",
+  "xAnsRevisa": "<strong>Berrikusi.</strong> ",
   "xMenTit": "Pentsatzeko",
   "xMen": "Sokratesek ez dio esklaboari erantzunik ematen: galdetu baino ez du egiten. Egia al da? Irakurri berriro 4. eta 5. urratsetako galderak: benetan aukeratzen uzten dute, ala erantzuna barnean dute jada? Anamnesiari egindako objekzio zahar bat da: agian maisuak dirudiena baino gehiago irakasten du.",
   "menLado2": "aldea 2 · azalera 4",
@@ -1329,7 +1329,7 @@ const LAB = {
       [
        "Fitxa bakoitzak ilun bat behar du, eta ilunak falta dira",
        true,
-       "Beti geratuko dira bi lauki argi soberan, fitxak nola jartzen dituzun ere."
+       "Beti geratuko dira bi lauki argi sobran, fitxak nola jartzen dituzun ere."
       ],
       [
        "Kontua da ez ditugula kokapen guztiak probatu",

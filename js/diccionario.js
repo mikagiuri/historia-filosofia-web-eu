@@ -378,7 +378,7 @@ const DICCIONARIO = [
   "bloque": "A",
   "unidad": "A10",
   "tema": "Helenismoa",
-  "def": "Norberaren behar nagusiak neurriz ulertuz kanpoko zoriaren menpekotasuna gutxitzea. Ez da bakardade hutsa, autosufizientzia arrazoizkoa baizik."
+  "def": "Norberaren behar nagusiak neurriz ulertuz kanpoko zoriaren mendekotasuna gutxitzea. Ez da bakardade hutsa, autosufizientzia arrazoizkoa baizik."
  },
  {
   "subject": "hf",
@@ -602,7 +602,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C5A",
   "tema": "Marxismoaren ondorengo borrokak",
-  "def": "Herrialde edo herri baten menpekotasun politiko, ekonomiko eta kulturala da. Fanonentzat, kolonialismoak subjektuaren autoirudia ere zauritzen du."
+  "def": "Herrialde edo herri baten mendekotasun politiko, ekonomiko eta kulturala da. Fanonentzat, kolonialismoak subjektuaren autoirudia ere zauritzen du."
  },
  {
   "subject": "hf",
@@ -4750,7 +4750,7 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 5,
   "impg": 7,
-  "t": "Ser-para-sí",
+  "t": "Beretzat-izatea",
   "id": "g-ser-para-si",
   "area": "Antropologia",
   "bloque": "C",
@@ -6321,7 +6321,7 @@ const DICCIONARIO_TRAMPAS = {
    "Izatea heriotzarantz"
   ],
   [
-   "Ser-para-sí",
+   "Beretzat-izatea",
    "Esistentzia lehenago"
   ],
   [

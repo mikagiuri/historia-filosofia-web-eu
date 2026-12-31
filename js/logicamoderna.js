@@ -23,7 +23,7 @@ const LOGM_TXT = {
   verdadero: "egiazkoa", falso: "faltsua", vacia: "Idatzi formula bat.", sol: "Soluzioa: {s}", ejercicio: "{n}. esaldia / {m}",
   validas: "Arau baliozkoak", falacias: "Falazia formalak (ez dira baliozkoak)", forma: "Forma", ejemplo: "Adibidea", porQue: "Zergatik huts egiten duen",
   verTabla: "Egiaztatu egia-taulan", ejTit: "Araua ala tranpa?", ejAyuda: "Irakurri argudio bakoitza eta aukeratu zer forma duen. Ez dago notarik: garrantzitsuena zergatia ulertzea da.",
-  acierto: "Ondo! {r} da.", fallo: "No: es {r}.", formaArg: "Bere forma: {f}"
+  acierto: "Ondo! {r} da.", fallo: "Ez: {r} da.", formaArg: "Bere forma: {f}"
 };
 const logmT = (k, v) => String(LOGM_TXT[k] || k).replace(/\{(\w+)\}/g, (_, x) => (v && v[x] != null ? v[x] : ""));
 
@@ -162,7 +162,7 @@ const LOGM_CQ_TXT = {
   cqTesti: "Erakusten du: {x}", cqContra: "Huts egiten du hemen: {x}", cqNadie: "ez dago bat ere", cqSinS: "egiazkoa, ez dagoelako S-rik",
   cqPresets: "Adibide-munduak:", cqP1: "S guztiak P dira", cqP2: "Ezein S ez da P", cqP3: "Batzuk bai eta beste batzuk ez", cqP4: "Ez dago S-rik",
   cqEjTit: "Zein formula da?", cqEjAyuda: "Aukeratu esaldiak dioena bera dioen formula. Letra larria predikatua da, eta letra xehea, banako zehatz bat.",
-  cqBien: "Zuzena!", cqMal: "No.", cqEjemplo: "Adibide ebatzia: Sokratesen silogismoa",
+  cqBien: "Zuzena!", cqMal: "Ez.", cqEjemplo: "Adibide ebatzia: Sokratesen silogismoa",
   cqEjemploTxt: "Gizaki guztiak hilkorrak dira: ∀x (Hx → Mx). Sokrates gizakia da: Hs. Beraz, Sokrates hilkorra da: Ms. Lehen premisatik Hs → Ms ondorioztatzen da (x ororentzat balio duenak Sokratesentzat ere balio du: «instantziazio unibertsala»), eta Hs → Ms eta Hs premisetatik Ms ondorioztatzen da, modus ponens bidez."
 };
 const LOGM_CQ4 = [
@@ -242,7 +242,7 @@ const LOGM_EXTRA_TXT = {
   convTit: "Konbertsioa: buelta eman dakioke proposizio bati?",
   convIntro: "Konbertitzea subjektua eta predikatua trukatzea da. Batzuetan egia gordetzen da eta beste batzuetan ez: ezin denean buelta ematea zilegi ez den konbertsioaren falazia da.",
   convProp: "Proposizioa", convConv: "Konbertitua", convVale: "Balio du?", convEj: "Adibidea",
-  convSi: "Sí", convNo: "Ez: zilegi ez den konbertsioa", convAcc: "«P batzuk S dira» bakarrik (S-rik badago)",
+  convSi: "Bai", convNo: "Ez: zilegi ez den konbertsioa", convAcc: "«P batzuk S dira» bakarrik (S-rik badago)",
   genTit: "Batzuetatik guztietara: orokorpen presatua",
   gen: "∃x (Sx ∧ Px) formulatik, «S batzuk P dira», ez dator ∀x (Sx → Px), «S oro P da». Logikak kontraadibide batekin erakusten du: «Batzuk bai eta beste batzuk ez» munduan, I egiazkoa da eta A faltsua. Zuhurtziaz orokortzeko zenbat kasu behar diren jada ez da logika deduktiboaren kontua, indukzioarena baizik: kasu kopuru batek ere ez du bermatzen.",
   genVer: "Mundu txikian ikusi",

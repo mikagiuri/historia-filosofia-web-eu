@@ -392,7 +392,7 @@ const GEN_TESIS = {
   {
    "k": "ock-navaja|pla-ideas",
    "tipo": "desacuerdo",
-   "por": "Ockhamen labanak alferrikako izakiak mozteko balio du, eta Ideien mundu bereizi bat da soberan dagoenaren adibide klasikoa."
+   "por": "Ockhamen labanak alferrikako izakiak mozteko balio du, eta Ideien mundu bereizi bat da sobran dagoenaren adibide klasikoa."
   },
   {
    "k": "tom-vias|nie-dios",

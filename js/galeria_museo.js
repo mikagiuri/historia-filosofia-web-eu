@@ -7,7 +7,7 @@ const GALERIA_MUSEO = [
   "t": "Altzibiades",
   "pie": "Academische studie naar prent buste van Alcibiades 1806 Dominique Cool · Dominique Cools / After Alexandre Chaponnier · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -15,7 +15,7 @@ const GALERIA_MUSEO = [
   "t": "Alexandro Handia",
   "pie": "Alejandro Magno Alexander The Great Bust Alexander BM 1857 cropped · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -23,7 +23,7 @@ const GALERIA_MUSEO = [
   "t": "Aristoteles",
   "pie": "Aristotle Altemps Inv8575 · After Lysippos · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -31,7 +31,7 @@ const GALERIA_MUSEO = [
   "t": "Aspasia",
   "pie": "Aspasia Canini · Giovanni Angelo Canini · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -40,7 +40,7 @@ const GALERIA_MUSEO = [
   "pie": "Diogenes statue Sinop enhanced · Diogenes-statue-Sinop.JPG: Tony f derivative work: Singinglemon (talk) · CC BY 3.0 · Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Diogenes-statue-Sinop-enhanced.jpg",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -48,7 +48,7 @@ const GALERIA_MUSEO = [
   "t": "Delfosko orakulua",
   "pie": "Voorbereiding tot het raadplegen van het orakel van Delphi Voorbereydi · Rijksmuseum · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -56,7 +56,7 @@ const GALERIA_MUSEO = [
   "t": "Epikuro",
   "pie": "Epicurus Massimo Inv197306 · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -64,7 +64,7 @@ const GALERIA_MUSEO = [
   "t": "Hipatia Alexandriakoa",
   "pie": "Hypatia Charles William Mitchell · Charles William Mitchell · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -72,7 +72,7 @@ const GALERIA_MUSEO = [
   "t": "Platonen Akademia",
   "pie": "MANNapoli 124545 plato s academy mosaic · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -80,7 +80,7 @@ const GALERIA_MUSEO = [
   "t": "Atenasko Eskola",
   "pie": "The School of Athens by Raffaello Sanzio da Urbino · Raphael · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -88,7 +88,7 @@ const GALERIA_MUSEO = [
   "t": "Kobazuloaren alegoria",
   "pie": "Platon Cave Sanraedam 1604 · Jan Saenredam / After Cornelis van Haarlem · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -96,7 +96,7 @@ const GALERIA_MUSEO = [
   "t": "Sokratesen heriotza",
   "pie": "David The Death of Socrates · Jacques-Louis David · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -104,7 +104,7 @@ const GALERIA_MUSEO = [
   "t": "Marko Aurelio",
   "pie": "Head Marcus Aurelius archmus Heraklion · Jebulon · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -112,7 +112,7 @@ const GALERIA_MUSEO = [
   "t": "Platon",
   "pie": "Plato bust · Jpergrc · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -120,7 +120,7 @@ const GALERIA_MUSEO = [
   "t": "Seneka",
   "pie": "Bust of Pseudo Seneca MET DP359039 · Peter Paul Rubens · CC0 · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -128,7 +128,7 @@ const GALERIA_MUSEO = [
   "t": "Sokrates",
   "pie": "Bust Socrates Musei Capitolini MC1163 · Public Domain · Wikimedia Commons",
   "bloque": "A",
-  "unidad": "Antigua · museo (dominio público)",
+  "unidad": "Antzinakoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -137,7 +137,7 @@ const GALERIA_MUSEO = [
   "pie": "Saint Augustine of Hippo Engraving Wellcome V0031651 · Wellcome Collection · CC BY 4.0 · Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_of_Hippo._Engraving._Wellcome_V0031651.jpg",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -145,7 +145,7 @@ const GALERIA_MUSEO = [
   "t": "Averroes",
   "pie": "The Disgrace of Averroes Vies Des Savants Illustr s · Louis Figuier (15 February 1819 – 8 November 1894) · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -153,7 +153,7 @@ const GALERIA_MUSEO = [
   "t": "David Hume",
   "pie": "Allan Ramsay David Hume 1711 1776 Historian and philosopher PG 3521 Na · Allan Ramsay · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -161,7 +161,7 @@ const GALERIA_MUSEO = [
   "t": "Descartes",
   "pie": "Frans Hals Portret van Ren Descartes · After Frans Hals · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -169,7 +169,7 @@ const GALERIA_MUSEO = [
   "t": "John Locke",
   "pie": "John Locke by John Greenhill · John Greenhill · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -177,7 +177,7 @@ const GALERIA_MUSEO = [
   "t": "Rousseau",
   "pie": "Jean Jacques Rousseau painted portrait · Maurice Quentin de La Tour · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -185,7 +185,7 @@ const GALERIA_MUSEO = [
   "t": "Spinoza",
   "pie": "Spinoza · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -193,7 +193,7 @@ const GALERIA_MUSEO = [
   "t": "Tomas Akinokoa",
   "pie": "St thomas aquinas · Carlo Crivelli · Public Domain · Wikimedia Commons",
   "bloque": "B",
-  "unidad": "Medieval-Moderna · museo (dominio público)",
+  "unidad": "Erdi Arokoa-Modernoa · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -201,7 +201,7 @@ const GALERIA_MUSEO = [
   "t": "Hannah Arendt",
   "pie": "Hannah Arendt 1933 · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -209,7 +209,7 @@ const GALERIA_MUSEO = [
   "t": "Hegel",
   "pie": "Hegel portrait by Schlesinger 1831 · Jakob Schlesinger (1792-1855) · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -217,7 +217,7 @@ const GALERIA_MUSEO = [
   "t": "John Stuart Mill",
   "pie": "John Stuart Mill by John Watkins 1865 · John Watkins · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -225,7 +225,7 @@ const GALERIA_MUSEO = [
   "t": "Kant",
   "pie": "Immanuel Kant Gemaelde 1 · Johann Gottlieb Becker (1720-1782) · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -233,7 +233,7 @@ const GALERIA_MUSEO = [
   "t": "Karl Marx",
   "pie": "Karl Marx by John Jabez Edwin Mayall 1875 Restored · John Jabez Edwin Mayall · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -241,7 +241,7 @@ const GALERIA_MUSEO = [
   "t": "María Zambrano",
   "pie": "Mar a Zambrano ca 1918 · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -249,7 +249,7 @@ const GALERIA_MUSEO = [
   "t": "Nietzsche",
   "pie": "Nietzsche1882 · Gustav-Adolf Schultze (d. 1897) · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -257,7 +257,7 @@ const GALERIA_MUSEO = [
   "t": "Ortega y Gasset",
   "pie": "Jos Ortega y Gasset cropped · SAS Scandinavian Airlines · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -265,7 +265,7 @@ const GALERIA_MUSEO = [
   "t": "Schopenhauer",
   "pie": "Arthur Schopenhauer by J Sch fer 1859b · Johann Schäfer · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -274,7 +274,7 @@ const GALERIA_MUSEO = [
   "pie": "Simone de Beauvoir drawing · aeneastudio · CC BY 2.0 · Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir_drawing.jpg",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  },
  {
@@ -282,7 +282,7 @@ const GALERIA_MUSEO = [
   "t": "Wittgenstein",
   "pie": "Ludwig Wittgenstein · Moritz Nähr · Public Domain · Wikimedia Commons",
   "bloque": "C",
-  "unidad": "Contemporánea · museo (dominio público)",
+  "unidad": "Garaikidea · museoa (jabari publikoa)",
   "ia": false
  }
 ];

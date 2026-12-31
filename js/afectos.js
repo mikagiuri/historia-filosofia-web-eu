@@ -22,7 +22,7 @@ const AFE = {
   "leOdias": "gorroto duzu",
   "fluctua": "zure gogoa gorabeheran dabil",
   "suceso": "{n}. gertaera ({m} guztira)",
-  "elige": "¿Qué afecto nace? Elige la puerta.",
+  "elige": "Zer afektu sortzen da? Aukeratu atea.",
   "libre": "Partida librea",
   "objetivo": "Helburua: {m}",
   "libreMeta": "Hamar gertaera zoriz. Helburua: jarduteko ahalmena ahalik eta altuen dela amaitzea.",

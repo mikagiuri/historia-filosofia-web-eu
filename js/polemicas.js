@@ -460,7 +460,7 @@ const POLEMICAS = [
    "ref": "Maximino, Agustinen Maximinorekiko eztabaida lanean, 2"
   },
   "fuerte_a": "Aita Jainkoa bada eta Semea ere Jainkoa bada, baina beste bat eta txikiagoa, orduan bi jainko gurtzen dituzue; edo, Jainko bakarra badago, ez duzue Kristo gurtzen.",
-  "fuerte_b": "Seme bat bere aitarengandik dator, eta jatorria beste batengan duena ez da haren berdina. Idazteunak Semea Aitak bidalia eta hari obeditzen erakusten du: hitzez hitz irakurrita, menpekotasuna irakasten du.",
+  "fuerte_b": "Seme bat bere aitarengandik dator, eta jatorria beste batengan duena ez da haren berdina. Idazteunak Semea Aitak bidalia eta hari obeditzen erakusten du: hitzez hitz irakurrita, mendekotasuna irakasten du.",
   "desenlace": "Maximinok hainbeste hitz egin zuen, ezen eguna amaitu baitzen eta Agustinek ezin izan baitzion erantzun; biek sinatu zituzten aktak, eta Maximinok idatziz erantzungo zuela agindu zuen testua bidaltzen bazioten. Agustinek, gero, Maximinoren aurka bi liburu idatzi zituen, eta ez da haien erantzunik ezagutzen; gaur egun, azterlan batzuen arabera, ahozko eztabaidan Maximino izan zen ekimena eraman zuena.",
   "trucos": "Agustinek Maximino salatu zuen denbora agortzeko bere hitzaldia luzatzeagatik, eta Maximinok Agustin salatu zuen enperadoreen boterearen babesean hitz egiteagatik (Maximinorekiko eztabaida, amaiera).",
   "fuentes": [
@@ -978,7 +978,7 @@ const POLEMICAS = [
    "ref": "Paine, Gizakiaren eskubideak, 1. zatia (1791)"
   },
   "fuerte_a": "Inor ez da nahikoa jakintsua gizarte oso bat paper batetik diseinatzeko. Mendeetan iraun duten ohiturek eta erakundeek teoria batean sartzen ez den jakintza praktikoa dute, eta denak batera eraisten direnean indarkeriak betetzen du hutsunea.",
-  "fuerte_b": "Tradizioa zuzenaren neurria balitz, esklabotza, pribilegio heredatuak eta emakumeen menpekotasuna ukiezinak izango lirateke antzinakoak izate hutsagatik. Hildakoek ez dute bizidunak gobernatzeko eskubiderik.",
+  "fuerte_b": "Tradizioa zuzenaren neurria balitz, esklabotza, pribilegio heredatuak eta emakumeen mendekotasuna ukiezinak izango lirateke antzinakoak izate hutsagatik. Hildakoek ez dute bizidunak gobernatzeko eskubiderik.",
   "desenlace": "Wollstonecraftek Gizonaren eskubideen aldarrikapena argitaratu zuen 1790eko azaroan, lehenik sinatu gabe, eta 1792an Emakumearen eskubideen aldarrikapena, batez ere Rousseauren aurka zuzendua. Paine sedizioagatik auzipetu zuten 1792an, eta Frantzian babestu zen. Eztabaidak gaur arte elkarren aurka dauden bi tradizio finkatu zituen: kontserbadurismoa, Burke sortzailetzat duena, eta eskubideen liberalismo erradikala.",
   "trucos": "Burkek kultura zapalduko lukeen «jendetza zerriaz» hitz egin zuen, eta haren aurkariek arma bihurtu zuten esamoldea; Painek leporatu zion Maria Antonieta erreginagatik negar egiten zuela eta pobreak ahazten zituela: «lumajeaz errukitzen da eta hiltzen ari den txoria ahazten du». Wollstonecraftek, bere aldetik, Burkeren jarrera mailekiko eta nobleziarekiko zuen zaletasunari egotzi zion.",
   "fuentes": [
@@ -1114,7 +1114,7 @@ const POLEMICAS = [
   "pregunta": "Arteak kultura bat salba dezake, ala gaixotu ere egin dezake?",
   "contexto": "Nietzschek Richard Wagner ezagutu zuen Leipzigen, ikaslea zela, eta, Basilean irakasle zela, maiz bisitatu zuen haren Tribscheneko etxea, Lucernako aintziraren ondoan. Tragediaren sorrera (1872) lanean, Wagnerren drama musikala tragedia greziarraren berpizte gisa aurkeztu zuen. 1876an Bayreutheko lehen jaialdira joan zen, Wagnerrek bere obretarako eraikitako antzokira, eta etsita atera zen.",
   "tesis_a": "Bayreutheko jaialdiaren ondoren, Nietzschek masentzako ikuskizun teatral bat eta jeinuaren kultu bat ikusi zituen Wagnerren artean, eta Parsifalen kristautasunera eta erredentziora itzultze bat. Gizatiarra, gizatiarregia (1878) lanean pentsamendu aske eta kritiko bat defendatu zuen, zientziatik hurbil, kontsolamendua artean ez metafisikan bilatzen ez duena.",
-  "tesis_b": "Wagnerren ustez, arte-lan osoak, musika, poesia eta eszena batzen dituenak, espiritu alemaniarra berritu behar zuen; kristautasunerantz eta erredentziorantz egindako bira bere artearen sakontze bat zen, ez traizio bat.",
+  "tesis_b": "Wagnerren ustez, artelan osoak, musika, poesia eta eszena batzen dituenak, espiritu alemaniarra berritu behar zuen; kristautasunerantz eta erredentziorantz egindako bira bere artearen sakontze bat zen, ez traizio bat.",
   "cita_a": {
    "t": "Atzo iritsi zitzaidan etxera Parsifal, Wagnerrek bidalia. Lehen irakurketaren inpresioa: Wagner baino Liszt gehiago, Kontrarreformaren espiritua; […] dena kristauegia da.",
    "ref": "Nietzsche, Reinhart von Seydlitzi gutuna, Basilea, 1878ko urtarrilaren 4a (eKGWB, BVN-1878,678)"

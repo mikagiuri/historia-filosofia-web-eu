@@ -2231,7 +2231,7 @@ const CRONOGRAMAS = [
  {
   "id": "C5-KRO-01",
   "code": "C5-KRO-01",
-  "title": "C5eko egileak: garaikidetasuna",
+  "title": "Kapitalismoaren kritikaren egileak: garaikidetasuna",
   "type": "timeline",
   "start": 1810,
   "end": 2026,
@@ -2287,7 +2287,7 @@ const CRONOGRAMAS = [
  {
   "id": "C7-KRO-01",
   "code": "C7-KRO-01",
-  "title": "Hizkuntzaren eta zientziaren kronograma (C7)",
+  "title": "Hizkuntzaren eta zientziaren kronograma",
   "type": "timeline",
   "start": 1870,
   "end": 2000,
@@ -2407,7 +2407,7 @@ const CRONOGRAMAS = [
  {
   "id": "C9-KRO-01",
   "code": "C9-KRO-01",
-  "title": "Feminismoaren kronograma (C9)",
+  "title": "Feminismoaren kronograma",
   "type": "timeline",
   "start": 1740,
   "end": 2026,
@@ -2604,7 +2604,7 @@ const CRONOGRAMAS = [
  {
   "id": "C10-KRO-01",
   "code": "C10-KRO-01",
-  "title": "XXI. mendeko erronken kronograma (C10)",
+  "title": "XXI. mendeko erronken kronograma",
   "type": "timeline",
   "start": 1980,
   "end": 2026,

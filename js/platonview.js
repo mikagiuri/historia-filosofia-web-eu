@@ -275,7 +275,7 @@ const REP_EVENTS = [
     threat:"Zure zaindariak guztiz zuzenak badira (batez besteko jakinduria ≥ 5), harmonia berreskuratzen duzu.",
     effect:()=>{ return (rep.t.Z.sj/Math.max(1,rep.t.Z.n))>=5 ? { d:2, msg:"Gobernu ona: +2." } : { d:0, msg:"Goian justizia osoa falta da." }; } },
   { id:"cosecha", name:"Uzta oparoa", src:"—", img:"ev-hambruna",
-    threat:"Hiriak soberan ekoizten badu (soberakina ≥ biztanleriaren % 40), oparotasuna dago.",
+    threat:"Hiriak sobran ekoizten badu (soberakina ≥ biztanleriaren % 40), oparotasuna dago.",
     effect:()=>{ return (repProd()-repPop()) >= repPop()*0.4 ? { d:2, msg:"Soberakina: +2." } : { d:0, msg:"Soberakin nabarmenik ez." }; } },
   // — Atenas y su historia (contexto de Platón y Aristóteles) —
   { id:"delos", name:"Delosko Liga", src:"Historia", img:"ev-delos",
@@ -577,7 +577,7 @@ function repImportHistoryFile(file){
   rd.readAsText(file);
 }
 function repEsc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-const REP_NAMES=["Calípolis","Magnesia","Atenas Berria","Politeia","Eunomía","Kalonia","Aristópolis","Eguzkiaren Hiria","Sofópolis","Areté"];
+const REP_NAMES=["Kalipolis","Magnesia","Atenas Berria","Politeia","Eunomia","Kalonia","Aristopolis","Eguzkiaren Hiria","Sofopolis","Arete"];
 function repDefaultName(){ return REP_NAMES[Math.floor(Math.random()*REP_NAMES.length)]; }
 function repHistSetLatestName(name){
   const nm=(name||"").trim().slice(0,40)||rep._defaultName||"(izenik gabe)"; rep.gameName=nm;

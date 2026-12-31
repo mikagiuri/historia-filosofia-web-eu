@@ -58,7 +58,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "Gaiak <strong>blokeetan</strong> daude multzokatuta, aroka («Blokea 1 · Antzinakoa», «Blokea 2 · Erdi Arokoa»… Garaikidearaino), bakoitza bere kolorearekin eta, parentesi artean, zenbat gai dituen. Sakatu blokearen goiburua zabaltzeko, eta bertako gaiak ikusiko dituzu; sakatu berriro tolesteko. 1. eta 2. gaiak, ikasgairako sarrera direnak, amaieran daude, <strong>Sarrera</strong> taldean, grisez. Aro bakoitzaren koloreak webgune osoan laguntzen dizu: iragazkietan, txarteletan eta galdetegietan.",
+   "x": "Gaiak <strong>blokeetan</strong> daude multzokatuta, aroka («1. blokea · Antzinakoa», «2. blokea · Erdi Arokoa»… Garaikidearaino), bakoitza bere kolorearekin eta, parentesi artean, zenbat gai dituen. Sakatu blokearen goiburua zabaltzeko, eta bertako gaiak ikusiko dituzu; sakatu berriro tolesteko. 1. eta 2. gaiak, ikasgairako sarrera direnak, amaieran daude, <strong>Sarrera</strong> taldean, grisez. Aro bakoitzaren koloreak webgune osoan laguntzen dizu: iragazkietan, txarteletan eta galdetegietan.",
    "solo": "hf"
   },
   {

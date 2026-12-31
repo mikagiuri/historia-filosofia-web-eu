@@ -12,13 +12,13 @@ const EA_LIST = (typeof RESUMENES !== "undefined" ? RESUMENES : []).concat(typeo
 /* (12-10) época del resumen de HF por su título (tema), no por el bloque. El introductorio («Métodos y herramientas
    del filósofo», T1-T2) va a «int» (solo con «Todos»). EDITABLE: un resumen nuevo se apunta aquí. */
 const EA_EPOCA_TITULO = {
-  "Métodos y herramientas del filósofo": "int",
-  "El nacimiento de la filosofía en Grecia": "ant", "Presocráticos: la búsqueda del arché": "ant", "Los sofistas y Sócrates": "ant",
-  "Platón y Aristóteles": "ant", "Antropología clásica: la psique": "ant", "El debate ético": "ant", "El debate político": "ant", "Las escuelas helenísticas": "ant",
-  "La filosofía medieval": "med", "Fedea eta arrazoia": "med",
-  "El Renacimiento": "mod", "Arrazionalismoa eta enpirismoa": "mod", "El debate moderno sobre la sustancia": "mod", "El contrato social": "mod", "Utilitarismo, liberalismo y capitalismo": "mod",
-  "La Ilustración: razón y derechos": "ilu", "La filosofía crítica de Kant": "ilu", "Ética: Kant frente al utilitarismo": "ilu",
-  "Susmoaren filosofoak": "con", "La crítica del capitalismo": "con", "Nietzsche y la postmodernidad": "con", "La filosofía del lenguaje": "con", "Existentzialismoa": "con", "Simone de Beauvoir: el feminismo": "con"
+  "Filosofoaren metodoak eta tresnak": "int",
+  "Filosofiaren sorrera Grezian": "ant", "Presokratikoak: arkhearen bilaketa": "ant", "Sofistak eta Sokrates": "ant",
+  "Platon eta Aristoteles": "ant", "Antropologia klasikoa: psikea": "ant", "Eztabaida etikoa": "ant", "Eztabaida politikoa": "ant", "Eskola helenistikoak": "ant",
+  "Erdi Aroko filosofia": "med", "Fedea eta arrazoia": "med",
+  "Errenazimentua": "mod", "Arrazionalismoa eta enpirismoa": "mod", "Substantziari buruzko eztabaida modernoa": "mod", "Gizarte-kontratua": "mod", "Utilitarismoa, liberalismoa eta kapitalismoa": "mod",
+  "Ilustrazioa: arrazoia eta eskubideak": "ilu", "Kanten filosofia kritikoa": "ilu", "Etika: Kant utilitarismoaren aurrean": "ilu",
+  "Susmoaren filosofoak": "con", "Kapitalismoaren kritika": "con", "Nietzsche eta postmodernitatea": "con", "Hizkuntzaren filosofia": "con", "Existentzialismoa": "con", "Simone de Beauvoir: feminismoa": "con"
 };
 function eaEpoca(e){ return e.subject === "hf" ? (EA_EPOCA_TITULO[e.title] || null) : null; }
 const EA_HAS = ["ant", "med", "mod", "ilu", "con"].filter(function (b){ return EA_LIST.some(function (e){ return eaEpoca(e) === b; }); });

@@ -59,5 +59,12 @@ const BIOGRAFIAS_PIES = {
  "ryle": "Gilbert Ryleren liburutegia Oxfordeko Linacre Collegen (ez dago haren erretratu librerik) · D Wells · CC BY-SA 4.0",
  "dickie": "Duchampen Iturria, Alfred Stieglitzek argazkian jasoa (1917), artearen teoria instituzionalaren adibide klasikoa (ez dago Dickieren erretratu librerik) · Marcel Duchamp / Alfred Stieglitz · Public domain",
  "vattimo": "Gianni Vattimo - Emantzipazioaren eta Berdintasunaren aldeko Nazioarteko Foroko parte-hartzailea (16106465993) · Argentinako Nazioaren Kultura Ministerioa · CC BY-SA 2.0",
- "ingham": "Erdi Aroko zor-makila koskadunak, dirua kreditu gisa ulertzeko irudi klasikoa, Inghamen tesia (ez dago haren erretratu librerik) · Winchester City Council Museums · CC BY-SA 2.0"
+ "ingham": "Erdi Aroko zor-makila koskadunak, dirua kreditu gisa ulertzeko irudi klasikoa, Inghamen tesia (ez dago haren erretratu librerik) · Winchester City Council Museums · CC BY-SA 2.0",
+ "policleto": "Polikletoren estatua (XIX. mendea, irudizko figura), Hermitage Berria, San Petersburgo · Александр Сигачёв · CC BY-SA 4.0",
+ "ciceron": "Marko Tulio Zizeron · Erromatar bustoa (K.o. I. mendearen erdialdea), Kapitolioko Museoak; Wilfredo Rodríguezen argazkia · CC0 (K.o. I. mendea)",
+ "buda": "Gandhara Buddha (Tokioko Museo Nazionala) · Gandharako eskultura, I.-II. mendeak · Public domain",
+ "marcuse": "Herbert Marcuse in Newton, Massachusetts 1955 · Marcuse familia (Harold Marcuse) · CC BY-SA 3.0",
+ "holbach": "Paul Heinrich Dietrich, Holbach baroia · Alexander Roslin (1785) · Public domain",
+ "rorty": "Richard Rorty (arkatzezko marrazkia, 2013) · Manuel Redondo Dueñas · CC BY-SA 3.0",
+ "carnap": "Rudolf Carnap 1907an · PD-US"
 };

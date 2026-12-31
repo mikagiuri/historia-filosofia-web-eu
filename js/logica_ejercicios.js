@@ -272,7 +272,7 @@ const LOGX = {
   },
   {
    "g": "g-fil-apelacion-a-la-mayoria",
-   "nom": "Gehiengoarengana jo",
+   "nom": "Gehiengoari deia",
    "otros": "Ad populum; arraste-efektua",
    "ej": "«Mundu guztiak partekatzen badu, egia izango da.»",
    "parar": "Jende askok sinesteak ez du arrazoi bat ematen: «Zergatik sinesten dute?»"
@@ -286,7 +286,7 @@ const LOGX = {
   },
   {
    "g": "g-fil-apelacion-a-la-ignorancia",
-   "nom": "Ezjakintasunera jo",
+   "nom": "Ezjakintasunari deia",
    "otros": "Ad ignorantiam",
    "ej": "«Inork ez du frogatu mamuak existitzen ez direnik; beraz, existitzen dira.»",
    "parar": "Frogatzeko zama baieztatzen duenak du: ezetz ez jakitea ez da baietz jakitea."

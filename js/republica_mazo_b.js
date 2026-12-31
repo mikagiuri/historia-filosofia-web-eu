@@ -405,7 +405,7 @@ const REP_MAZO_B = {
    "fase": 3,
    "ap": 1,
    "name": "Klase bakoitza ohoratu",
-   "d": "Klaserik ez dago soberan: +1 harmonia eta +1 jakinduria gobernari bakoitzari, +1 ausardia laguntzaile bakoitzari eta +1 neurritasuna ekoizle bakoitzari.",
+   "d": "Klaserik ez dago sobran: +1 harmonia eta +1 jakinduria gobernari bakoitzari, +1 ausardia laguntzaile bakoitzari eta +1 neurritasuna ekoizle bakoitzari.",
    "cita": "«Ez dugu hiria sortzen klase bakar bat bereziki zoriontsu izan dadin, hiri osoa ahalik eta zoriontsuena izan dadin baizik. Izan ere, hiri horretan espero genuen justizia aurkitzea.»",
    "loc": "Errepublika IV, 420b-421c",
    "nota": "Adimantori erantzuna: osoaren zoriontasuna zati batenaren aurretik. Gobernari zuzenak ez du aberasten; zerbitzatzen du. Gainera, «Desberdintasunaren matxinada» saihesten du.",

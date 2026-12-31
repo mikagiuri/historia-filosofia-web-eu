@@ -229,12 +229,12 @@ const LABMP = {
   "chocan": "{x} horiek talka egiten dute elkarrekin. Kendu bat eta saiatu berriro: beste talde batek ere talka egin dezake.",
   "chocanTodas": "Denek talka egiten dute aldi berean: edozein kenduz gero, besteak elkarrekin kabitzen dira.",
   "chocanFijas": "Teoria honetan finkatuta dagoenarekin talka egiten dute, premisarik markatu ez arren.",
-  "sobraIsa": "Isabellek frogatzen du premisa hauek soberan daudela, bakoitza bere aldetik (ez guztiak batera):",
+  "sobraIsa": "Isabellek frogatzen du premisa hauek sobran daudela, bakoitza bere aldetik (ez guztiak batera):",
   "sobraItem": "{x}: hori gabe ere ondorioztatzen da ({t}).",
-  "bSobra": "Soberan al dago premisaren bat?",
+  "bSobra": "Sobran al dago premisaren bat?",
   "sobraPosible": "Gehienez {c} gauzako munduetan, proposizioak ez du huts egiten hauetako bakar bat kenduz gero: {x}.",
-  "sobraNoDemuestra": "Horrek ez du frogatzen soberan daudenik: mundu handiago bat behar izan daiteke. Jakiteko, frogatu egin behar da, Isabellek Spinozarenekin egin zuen bezala.",
-  "sobraNinguna": "Bat ere ez dago soberan: horietako edozein kenduz gero, kontraeredu bat agertzen da.",
+  "sobraNoDemuestra": "Horrek ez du frogatzen sobran daudenik: mundu handiago bat behar izan daiteke. Jakiteko, frogatu egin behar da, Isabellek Spinozarenekin egin zuen bezala.",
+  "sobraNinguna": "Bat ere ez dago sobran: horietako edozein kenduz gero, kontraeredu bat agertzen da.",
   "mundoVias": "Bost bideak",
   "ledeVias": "Tomas Akinokoak Jainkoa existitzen dela erakusteko bost bide proposatzen ditu (Summa Theologiae, I, 2. galdera, 3. artikulua). Hemen bide bakoitza bere premisetan banatuta dago, zeinek egiten duen lana eta objekzioek non jartzen duten hatza ikusteko. Mahaiak ez du erabakitzen Jainkoa existitzen den ala ez: zer datorren zertatik egiaztatzen du soilik.",
   "notaDefsVias": "Bideetan, mugitzea eta kausatzea ez dira denboran gertatzen diren gertaerak. <em>Berez</em> diren kausak dira, beren efektuarekin batera eragiten dutenak, esaterako eskuak makila mugitzen duen eta makilak harria mugitzen duen moduan. Mendekotasuna norabide bakarrekoa da: mugitua mugitzailearen mendekoa da, ez mugitzailea mugituaren mendekoa. Horregatik hirugarren bideak soilik erabiltzen ditu uneak: existitzeaz eta existitzeari uzteaz ari da. Mundua denboran hasi zela, Tomasek fedezko egiatzat jotzen du, arrazoiak frogatu ere gezurtatu ere egin ezin duena (I, 46. galdera, 1. eta 2. artikuluak), eta ezein bidek ez du behar. Dena izateko Jainkoaren mende dagoela, aldiz, frogagarritzat jotzen du (I, 44. galdera, 1. artikulua).",
@@ -322,7 +322,7 @@ const LABMP = {
   "errTipoC": "«{x}» horretan, {n}. lekua gauza baterako da; a eta b atributuak dira.",
   "errEsperabaCosa": "«{y}» barruan aldagaiak doaz (x, y, z…), ez «{x}».",
   "errParen": "Parentesi bat itxi gabe dago.",
-  "errAbre": "Parentesi itxi bat soberan dago.",
+  "errAbre": "Parentesi itxi bat sobran dago.",
   "errSobra": "Ez dakit zer egin «{x}» horrekin. ∧, ∨ edo → bat falta al da?",
   "errCuant": "{x} ondoren aldagaiak datoz: {x}x. …",
   "errEsperaba": "Hemen formula bat espero nuen, ez «{x}».",
@@ -1464,7 +1464,7 @@ const LABMP = {
    {
     "titulo": "Zertarako balio du premisak kentzeak",
     "parrafos": [
-     "Interesgarriena Isabellek erabili baino premisa gutxiagorekin probatzea da. Bat kentzean kontraeredu bat agertzen bada, premisa hori beharrezkoa zen, eta kontraereduak zergatik erakusten du. Agertzen ez bada, agian soberan zegoen, edo agian hura ezeztatzen duen mundua mahaiak bilatzen duena baino handiagoa da. Horrela jakiten da arrazonamendu batek esan gabe zer jotzen duen jakintzat."
+     "Interesgarriena Isabellek erabili baino premisa gutxiagorekin probatzea da. Bat kentzean kontraeredu bat agertzen bada, premisa hori beharrezkoa zen, eta kontraereduak zergatik erakusten du. Agertzen ez bada, agian sobran zegoen, edo agian hura ezeztatzen duen mundua mahaiak bilatzen duena baino handiagoa da. Horrela jakiten da arrazonamendu batek esan gabe zer jotzen duen jakintzat."
     ]
    },
    {
@@ -2056,8 +2056,8 @@ const LABMP = {
    },
    {
     "f": "Spinoza_redundancia",
-    "t": "Spinoza: soberan dauden premisak",
-    "d": "Benetan soberan dauden egiaztatzen da."
+    "t": "Spinoza: sobran dauden premisak",
+    "d": "Benetan sobran dauden egiaztatzen da."
    },
    {
     "f": "Cinco_vias",

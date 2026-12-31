@@ -203,7 +203,7 @@ const PALABRA = {
   ],
   "cita4": "Hezi nahi dugun hizlaria, Marko Katonen definizioaren arabera, hitz egiten dakien gizon zintzoa da.",
   "cita4Pie": "Kintiliano, <em>Hizlariaren prestakuntza</em> XII 1, 1 (itzulpen propioa)",
-  "quintiliano": "Kintiliano, <em>Nurenbergeko kronika</em>n (1493). Domeinu publikoa.",
+  "quintiliano": "Kintiliano, <em>Nurenbergeko kronika</em>n (1493). Jabari publikoa.",
   "otrasTit": "Beste ikasgai batzuetan",
   "otras": [
    "<strong>Gaztelania eta Literatura:</strong> testu argudiatzailea (tesia, argudioak eta ondorioa) eta figura erretorikoak.",
@@ -216,7 +216,7 @@ const PALABRA = {
   "catilina": {
    "f": "media/galeria_museo/palabra/ciceron_catilina.jpg",
    "pie": "Zizeronek Katilina akusatzen du Erromako Senatuaren aurrean (K.a. 63), Cesare Maccariren freskoan (1889).",
-   "cred": "Cesare Maccari · Palazzo Madama, Erroma · domeinu publikoa",
+   "cred": "Cesare Maccari · Palazzo Madama, Erroma · jabari publikoa",
    "url": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png"
   },
   "sofocles": {
@@ -234,7 +234,7 @@ const PALABRA = {
   "pronomo": {
    "f": "media/galeria_museo/palabra/pronomos.jpg",
    "pie": "Pronomoren ontzia (K.a. 400 ingur.): aktoreak maskarak eskuan dituztela, Furtwängler eta Reichholden marrazkian.",
-   "cred": "Furtwängler eta Reichhold, <em>Griechische Vasenmalerei</em> · domeinu publikoa",
+   "cred": "Furtwängler eta Reichhold, <em>Griechische Vasenmalerei</em> · jabari publikoa",
    "url": "https://commons.wikimedia.org/wiki/File:Griechische_Vasenmalerei,_Taflen_-_A._Furtwangler,_K_Reichhold.jpg"
   },
   "epidauro": {
@@ -246,7 +246,7 @@ const PALABRA = {
   "adagia": {
    "f": "media/galeria_museo/palabra/adagia.jpg",
    "pie": "Erasmoren <em>Adagia</em>, Aldo Manuzioren edizioan (Venezia, 1508): klasikoen milaka leku komun.",
-   "cred": "Basileako Unibertsitateko Liburutegia · domeinu publikoa",
+   "cred": "Basileako Unibertsitateko Liburutegia · jabari publikoa",
    "url": "https://commons.wikimedia.org/wiki/File:Erasmus_Adagia,_Aldine_1508_(Basel_Univ_Lib).jpg"
   },
   "horacio": {
@@ -258,13 +258,13 @@ const PALABRA = {
   "pinciano": {
    "f": "media/galeria_museo/palabra/pinciano.jpg",
    "pie": "Pincianoren <em>Philosophía antigua poética</em> lanaren azala (Madril, 1596), <em>Poetika</em>ren lehen irakurketa espainiar handia.",
-   "cred": "Alonso López Pinciano · domeinu publikoa",
+   "cred": "Alonso López Pinciano · jabari publikoa",
    "url": "https://commons.wikimedia.org/wiki/File:Pinciano_-_Philosophia_antigua_poetica.jpg"
   },
   "lope": {
    "f": "media/galeria_museo/palabra/lope.jpg",
    "pie": "Lope de Vega, <em>Arte nuevo de hacer comedias</em> lanaren egilea (1609).",
-   "cred": "Juan van der Hamen · domeinu publikoa",
+   "cred": "Juan van der Hamen · jabari publikoa",
    "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_F%C3%A9lix_Lope_de_Vega_y_Carpio_(by_Juan_van_der_Hamen_y_Le%C3%B3n).jpg"
   },
   "boileau": {
@@ -329,25 +329,25 @@ const PALABRA = {
   "partes": [
    {
     "id": "p1",
-    "n": "Exordio",
+    "n": "Sarrera",
     "t": "«Eskerrik asko entzuteagatik: badakit azken ordua dela eta denok joan nahi duzuela. Labur arituko naiz, ekartzen dizuedanak denoi eragiten digulako».",
     "o": 1
    },
    {
     "id": "p2",
-    "n": "Exposición",
+    "n": "Azalpena",
     "t": "«Zuzendaritzak proposatzen du goizeko hamar minutuko atsedenaldia kentzea, lehenago irteteko».",
     "o": 2
    },
    {
     "id": "p3",
-    "n": "Argumentación",
+    "n": "Argudiaketa",
     "t": "«Atsedenaldia kentzen badugu, nekatuta iritsiko gara azken eskoletara; eta probatu zen beste aldietan, arratsaldeko notak jaitsi egin ziren. Hamar minutu lehenago irteteak ez du merezi».",
     "o": 3
    },
    {
     "id": "p4",
-    "n": "Epílogo",
+    "n": "Epilogoa",
     "t": "«Horregatik, ezetz bozkatzeko eskatzen dizuet. Ikaskide gisa esaten dizuet: atsedenaldia gurea da, eta merezi du defendatzea».",
     "o": 4
    }
@@ -429,7 +429,7 @@ const PALABRA = {
   "tragediaTit": "Tragedia",
   "tragedia": [
    "Tragediaren definizioa da liburuko esaldirik iruzkinduena: ekintza serio eta oso baten imitazioa, <strong>errukiaren</strong> eta <strong>beldurraren</strong> bidez emozio horien <strong>katarsia</strong> dakarrena. Bere atalen artean, garrantzitsuena <strong>trama</strong> da (<em>mŷthos</em>-a): ez pertsonaiak edo dekoratuak, baizik eta gertakariak nola kateatzen diren.",
-   "Trama on batek <strong>ekintza-batasuna</strong> du: hasiera, erdia eta amaiera, soberan dagoen pasarterik gabe. Eta bere unerik onenak bi dira: <strong>peripezia</strong>, espero zenaren kontrako norabidean gertatzen den bira, eta <strong>anagnorisia</strong>, ezjakintasunetik ezagutzarako igarotzea. <em>Edipo errege</em> lanean batera iristen dira: Edipo lasaitzera datorren mezulariak nor den agerian uzten dio (<em>Poetika</em> 7-11)."
+   "Trama on batek <strong>ekintza-batasuna</strong> du: hasiera, erdia eta amaiera, sobran dagoen pasarterik gabe. Eta bere unerik onenak bi dira: <strong>peripezia</strong>, espero zenaren kontrako norabidean gertatzen den bira, eta <strong>anagnorisia</strong>, ezjakintasunetik ezagutzarako igarotzea. <em>Edipo errege</em> lanean batera iristen dira: Edipo lasaitzera datorren mezulariak nor den agerian uzten dio (<em>Poetika</em> 7-11)."
   ],
   "cita2": "Tragedia ekintza serio eta oso baten imitazioa da, nolabaiteko luzerakoa […], errukiaren eta beldurraren bidez emozio horien arazketa burutzen duena.",
   "cita2Pie": "Aristoteles, <em>Poetika</em> 6, 1449b24-28 (itzulpen propioa)",

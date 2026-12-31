@@ -61,7 +61,7 @@ const CINE = [
   "t": "Ex Machina",
   "year": 2014,
   "autor": "Alex Garland",
-  "q": "Dualismoa eta materialismoa: pentsa al dezake materiak? Turing-en testa.",
+  "q": "Dualismoa eta materialismoa: pentsa al dezake materiak? Turingen testa.",
   "esc": "Calebek Avari Maryren esperimentua azaltzen dio, zuri-beltzeko gelarena; gero, amaiera.",
   "pregs": [
    "Zer frogatu nahi du Nathanek bere testarekin? Turingen testa al da?",

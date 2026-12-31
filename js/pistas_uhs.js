@@ -1452,7 +1452,7 @@ const PISTAS = [
       "definicion": [
        "<strong>Abiapuntua</strong> → zentzumenen bidez agerikoa den gertakari bat: mugimendua, kausak, jaio eta hiltzen diren gauzak, ontasun- edo egia-mailak, naturaren ordena.",
        "<strong>Mendekotasuna</strong> → mugitzen dena beste batek mugitzen du; kausatuak kausa bat du; kontingentea ez da bere kabuz azaltzen.",
-       "<strong>Ez dago infiniturako atzerakadarik</strong> → kate osoa beste baten mende balego, ezerk ez luke azalduko. Ezeren mende ez dagoen lehen bat behar da: lehen motor higiezina (Aristotelesen ondarea), lehen kausa, izaki beharrezkoa.",
+       "<strong>Ez dago infiniturako atzerakadarik</strong> → kate osoa beste baten mende balego, ezerk ez luke azalduko. Ezeren mende ez dagoen lehen bat behar da: lehen motor ibilgea (Aristotelesen ondarea), lehen kausa, izaki beharrezkoa.",
        "<strong>Kritika</strong> → Humek eta Kantek diote kausalitateak esperientziaren barruan bakarrik balio duela eta ez duela uzten hartatik kanpo dagoen zerbait ondorioztatzen. Eztabaida irekia da filosofiaren historian."
       ],
       "comprobacion": {

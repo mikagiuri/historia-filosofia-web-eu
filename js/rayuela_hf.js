@@ -531,7 +531,7 @@ const RAYUELA_HF = {
     "m-tecnologia-neutra"
    ],
    "titulo": "Sistemaren arazoa, ala bakoitzarena?",
-   "texto": "Erantzun batean sistemaren arazo bat seinalatzen duzu: harrapatzeko diseinatutako plataformak, kontsumitzaile nahi gaituen merkatua, beste batzuek kobratzen ez duten lana edo hondakin gisa tratatutako pertsonak; beste batean, nahikoa dela bakoitzak bere zatia egitea edo teknologia ondo erabiltzea. Arazoa egiturazkoa bada, banakako irtenbideak laburregiak dira; dena bakoitzaren esku badago, sistemari egindako kritika soberan dago. Baumanek eta Yayo Herrerok aldaketa kolektiboak eskatzen dituzte, pertsona bakoitzak egiten duena ahaztu gabe."
+   "texto": "Erantzun batean sistemaren arazo bat seinalatzen duzu: harrapatzeko diseinatutako plataformak, kontsumitzaile nahi gaituen merkatua, beste batzuek kobratzen ez duten lana edo hondakin gisa tratatutako pertsonak; beste batean, nahikoa dela bakoitzak bere zatia egitea edo teknologia ondo erabiltzea. Arazoa egiturazkoa bada, banakako irtenbideak laburregiak dira; dena bakoitzaren esku badago, sistemari egindako kritika sobran dago. Baumanek eta Yayo Herrerok aldaketa kolektiboak eskatzen dituzte, pertsona bakoitzak egiten duena ahaztu gabe."
   },
   {
    "id": "t-consumo-mercado",
@@ -3468,7 +3468,7 @@ const RAYUELA_HF = {
    "pregunta": "Nola irteten zara hemendik?",
    "opciones": [
     {
-     "t": "Onartzen dut mugak daudela: soberan dagoenean hazteari utzi behar zaio.",
+     "t": "Onartzen dut mugak daudela: sobran dagoenean hazteari utzi behar zaio.",
      "to": "FZ"
     },
     {

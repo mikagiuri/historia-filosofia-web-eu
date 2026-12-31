@@ -3513,7 +3513,7 @@ const QUIZZES = {
     "fb": "Humanismoak kontzientzia historikoa garatzen du: klasikoak egile zehatzak dira, beren garaian eta benetako testuinguruan ulertu behar direnak."
    },
    {
-    "q": "Zergatik prestatzen du B3k Descartesen eta epistemologia modernoaren galdera?",
+    "q": "Zergatik prestatzen du iraultza zientifikoak Descartesen eta epistemologia modernoaren galdera?",
     "o": [
      "Filosofiak behaketa baztertzen duelako.",
      "Metodoa, subjektua eta ziurtasuna lehen planora pasatzen direlako.",
@@ -3521,7 +3521,7 @@ const QUIZZES = {
      "Zientzia arazo filosofiko bihurtzen ez delako."
     ],
     "a": 1,
-    "fb": "Zientzia berriaren arrakastak lehen planoan jartzen ditu metodoa, subjektua eta ziurtasuna, Descartesen eta B4ren galdera nagusia izango direnak."
+    "fb": "Zientzia berriaren arrakastak lehen planoan jartzen ditu metodoa, subjektua eta ziurtasuna, Descartesen, arrazionalismoaren eta enpirismoaren galdera nagusia izango direnak."
    },
    {
     "q": "Zer da humanismo errenazentista?",
@@ -3988,7 +3988,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Zein da B4ren galdera nagusia?",
+    "q": "Zein da arrazionalismoaren eta enpirismoaren galdera nagusia?",
     "o": [
      "Humeren obra guztiak kronologikoki azaltzea.",
      "Descartesen biografia osoa berreraikitzea.",
@@ -3996,7 +3996,7 @@ const QUIZZES = {
      "Erdi Aroko fede-arrazoia eztabaida ixtea."
     ],
     "a": 2,
-    "fb": "B4k ez ditu egileak errepikatzen; arazo moderno bera jartzen du erdigunean: nola lor daitekeen ezagutza fidagarri bat."
+    "fb": "Arrazionalistek eta enpiristek arazo moderno bera dute: nola lor daitekeen ezagutza fidagarri bat."
    },
    {
     "q": "Zer azpimarratzen du arrazionalismoak?",
@@ -4032,7 +4032,7 @@ const QUIZZES = {
     "fb": "Humeren kritika funtsezkoa da, erakusten duelako ez dugula beharrezko lotura zuzenean hautematen, gertaeren segida baizik."
    },
    {
-    "q": "Zer egiten du Kantek B4ko talkaren aurrean?",
+    "q": "Zer egiten du Kantek arrazionalismoaren eta enpirismoaren arteko talkaren aurrean?",
     "o": [
      "Descartesen metodoa bakarrik errepikatu.",
      "Arrazionalismoa eta enpirismoa biak baztertu, ezer hartu gabe.",
@@ -4083,7 +4083,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Zein da B5eko galdera nagusia?",
+    "q": "Zein da metafisika modernoaren galdera nagusia?",
     "o": [
      "Filosofo modernoen jaiotza-datak buruz ikastea.",
      "Errealitatea nola antolatu: adimena, gorputza, natura eta Jainkoa nola lotzen diren.",
@@ -4091,7 +4091,7 @@ const QUIZZES = {
      "Humeren indukzioaren arazoa bakarrik lantzea."
     ],
     "a": 1,
-    "fb": "B5ek galdetzen du nola antolatu errealitatea —nola lotzen diren gogoa, gorputza, natura eta Jainkoa— substantziaren kontzeptuaren inguruan."
+    "fb": "Metafisika modernoak galdetzen du nola antolatu errealitatea —nola lotzen diren gogoa, gorputza, natura eta Jainkoa— substantziaren kontzeptuaren inguruan."
    },
    {
     "q": "Zein da dualismoaren arazo nagusia?",
@@ -4127,7 +4127,7 @@ const QUIZZES = {
     "fb": "Natura mekanikoa garrantzitsua da, zientzia berriak (Galileo, Newton) fenomenoak legeen, neurketaren eta mugimenduaren bidez azaltzen dituelako."
    },
    {
-    "q": "Zergatik ez da B5 izen-zerrenda bat?",
+    "q": "Zergatik ez da metafisika modernoa izen-zerrenda bat?",
     "o": [
      "Unitateak autore bakar baten biografia kontatzen duelako.",
      "Pentsalariak arazo komun baten erantzun gisa ulertu behar direlako.",
@@ -4135,7 +4135,7 @@ const QUIZZES = {
      "Metafisikak ez duelako gaurko galderarik prestatzen."
     ],
     "a": 1,
-    "fb": "B5eko egileak arazo komun bati emandako erantzun desberdin gisa ulertu behar dira: subjektua eta natura mekanikoa aldi berean pentsatzea."
+    "fb": "Metafisika modernoaren egileak arazo komun bati emandako erantzun desberdin gisa ulertu behar dira: subjektua eta natura mekanikoa aldi berean pentsatzea."
    },
    {
     "q": "Zer da substantzia testuinguru honetan?",
@@ -4167,7 +4167,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Zein da B6ren galdera nagusia?",
+    "q": "Zein da gizarte-kontratuaren teorien galdera nagusia?",
     "o": [
      "Metafisika modernoaren substantzia arazoa lantzea.",
      "Gobernarien bizitza pribatuak kronologikoki berreraikitzea.",
@@ -4175,7 +4175,7 @@ const QUIZZES = {
      "Humeren kausalitatearen kritika azaltzea."
     ],
     "a": 2,
-    "fb": "B6 botere politikoaren jatorrian eta legitimitatean zentratzen da: zergatik eta noiz den legitimoa agintea obeditzea."
+    "fb": "Gizarte-kontratuaren teoriak botere politikoaren jatorrian eta legitimitatean zentratzen dira: zergatik eta noiz den legitimoa agintea obeditzea."
    },
    {
     "q": "Zer da gizarte-kontratua unitate honetan?",
@@ -4248,7 +4248,7 @@ const QUIZZES = {
     "o": [
      "Eskubide naturalak: bizitza, askatasuna eta jabetza.",
      "Botere absolutua.",
-     "Herriaren menpekotasuna.",
+     "Herriaren mendekotasuna.",
      "Segurtasuna soilik."
     ],
     "a": 0,
@@ -4273,15 +4273,15 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "Zein da B7ren ardatz nagusia?",
+    "q": "Zein da utilitarismoaren eta liberalismoaren ardatz nagusia?",
     "o": [
      "Rawlsen biografia osoa azaltzea.",
      "Ongizatea, askatasuna eta justizia batera pentsatzea.",
      "Kapitalismoa naturala dela frogatzea.",
-     "B6ko gizarte-kontratua berriro errepikatzea."
+     "Gizarte-kontratua berriro errepikatzea."
     ],
     "a": 1,
-    "fb": "B7ren ardatza ongizatea, askatasuna eta justizia batera pentsatzea da, arazo beraren hiru aurpegi gisa."
+    "fb": "Ardatza ongizatea, askatasuna eta justizia batera pentsatzea da, arazo beraren hiru aurpegi gisa."
    },
    {
     "q": "Zer azpimarratzen du utilitarismoak?",
@@ -4368,7 +4368,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "Zer adierazten du Kanten \"Sapere aude\" lemak C1en?",
+    "q": "Zer adierazten du Kanten \"Sapere aude\" lemak?",
     "o": [
      "Zientzia politikatik guztiz bereiztea.",
      "Autoritate erlijiosoari itsu men egitea.",
@@ -4442,7 +4442,7 @@ const QUIZZES = {
      "Naturaren dohain bat dela."
     ],
     "a": 0,
-    "fb": "Wollstonecraftentzat emakumeen menpekotasuna hezkuntzatik eta ohituretatik dator, ez naturatik."
+    "fb": "Wollstonecraftentzat emakumeen mendekotasuna hezkuntzatik eta ohituretatik dator, ez naturatik."
    },
    {
     "q": "Zer da deismo ilustratua?",
@@ -4876,7 +4876,7 @@ const QUIZZES = {
     "o": [
      "Desira sistematik kanpo egotea.",
      "Elkarrizketa demokratikoa gehiegi zabaltzea.",
-     "Kapitalismoak mundu mailako menpekotasunik ez sortzea.",
+     "Kapitalismoak mundu mailako mendekotasunik ez sortzea.",
      "Arrazoia kalkulu, kontrol eta eraginkortasun hutsera murriztea."
     ],
     "a": 3,
@@ -5449,7 +5449,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "Zergatik da adimen artifiziala arazo filosofiko-politikoa C10en?",
+    "q": "Zergatik da adimen artifiziala arazo filosofiko-politikoa?",
     "o": [
      "Teknologia guztia neutroa dela frogatzen duelako.",
      "Datuen, boterearen, erantzukizunaren eta diskriminazioaren galderak irekitzen dituelako.",
@@ -5504,7 +5504,7 @@ const QUIZZES = {
     "fb": "Chomskyk salatzen du hedabideek eta botere ekonomikoak iritzi publikoa moldatzen dutela, informazioa hautatuz eta markoak ezarriz («Chomsky: hizkuntza, boterea eta iritzi publikoa» atala)."
    },
    {
-    "q": "Zergatik da AA arazo filosofiko bat C10ean?",
+    "q": "Zergatik da AA arazo filosofiko bat?",
     "o": [
      "Datuen, boterearen, erantzukizunaren eta diskriminazioaren galderak irekitzen ditu.",
      "Teknologia neutrala delako.",
@@ -6230,7 +6230,7 @@ const QUIZZES = {
    {
     "q": "Zer bi esperientzia kontatzen ditu Platonek VII. gutunean bere garaiko politikarekiko mesfidantza azaltzeko?",
     "o": [
-     "Mediko gerretako garaipena eta Periklesen heriotza.",
+     "Gerra Medikoetako garaipena eta Periklesen heriotza.",
      "Hogeita Hamar Tiranoen gobernu bortitza eta berrezarritako demokraziak Sokratesi ezarritako kondena.",
      "Egiptora egindako bidaia eta Espartan egindako egonaldia.",
      "Lizeoaren sorrera eta Alexandroren heriotza."
@@ -6323,7 +6323,7 @@ const QUIZZES = {
     "fb": "Epokhe judizioaren etetea da ziurtasun dogmatikoen aurrean, eszeptizismoaren jarrera nagusia lasaitasuna lortzeko."
    },
    {
-    "q": "Zergatik da garrantzitsua Alexandria A10ean?",
+    "q": "Zergatik da garrantzitsua Alexandria helenismoan?",
     "o": [
      "Platonen Akademia han sortu zelako.",
      "Jakintza, zientzia eta kultura kosmopolita antolatu zituelako.",
@@ -6700,7 +6700,7 @@ const QUIZZES = {
     "o": [
      "ez dela pentsatu behar.",
      "fedeak egia bilatzean arrazoia orientatzen eta aurretik doala.",
-     "arrazoia soberan dagoela.",
+     "arrazoia sobran dagoela.",
      "Jainkoaz zalantza egin behar dela."
     ],
     "a": 1,
@@ -10635,7 +10635,7 @@ const QUIZZES = {
      "Atenasko demokraziaren sendotzeak Periklesen garaian",
      "Mendebaldeko Erromatar Inperioaren erorketak eta inbasio germaniarrek",
      "Polisaren desagerpenak eta, Alexandroren ondoren, erresuma handiek hura ordezteak",
-     "Mediar gerrek eta Pertsiar Inperioak Greziako polisei egindako mehatxuak"
+     "Gerra Medikoek eta Pertsiar Inperioak Greziako polisei egindako mehatxuak"
     ],
     "a": 2,
     "fb": "Alexandro Handiaren konkisten ondoren polisa desagertu eta erresuma handiak sortzen dira; filosofiak hiria pentsatzeari utzi eta norbanakoarengan jartzen du arreta."
@@ -11919,7 +11919,7 @@ const QUIZZES = {
     "q": "Gaur egun edonork irakur dezake testu erlijioso bat interneten, itzulpenak alderatu eta bere ondorioak atera bitartekaririk gabe. Zer ideia historikok aurreratzen du jarrera hori?",
     "o": [
      "Lutherrek defendatu zuen Eskrituraren interpretazio librea.",
-     "Eskolastikari dagokion arrazoiaren menpekotasuna fedearekiko.",
+     "Eskolastikari dagokion arrazoiaren mendekotasuna fedearekiko.",
      "Comtek deskribatutako egoera metafisikotik positiborako igarobidea.",
      "Makiavelok virtù deitu zion agintariaren trebetasuna."
     ],
@@ -21801,10 +21801,10 @@ const QUIZZES = {
      "Errealitatetik ihes egitean, zentzu faltsu bat asmatuz",
      "Bizitzari amaiera ematean, zentzurik ez duela ohartzean",
      "Ezarritako ordenari men egitean, kaosa saihesteko",
-     "Menpekotasunari uko egitean eta bizitza dena den baieztatzean"
+     "Mendekotasunari uko egitean eta bizitza dena den baieztatzean"
     ],
     "a": 3,
-    "fb": "Errebeldia menpekotasunari uko egitea da, eta ez amore ematea ez mundua gezur batekin estaltzea; zentzua ez dago bermatuta, baina bizitza baieztatuz erantzun daiteke."
+    "fb": "Errebeldia mendekotasunari uko egitea da, eta ez amore ematea ez mundua gezur batekin estaltzea; zentzua ez dago bermatuta, baina bizitza baieztatuz erantzun daiteke."
    },
    {
     "q": "Zentzu grekoan, zer esan nahi du «agoniak» Unamunoren pentsamenduan?",

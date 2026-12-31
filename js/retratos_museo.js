@@ -8,7 +8,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/socrates.jpg",
   "title": "Bust Socrates Musei Capitolini MC1163",
-  "artist": "Desconocido",
+  "artist": "Ezezaguna",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File:Bust_Socrates_Musei_Capitolini_MC1163.jpg"
  },
@@ -80,7 +80,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/alejandro.jpg",
   "title": "Alejandro Magno Alexander The Great Bust Alexander BM 1857 cropped",
-  "artist": "Desconocido",
+  "artist": "Ezezaguna",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Magno,_Alexander_The_Great_Bust_Alexander_BM_1857_(cropped).jpg"
  },
@@ -106,7 +106,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/epicuro.jpg",
   "title": "Epicurus Massimo Inv197306",
-  "artist": "Anónimo / desconocido",
+  "artist": "Anonimoa / ezezaguna",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File:Epicurus_Massimo_Inv197306.jpg"
  },
@@ -142,7 +142,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/agustin.jpg",
   "title": "Saint Augustine of Hippo Engraving Wellcome V0031651",
-  "artist": "Anónimo / desconocido",
+  "artist": "Anonimoa / ezezaguna",
   "license": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_of_Hippo._Engraving._Wellcome_V0031651.jpg"
  },
@@ -193,7 +193,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/spinoza.jpg",
   "title": "Spinoza",
-  "artist": "Desconocido",
+  "artist": "Ezezaguna",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File:Spinoza.jpg"
  },
@@ -399,7 +399,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/academia.jpg",
   "title": "MANNapoli 124545 plato s academy mosaic",
-  "artist": "Anónimo / desconocido",
+  "artist": "Anonimoa / ezezaguna",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File:MANNapoli_124545_plato%27s_academy_mosaic.jpg"
  },
@@ -464,7 +464,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/gouges.jpg",
   "title": "Olympe de Gouges",
-  "artist": "Anónimo",
+  "artist": "Anonimoa",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File%3AOlympe_de_Gouges.jpg"
  },
@@ -542,7 +542,7 @@ const RETRATOS = [
   ],
   "file": "media/retratos/museo/copernico.jpg",
   "title": "Nikolaus Kopernikus",
-  "artist": "Anónimo",
+  "artist": "Anonimoa",
   "license": "Public Domain",
   "page": "https://commons.wikimedia.org/wiki/File%3ANikolaus_Kopernikus.jpg"
  },

@@ -298,7 +298,7 @@ const PILARES = {
        "h": "#teoria/hf-sospecha"
       },
       {
-       "t": "Nietzsche eta posmodernitatea (FH)",
+       "t": "Nietzsche eta postmodernitatea (FH)",
        "h": "#teoria/hf-posmodernidad"
       },
       {
@@ -324,7 +324,7 @@ const PILARES = {
      "limite": "Ez dago adostasunik: hori da gaur eztabaidatzen dena. Eskailera ez da amaitzen, berriro hasten da: maila bakoitza hobeto ulertzen da hemendik begiratuta.",
      "enl": [
       {
-       "t": "Nietzsche eta posmodernitatea: Habermas hausturazaleen aurrean (FH)",
+       "t": "Nietzsche eta postmodernitatea: Habermas hausturazaleen aurrean (FH)",
        "h": "#teoria/hf-posmodernidad"
       },
       {
