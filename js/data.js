@@ -21573,7 +21573,7 @@ const QUIZZES = {
     "o": [
      "Hizkuntza-jokoa",
      "Isomorfismoa",
-     "Faltsabilitatea",
+     "Ezeztagarritasuna*",
      "Performatibitatea"
     ],
     "a": 1,
@@ -21682,7 +21682,7 @@ const QUIZZES = {
     "q": "«Eguzkia egunero ateratzen da» zientifikoa da, egunen batean aterako ez balitz ezeztatuta geratuko litzatekeelako; «Jainkoak sortu zuen mundua», berriz, ez. Zein irizpidek bereizten du hemen zientzia?",
     "o": [
      "Egiaztagarritasunak",
-     "Faltsagarritasunak",
+     "Ezeztagarritasunak*",
      "Inkonmentsurabilitateak",
      "Performatibotasunak"
     ],

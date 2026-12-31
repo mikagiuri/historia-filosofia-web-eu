@@ -107,6 +107,7 @@ const LABMP = {
   "notaSinA": "Mundu finitu batean beti dago lehen une bat, lehen kausa bat eta azken zati bat. Horregatik hasierarik gabeko mundua, erregresio amaigabea eta zatiketa amaigabea ez dira mahaian sartzen: Isabellek zenbaki oso eta naturalekin eraikitzen ditu (modelo_antitesis1, modelo_antitesis2, modelo_antitesis3).",
   "choqueIsa": "Isabellek frogatzen du premisa hauek edozein munduan talka egiten dutela, mundu infinituan ere ({t}).",
   "mundoCosmos": "Izatetik kosmosera",
+  "mundoTract": "Espazio logikoa",
   "ledeCosmos": "Parmenidesek premisa oso gutxitatik abiatuta arrazoitzen du: den hori, bada, eta ez-izatea ez da. Handik ondorioztatzen du izatea ez dela jaiotzen, ez dela aldatzen eta bat dela. Hemen froga bere premisetan banatuta dago, eta ikusten da zeinek egiten duen lana. Gero datoz haren oinordekoak, bakoitzak premisa desberdin bat askatzen duena: atomistek hutsa onartzen dute; Melisok, ezer askatu gabe, balio ez duen urrats bat ematen du; eta Platonek, Timeon, arazoa bi planotan banatzen du, beti dena eta bilakatzen dena, eta egile bat jartzen du, Demiurgoa.",
   "notaDefsCosmos": "Hemen gauzak eta uneak daude. «Da» «badago» gisa irakurtzen da: <code>ExisteEn(x, t)</code>, x t unean da. <code>Claro(x, t)</code> alda daitekeen edozein kalitaterena egiten du, B8 zatiko kolore distiratsuarena adibidez. <em>Timeo</em>ko erlazioek ez dute denboraz hitz egiten, hastearena izan ezik.",
   "defsCosmos": "Definizioak",
@@ -166,6 +167,7 @@ const LABMP = {
   "gQVias": "Zer frogatzen dute benetan Tomasen bost bideek?",
   "gQAnt": "Hasiera al du munduak? Ba al dago askatasunik?",
   "gQCosmos": "Alda al daiteke ezer? Nork egin zuen kosmosa?",
+  "gQTract": "Mundua gauzak al dira, ala gertakariak?",
   "gSobre": "Teoria honi buruz: zertaz den eta bere definizioak",
   "gReto": "{k}. erronka, {n}tik",
   "gAnterior": "Aurreko erronka",
@@ -2005,8 +2007,8 @@ const LABMP = {
     "d": "Zenonen dikotomia: 1/2 + 1/4 + 1/8 + … = 1. Isabellen honela idazten da: «(λn. (1/2) ^ Suc n) sums 1» («Suc n» n + 1 da), eta bere liburutegiko serieei buruzko bi teoremarekin frogatzen da: erdi infinituek distantzia finitu bat osatzen dute."
    }
   ],
-  "pdf": "Deskargatu Isabelleren koadernoa (PDF, 79 orrialde)",
-  "tTeorias": "15 teoriak, 298 emaitzekin",
+  "pdf": "Deskargatu Isabelleren koadernoa (PDF, 83 orrialde)",
+  "tTeorias": "16 teoriak, 312 emaitzekin",
   "nota": "Frogak Isabelleren hizkuntzan idatzita daude, iruzkinak gaztelaniaz. Guztiak Isabelle2025-2rekin egiaztatu ziren.",
   "teorias": [
    {
@@ -2083,6 +2085,11 @@ const LABMP = {
     "f": "Timeo_demiurgo",
     "t": "Izatetik kosmosera: Demiurgoa",
     "d": "Timeo: egilea, eredua eta denbora."
+   },
+   {
+    "f": "Tractatus_espacio_logico",
+    "t": "Espazio logikoa: Tractatusaren hasiera",
+    "d": "Wittgenstein, 1etik 2.063ra arteko aforismoak: gertakariak, mundu posibleak eta independentzia."
    }
   ]
  },
@@ -3153,5 +3160,76 @@ const LABMP = {
     "notaNo": "«Ezerk ez du bi sortzaile» markatuta, ezin da gertatu: sortuak gehienez sortzaile bat du. Kendu eta probatu berriro."
    }
   ]
+ },
+ "tractatus": {
+  "titulo": "Espazio logikoa: Tractatusaren hasiera",
+  "nPasos": "5 urrats",
+  "lede": "Ludwig Wittgensteinek <em>Tractatus logico-philosophicus</em> (1921) harritzeko moduko tesi batekin hasten du: mundua ez da gauzen multzoa, gertakariena baizik. Hemen gertakari atomikoekin munduak eraikitzen dituzu, eta liburuaren lehen proposizioetatik, 1etik 2.063ra, zer ondorioztatzen den egiaztatzen duzu. Emaitza bakoitza Isabellen frogatuta dago.",
+  "nota": "Hasierako planteamendua bakarrik, alderdi logikoa. Liburuaren gainerakoa (irudia, egia-funtzioak eta esan ezin dena) ez da hemen lantzen.",
+  "sachverhalt": "Wittgensteinek gertakari atomikoei <em>Sachverhalte</em> deitzen die; euskaraz «gauzen egoerak» edo «gertakari atomikoak» esan daiteke. Berak ez zuen inoiz adibiderik eman: hemengoak jostailuzkoak dira, ideiak nola funtzionatzen duen ikusteko.",
+  "hechos": [
+   "euria ari du",
+   "haizea dabil",
+   "gaua da",
+   "atea zabalik dago"
+  ],
+  "nHechos": "Gertakari atomikoak",
+  "seDa": "gertatzen da",
+  "noSeDa": "ez da gertatzen",
+  "noSe": "ez dakit",
+  "ninguno": "gertakaririk ez",
+  "citas": {
+   "1": "Mundua kasua den guztia da.",
+   "2": "Kasua dena, gertakaria, gauzen egoeren gertatzea da.",
+   "1.1": "Mundua gertakarien osotasuna da, ez gauzena.",
+   "1.11": "Mundua gertakariek zehazten dute, eta horiek gertakari guztiak izateak.",
+   "1.12": "Izan ere, gertakarien osotasunak zehazten du zer den kasua, eta baita zer ez den kasua ere.",
+   "1.13": "Espazio logikoko gertakariak dira mundua.",
+   "1.21": "Zerbait kasua izan daiteke edo ez izan, eta gainerako guztia berdin geratu.",
+   "2.06": "Gauzen egoeren gertatzea eta ez gertatzea da errealitatea.",
+   "2.061": "Gauzen egoerak elkarrengandik independenteak dira.",
+   "2.062": "Gauzen egoera bat gertatzetik edo ez gertatzetik ezin da ondorioztatu beste bat gertatzen den edo ez.",
+   "2.063": "Errealitate osoa mundua da."
+  },
+  "traduccion": "Aipuak: alemanetik egindako itzulpen propioa (Logisch-philosophische Abhandlung, 1921).",
+  "p1T": "Mundua gertakariak dira",
+  "p1Txt": "Piztu eta itzali gertakari atomikoak. Konbinazio bakoitza mundu desberdin bat da. Haietan parte hartzen duena (euria, haizea, gaua, atea) berdina da mundu guztietan; mundu batetik bestera aldatzen dena gertakariak dira.",
+  "positivos": "Gertatzen dira (gertakari positiboak):",
+  "negativos": "Ez dira gertatzen (gertakari negatiboak):",
+  "p1Nota": "Bi zerrendak batera errealitatea dira (2.06), eta errealitate osoa mundua da (2.063): zer gertatzen den jakinda, zer ez den gertatzen ere badakigu.",
+  "p2T": "Espazio logikoa",
+  "p2Txt": "{n} gertakari atomikorekin {m} konbinazio daude: horiek dira mundu posible guztiak. Zurea markatuta dago. Sakatu beste edozein hara joateko.",
+  "p2Nota": "Wittgensteinek kontu bera egiten du 4.27an: n gauzen egoerarekin, 2 ber n aukera daude gertatzeko edo ez gertatzeko.",
+  "p3T": "Gertakari bat aldatu eta gainerakoa berdin utzi",
+  "p3Txt": "Zure mundutik, aldatu gertakari bakar bat. Horrela iristen zaren munduak haren auzokoak dira, eta goiko espazio logikoan puntuzko ertza dute. Gertakariak banan-banan aldatuz edozein mundura iristen da: hori ematen du 1.21ek gertakari kopurua finitua denean.",
+  "bCambiar": "Aldatu «{h}»",
+  "p3Infinito": "Gertakari atomiko infinituekin, Wittgensteinek 4.2211n irekita uzten dituenekin, ez da nahikoa: gertakari gutxi gertatzen diren mundu batetik, banan-banan aldatuz, ez da inoiz iristen infinitu gertatzen diren batera.",
+  "p4T": "«Eta horiek gertakari guztiak izateak»",
+  "p4Txt": "Esan zer dakizun gertakari bakoitzaz. Ezer ez dakizun bat geratzen den bitartean, dakizunarekin bateragarria den mundu bat baino gehiago dago: ezagutzen dituzun gertakariak ez dira nahikoa mundua finkatzeko. Guztiez dakizunean bakarrik geratzen da bat.",
+  "compatibles": "Dakizunarekin bateragarriak diren munduak: {k}, {m}tik.",
+  "unoSolo": "Mundu bakarra geratzen da: finkatu duzu.",
+  "p4Ver": "2. urratseko espazio logikoan, mundu bateragarriak nabarmenduta geratzen dira.",
+  "p5T": "Erronka: zer dio benetan 2.062k?",
+  "p5Txt": "Markatu mundu-multzo bat, horiek bakarrik posibleak balira bezala. Bi gauza egiaztatzen dira: 2.062 betetzen duen, binaka hartuta (gertakari pare bakoitza bere lau konbinazioetan agertzen den) eta 1.21 betetzen duen (markatutako edozein mundutatik, gertakari bat aldatzean, markatutako beste batera iristen den).",
+  "bPares": "Mundu bikoitiekin probatu",
+  "bTodos": "Markatu guztiak",
+  "bVaciar": "Kendu marka guztiak",
+  "paresNota": "Mundu bikoitiak gertakari kopuru bikoitia gertatzen den munduak dira.",
+  "dosNota": "Bi gertakari bakarrik direnean, 2.062k eta 1.21ek gauza bera eskatzen dute. Probatu hiru edo laurekin.",
+  "r2062ok": "2.062 betetzen du: gertakari pare bakoitza bere lau konbinazioetan agertzen da.",
+  "r2062mal": "Ez du 2.062 betetzen: «{a}» eta «{b}» artean konbinazio bat falta da: lehena, {p}; bigarrena, {q}.",
+  "r121ok": "1.21 betetzen du: markatutako edozein mundutatik, gertakari bat aldatzean, markatutako beste batera iristen da.",
+  "r121mal": "Ez du 1.21 betetzen: {w} mundutik, «{a}» aldatzean, markatuetatik ateratzen da.",
+  "rTodo": "Mundu posible guztiak dira: espazio logiko osoa.",
+  "rNoTodo": "{m} mundu posibleetatik {k} falta dira.",
+  "rVacio": "Markatu mundu bat gutxienez.",
+  "hallazgo": "Hona hemen aurkikuntza: 2.062, binaka hartuta, betetzen da, baina 1.21 ez, eta munduak falta dira. Beraz, 2.062k 1.21ek baino gutxiago dio. Bietako zeinek dio Wittgensteinek «independente» esatean esan nahi zuena?",
+  "otraLectura": "2.062 binaka irakurtzea irakurketa bat besterik ez da. Bada beste bat, indartsuagoa: hainbat gertakari batera hartuta ere, ezin da ondorioztatu beste bat gertatzen den ala ez. Irakurketa horrekin, mahai honetan 2.062k eta 1.21ek gauza bera eskatzen dute: mundu posible guztiak.",
+  "casiInmediato": "Emaitza hau ia zuzenean ateratzen da: «mundua» definitu dugun modutik ondorioztatzen da.",
+  "selloOk": "Isabellen frogatua",
+  "selloSi": "Bai",
+  "selloNo": "Ez",
+  "pensar": "Pentsatzeko: Wittgensteinek ez zuen inoiz gertakari atomikoaren adibiderik eman. 1929an, «Forma logikoari buruzko ohar batzuk» lanean, berak ikusi zuen arazo bat koloreekin: orban bera ezin da aldi berean gorria eta berdea izan; beraz, bi gertakari horiek ez dira independenteak. «Euria ari du» gertakari atomikoa al da, ala beste batzuez egina dago? Ba al dago beste ezeren mende ez dagoen gertakaririk?",
+  "pie": "Isabelleko teoria: Tractatus_espacio_logico. Formalizatzean finkatutako irakurketa: mundu bat gertatzen diren gertakari atomikoen multzoa da, eta espazio logikoa, haien konbinazio guztiena."
  }
 };

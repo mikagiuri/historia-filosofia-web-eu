@@ -1326,7 +1326,9 @@ const CITAS = [
   "o": "Errepublikaz VI, 26 («Eszipionen ametsa»), itzulpen propioa",
   "e": "antigua",
   "sen": "Eszipionen ametsean, Zizeronek dio benetako nia gogoa edo arima dela, ez ikusten den gorputz hilkorra: gorputza hil egiten da, baina arima da benetan garena.",
-  "uso": "Erroman ondare platonikoa eta arimaren eta gorputzaren arteko harremana azaltzeko, edo identitate pertsonalari buruzko disertazio batean."
+  "uso": "Erroman ondare platonikoa eta arimaren eta gorputzaren arteko harremana azaltzeko, edo identitate pertsonalari buruzko disertazio batean.",
+  "id": "ciceron",
+  "img": "media/retratos/biografias/ciceron.jpg"
  },
  {
   "c": "Ez zoaz kanpora; itzul zaitez zeure baitara: gizakiaren barnean bizi da egia. Eta zure izaera aldakorra dela aurkitzen baduzu, joan zaitez zeure buruaz haratago ere.",
@@ -1565,7 +1567,8 @@ const CITAS = [
   "e": "contemporanea",
   "img": "media/retratos/museo2/weil.jpg",
   "sen": "Simone Weilentzat, sufritzen duenari laguntzea gauza erraz eta zail batekin hasten da: benetan arreta jartzearekin, haren zoritxar zehatzaz interesatzearekin, beste kasu bat gehiago bezala ikusi beharrean.",
-  "uso": "Simone Weilen arretaren etika aurkezteko, edo errukiari, zaintzari eta hurkoarekiko maitasunari buruzko disertazio batean."
+  "uso": "Simone Weilen arretaren etika aurkezteko, edo errukiari, zaintzari eta hurkoarekiko maitasunari buruzko disertazio batean.",
+  "id": "weil"
  },
  {
   "c": "Gizon guztiak libre jaiotzen badira, zergatik jaiotzen dira emakume guztiak esklabo? Eta hala jaiotzen dira, baldin eta gizonen borondate aldakor, ziurgabe, ezezagun eta arbitrarioaren menpe egotea esklabotzaren egoera betea bada.",
@@ -1673,7 +1676,8 @@ const CITAS = [
   "id": "morelly",
   "sen": "Morellyk jabetza pribaturik gabeko gizarte bat proposatzen du: bakoitzak une horretan erabiltzen duenerako baino ez luke eskubiderik, eta gainerakoa komuna litzateke. Gizarteak usteldu duen lege naturaltzat jotzen du.",
   "uso": "XVIII. mendeko komunismo utopikoa eta jabetzaren kritika aurkezteko, sozialismoaren aurrekari gisa.",
-  "trampa": "Luzaroan uste izan zen Naturaren kodea Diderotena zela, baina gaur badakigu haren egilea Morelly dela."
+  "trampa": "Luzaroan uste izan zen Naturaren kodea Diderotena zela, baina gaur badakigu haren egilea Morelly dela.",
+  "img": "media/retratos/biografias/morelly.jpg"
  },
  {
   "c": "Frantziako Iraultza beste iraultza baten aitzindaria besterik ez da, askoz handiagoa, askoz solemneagoa, eta azkena izango dena.",

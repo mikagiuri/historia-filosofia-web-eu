@@ -1885,7 +1885,7 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 3,
   "impg": 12,
-  "t": "Faltsabilitatea",
+  "t": "Ezeztagarritasuna*",
   "id": "g-falsabilidad",
   "et": "Latinezko *falsus*: «engainagarria, faltsua».",
   "area": "Zientzia",
@@ -6298,7 +6298,7 @@ const DICCIONARIO_TRAMPAS = {
   ],
   [
    "Egiaztagarritasuna",
-   "Faltsabilitatea"
+   "Ezeztagarritasuna*"
   ],
   [
    "Paradigma",
