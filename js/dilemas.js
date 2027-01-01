@@ -612,7 +612,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1949",
    "texto": "«Ez da emakume jaiotzen: emakume bihurtzen da. Ez dago patu biologiko, psikiko edo ekonomikorik giza emeak gizartearen barruan hartzen duen irudia definitzen duenik; zibilizazio osoak lantzen du tarteko produktu hori.»",
-   "fuente": "Simone de Beauvoir, Bigarren sexua, II, 1 (1949; USaPeko testua).",
+   "fuente": "Simone de Beauvoir, Bigarren sexua, II, 1 (1949).",
    "unidad": "hf-beauvoir"
   },
   "preguntas": [

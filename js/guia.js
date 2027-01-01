@@ -584,7 +584,7 @@ const GUIA = {
    "rows": [
     {
      "nombre": "Kontu bat behar dut?",
-     "texto": "Ez. Webgunea irekia da eta ez du daturik eskatzen."
+     "texto": "Ez. Webgunea irekia da eta ez dizu daturik eskatzen. Nola erabiltzen den baino ez du zenbatzen, modu anonimoan: «Iturriak eta oharra» atalean duzu zer zenbatzen duen eta nola itzali."
     },
     {
      "nombre": "Non gordetzen da nire aurrerapena?",
