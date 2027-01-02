@@ -1474,7 +1474,7 @@ const RESUMENES = [
       "d": "Bere balioak boterearen nahimenaren bidez sortzen dituena."
      }
     ],
-    "d": "Bizitza ukatzen duten balioak irauli eta hura baieztatzen dutenak sortu.",
+    "d": "Balioesteko irizpidea aldatu eta bizitza baieztatzen duten balioak sortu.",
     "a": "Nietzsche"
    },
    {

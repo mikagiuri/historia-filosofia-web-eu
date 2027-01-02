@@ -2129,7 +2129,7 @@ const ESQUEMAS = {
   "block": "C",
   "tema": "Modernitatearen krisia",
   "title": "Arendt: vita activa eta ekintza politikoa",
-  "mermaid": "flowchart TD\n  vit[\"VITA ACTIVA\"]\n  lan[\"lana (animal laborans)\"]\n  egi[\"langintza (homo faber)\"]\n  eki[\"ekintza (zoon politikon)\"]:::axis\n  bizi[\"bizirautea\"]\n  mundu[\"objektuen mundua\"]\n  plu[\"jaiotza eta aniztasuna\"]:::key\n  esp[\"espazio publikoa\"]:::key\n  bot[\"boterea: elkarrekin jardutea\"]:::key\n  ind[\"indarkeria\"]\n  vit --> lan\n  vit --> egi\n  vit -->|\"gorena\"| eki\n  lan --> bizi\n  egi --> mundu\n  eki -->|\"oinarria\"| plu\n  eki -->|\"non\"| esp\n  esp --> bot\n  bot -->|\"bereizten da\"| ind\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  vit[\"VITA ACTIVA\"]\n  lan[\"nekea (animal laborans)\"]\n  egi[\"lana (homo faber)\"]\n  eki[\"ekintza (zoon politikon)\"]:::axis\n  bizi[\"bizirautea\"]\n  mundu[\"objektuen mundua\"]\n  plu[\"jaiotza eta aniztasuna\"]:::key\n  esp[\"espazio publikoa\"]:::key\n  bot[\"boterea: elkarrekin jardutea\"]:::key\n  ind[\"indarkeria\"]\n  vit --> lan\n  vit --> egi\n  vit -->|\"gorena\"| eki\n  lan --> bizi\n  egi --> mundu\n  eki -->|\"oinarria\"| plu\n  eki -->|\"non\"| esp\n  esp --> bot\n  bot -->|\"bereizten da\"| ind\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Zer egiten dugu gizakiok jarduten dugunean, eta zer jarduerak egiten gaitu aske?",
    "raiz": "VITA ACTIVA (ARENDT)",
@@ -2137,7 +2137,7 @@ const ESQUEMAS = {
    "ramas": [
     {
      "rel": "maila biologikoa",
-     "t": "Lana",
+     "t": "Nekea",
      "d": "Bizitza mantentzea: ekoiztu eta kontsumitu. Etengabe errepikatzen da eta ez du arrastorik uzten.",
      "c": [
       {
@@ -5141,7 +5141,7 @@ const ESQUEMAS = {
      "t": "Balioen transmutazioa",
      "k": true,
      "a": "Nietzsche",
-     "d": "Bizitza ukatzen duten balioak irauli eta hura baieztatzen dutenak sortu.",
+     "d": "Balioesteko irizpidea aldatu eta bizitza baieztatzen duten balioak sortu.",
      "c": [
       {
        "rel": "hemendik abiatzen da",

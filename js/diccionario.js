@@ -5385,7 +5385,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C5B",
   "tema": "Hannah Arendt",
-  "def": "Giza jarduera hiru mailatan antolatzen duen Arendten teoria: lana (biologikoa), egitea (artifiziala) eta ekintza (politikoa).",
+  "def": "Giza jarduera hiru mailatan antolatzen duen Arendten teoria: nekea (biologikoa), lana (artifiziala) eta ekintza (politikoa).",
   "biografia": [
    "arendt"
   ]

@@ -2978,7 +2978,7 @@ const QUIZZES = {
     "q": "Zer berrikuntza ekarri zuten miletoarrek (Tales, Anaximandro eta Anaximenes)?",
     "o": [
      "Etika eta politika lehen aldiz erdigunean jartzea.",
-     "Naturaren azalpena bilatzea natura beraren barneko printzipio baten bidez.",
+     "Natura beraren barruan dagoen printzipio baten bidez azaltzea natura.",
      "Mitoa arrazoia baino sendoagoa dela frogatzea.",
      "Zientzia modernoa esperimentazioan oinarritzea."
     ],
@@ -2988,8 +2988,8 @@ const QUIZZES = {
    {
     "q": "Zergatik da garrantzitsua Anaximandroren apeirona?",
     "o": [
-     "Printzipioa elementu zehatz batekin identifikatu behar ez dela erakusten duelako.",
-     "Ura printzipio bakarra dela frogatzen duelako.",
+     "Printzipioak elementu zehatz bat izan behar ez duela erakusten duelako.",
+     "Gauza guztiak sortzen dituen printzipioa ura dela frogatzen duelako.",
      "Bilakaera ukatzen duelako.",
      "Zenbakia guztiaren oinarria dela ezartzen duelako."
     ],
@@ -2999,7 +2999,7 @@ const QUIZZES = {
    {
     "q": "Zer da funtsezkoa pitagorikoentzat?",
     "o": [
-     "Errealitatea atomoez eta hutsez osatua dagoela.",
+     "Errealitatea hutsean talka egiten duten atomoen bidez azaltzea, inolako planik gabe.",
      "Mugimendua ezinezkoa dela frogatzea.",
      "Errealitatea zenbakien, proportzioen eta harmoniaren bidez ulertzea.",
      "Guztiaren jatorria ura dela."
@@ -3023,7 +3023,7 @@ const QUIZZES = {
     "o": [
      "Mugimendua ezinezkoa dela.",
      "Errealitatea atomo zatiezinez eta hutsez osatua dagoela.",
-     "Zenbakia substantzia bakarra dela.",
+     "Zenbakia dela gauza guztiak osatzen dituen substantzia.",
      "Ez dagoela elementu iraunkorrik."
     ],
     "a": 1,
@@ -3032,8 +3032,8 @@ const QUIZZES = {
    {
     "q": "Zer zentzutan erabiltzen dute presokratikoek physis terminoa?",
     "o": [
-     "Unibertsoko izaki guztien osotasun gisa, kaos bat ez baizik eta kosmos ordenatu gisa ulertua.",
-     "Giza natura gisa, mota baten esentzia gisa.",
+     "Izaki guztien osotasun gisa, kosmos ordenatu bat eratzen dutela.",
+     "Giza natura gisa, hau da, pertsona izatera garamatzan hori gisa.",
      "Izaki bizidunen multzo gisa soilik.",
      "Gizakiak egindakoa gisa."
     ],
@@ -3045,8 +3045,8 @@ const QUIZZES = {
     "o": [
      "Unibertsoa kanpotik sortzen duen jainkoa.",
      "Poliseko lehen lege idatzia.",
-     "Gauzak nondik datozen eta zerez eginak dauden funtsezko substantzia, eta haien aldaketak azaltzen dituena.",
-     "Munduaren jatorriari buruzko lehen kontakizun mitikoa."
+     "Gauzak nondik datozen eta zerez eginak dauden, funtsezko substantzia hori.",
+     "Munduaren eta jainkoen jatorria kontatu zuen lehen kontakizun mitikoa."
     ],
     "a": 2,
     "fb": "Arkhea, aldi berean, jatorria, substratu iraunkorra eta eraldaketen kausa da."
@@ -3055,12 +3055,12 @@ const QUIZZES = {
     "q": "Anaximenesentzat, nola sortzen da lurra airetik?",
     "o": [
      "Bakantzeaz: airea sakabanatu egiten da lur bihurtu arte.",
-     "Errekuntzaz.",
-     "Airea urarekin nahastuz.",
-     "Kondentsazio gorenaz: aire konprimatua ur bihurtzen da eta, gradu gorenean, lur."
+     "Errekuntzaz: aireak su hartzen du eta errautsak uzten ditu, lurra alegia.",
+     "Nahasketaz: airea urarekin elkartzen da eta lurra osatzen dute elkarrekin.",
+     "Kondentsazioz: aire konprimatua ur bihurtzen da, eta gero lur."
     ],
     "a": 3,
-    "fb": "Bakantzeak sua ematen du; kondentsazioak, ura eta, gradu gorenean, lurra. Airea da funtsezko elementua eraldaketa orotan."
+    "fb": "Bakantzean, airea su bihurtzen da. Kondentsatzean, haize, hodei, ur, lur eta, gradu gorenean, harri bihurtzen da."
    },
    {
     "q": "Zein da hauetako Izatearen ezaugarri bat Parmenidesen arabera?",
@@ -3076,9 +3076,9 @@ const QUIZZES = {
    {
     "q": "Nola saiatzen dira pluralistak Heraklito eta Parmenides bateratzen?",
     "o": [
-     "Hainbat printzipio betiereko eta aldaezin (Parmenides) onartzen dituzte, zeinen nahasketak eta banaketak aldaketa azaltzen baitute (Heraklito).",
+     "Hainbat printzipio betiereko onartzen dituzte; haien nahasketak eta banaketak azaltzen du aldaketa.",
      "Aldaketa ukatzen dute eta dena ilusioa dela diote.",
-     "Dena kontrakoen borrokan dagoen sua dela baieztatzen dute.",
+     "Dena sua dela diote: etengabe aldatzen da, baina beti neurri beraren arabera.",
      "Kosmosa zenbakia eta proportzioa dela diote."
     ],
     "a": 0,
@@ -3095,7 +3095,7 @@ const QUIZZES = {
     "q": "Zerk bereizten du errealitatearen azalpen mitikoa logosaren aldean?",
     "o": [
      "Munduaren ordena azaltzen duten lege natural beharrezkoak bilatzen ditu.",
-     "Naturaren indarrak pertsonifikatzen ditu: fenomenoak jainkoen nahimen apetatsuaren mende daude.",
+     "Natura pertsonifikatzen du: dena jainkoen apetaren mende dago.",
      "Justifikazio arrazionala, koherentzia eta, ahal denean, froga eskatzen ditu.",
      "Miletoko lehen filosofoen hausnarketa kritikotik sortzen da."
     ],
@@ -3105,7 +3105,7 @@ const QUIZZES = {
    {
     "q": "Mitotik logosera igarotzean, zein ideiak ordezkatzen du jainkoen arbitrariotasuna?",
     "o": [
-     "Beharrizanaren ideia: gauzak gertatu behar dutenean eta gertatu behar duten bezala gertatzen dira, lege naturalen arabera.",
+     "Beharrizanaren ideia: gauzak gertatu behar duten bezala gertatzen dira.",
      "Patuaren ideia: dena aldez aurretik erabakita dago orakuluak.",
      "Zoriaren ideia: ezerk ez du azalpenik.",
      "Errebelazioaren ideia: egia poetek transmititzen dute."
@@ -3117,7 +3117,7 @@ const QUIZZES = {
     "q": "Tales Miletokoa (K.a. VI. mendea) Mendebaldeko lehen filosofotzat jotzen da, zeren eta…",
     "o": [
      "logikari buruzko lehen tratatua idatzi zuelako.",
-     "gauza guztien arkhea edo printzipioa bilatu zuelako eta erantzun ez-mitologiko bat eman zuelako: ura.",
+     "arkhea bilatu zuelako eta erantzun ez-mitologiko bat eman zuelako: ura.",
      "Atenasen demokrazia sortu zuelako.",
      "arkhea airea dela defendatu zuelako, kondentsatu eta bakandu egiten dena."
     ],
@@ -3129,8 +3129,8 @@ const QUIZZES = {
     "o": [
      "«Hezea», jangarri den guztia heze delako.",
      "«Zenbakia», nota musikalek proportzioei jarraitzen dietelako.",
-     "«Zehaztugabea edo mugagabea», guztiaren jatorriak gauzengandik desberdina izan behar duelako, gauzak mugatuak eta zehatzak baitira.",
-     "«Sua», aldaketa gobernatzen duen lege ezkutua delako."
+     "«Zehaztugabea», jatorriak gauza mugatuengandik desberdina izan behar duelako.",
+     "«Sua», aldaketa guztiak gobernatzen dituen ezkutuko legea delako."
     ],
     "a": 2,
     "fb": "Apeiron = zehaztugabea: jatorriak gauzengandik desberdina izan behar du, gauzak mugatuak baitira."
@@ -3139,7 +3139,7 @@ const QUIZZES = {
     "q": "Anaximenesen arabera, nola sortzen dira gainerako gauzak airetik?",
     "o": [
      "Maitasunak eta Gorrotoak mugitutako lau erroren nahasketaz eta banaketaz.",
-     "Kondentsazioz (aire konprimatua ur eta lur bihurtzen da) eta bakantzez (aire sakabanatua su bihurtzen da).",
+     "Kondentsazioz (ura eta lurra) eta bakantzez (sua).",
      "Atomoen talkaz hutsean.",
      "Nousak abian jarritako zurrunbilo batez."
     ],
@@ -3150,7 +3150,7 @@ const QUIZZES = {
     "q": "Pitagorikoen zein bi ideiak eragingo diote geroago Platoni?",
     "o": [
      "Ura arkhe gisa eta Lurra urez inguratua.",
-     "Matematikaren garrantzia (egia matematikoa) eta dualismo antropologikoa: gorputza arima hilezkorraren gartzela da, eta arima transmigratu egiten da.",
+     "Egia matematikoa, eta gorputza arima hilezkor baten gartzela gisa.",
      "Balioen erlatibismoa eta erretorikaren irakaskuntza.",
      "Atomismoa eta mekanizismoa."
     ],
@@ -3161,7 +3161,7 @@ const QUIZZES = {
     "q": "Heraklitoren arabera, errealitatea…",
     "o": [
      "izate bakar, betiereko eta aldaezin bat da; aldaketa ilusio bat da.",
-     "aldaketa iraunkorraren mende dago («dena isurtzen da»), gauzak borrokan dauden kontrakoez osatuta daudelako.",
+     "etengabe aldatzen da («dena isurtzen da»), kontrakoen borrokagatik.",
      "hutsean mugitzen eta talka egiten duten atomoetara mugatzen da.",
      "inolako legerik gabeko kaosa da."
     ],
@@ -3182,10 +3182,10 @@ const QUIZZES = {
    {
     "q": "«Izatea bada, ez-izatea ez da.» Printzipio horretatik abiatuta, Parmenidesek ondorioztatzen du…",
     "o": [
-     "aldaketa eta mugimendua zentzumenen ilusio bat direla, eta arrazoiak (egiaren bideak) soilik ezagutzen duela izatea: betierekoa, aldaezina, bakarra.",
-     "dena isurtzen dela eta ezer ez dela irauten.",
-     "pertsonak beste egia daudela.",
-     "izatea infinitu haziz osatua dagoela."
+     "aldaketa ilusio bat dela, eta arrazoiak bakarrik ezagutzen duela izatea, bakarra eta betierekoa.",
+     "dena isurtzen dela eta ezerk ez duela irauten: izatea etengabeko aldaketa baino ez da.",
+     "pertsona bakoitzak bere egia duela, izatea bakoitzari iruditzen zaion bezalakoa baita.",
+     "izatea elkarrekin nahasten eta elkarrengandik banatzen diren infinitu hazik osatzen dutela."
     ],
     "a": 0,
     "fb": "Izatea soilik da; aldaketa itxura da eta arrazoiak soilik ezagutzen du izatea."
@@ -3193,8 +3193,8 @@ const QUIZZES = {
    {
     "q": "Zer dute komunean pluralistek (Enpedokles, Anaxagoras eta Demokrito)?",
     "o": [
-     "Arkhe bakar bat defendatzen dute, miletoarrek bezala.",
-     "Parmenidesengandik onartzen dute printzipioak betierekoak eta aldaezinak direla, baina anitzak direla baieztatzen dute; aldaketa haien nahasketaz eta banaketaz azaltzen da.",
+     "Arkhe bakar bat defendatzen dute, miletoarrek bezala, gauza guztiak bihurtzen dena.",
+     "Printzipio betierekoak onartzen dituzte, baina anitzak: haien nahasketak azaltzen du aldaketa.",
      "Aldaketaren existentzia ukatzen dute.",
      "Naturak helburu adimentsu bat duela uste dute."
     ],
@@ -3227,7 +3227,7 @@ const QUIZZES = {
     "q": "Demokritorentzat, arkhea atomoak dira. Zein baieztapenek deskribatzen du zuzen haren azalpena?",
     "o": [
      "Atomoak bizirik daude eta helburu baterantz jotzen dute.",
-     "Atomoak hutsean mugitzen dira eta planik eta helbururik gabe talka egiten dute; dena materia eta mugimendua da, inolako antolaketa adimentsurik gabe (mekanizismoa).",
+     "Atomoak hutsean mugitzen dira, eta planik eta helbururik gabe egiten dute talka.",
      "Atomoak kualitatiboki desberdinak dira eta gauza bakoitzak denaren haziak ditu.",
      "Nous batek atomoak antolatzen ditu plan baten arabera."
     ],
@@ -3237,7 +3237,7 @@ const QUIZZES = {
    {
     "q": "Presokratikoentzat, physisa hau da…",
     "o": [
-     "unibertsoko izaki guztien osotasuna, oso ordenatu gisa ulertua (kosmos bat, ez kaos bat), lege beharrezkoen mende.",
+     "izakien osotasun ordenatua, lege beharrezkoen mende dagoena.",
      "hiri bakoitzak bere buruari ematen dion gizarte-legea.",
      "giza natura soilik, hau da, gizakiaren esentzia.",
      "gizakiak ekoitzitako gauzen multzoa."
@@ -3260,7 +3260,7 @@ const QUIZZES = {
     "q": "Zer diote sofistek legeen eta balio moralen jatorriari buruz?",
     "o": [
      "Jainkoek sortuak dira eta horregatik unibertsalak eta aldaezinak dira.",
-     "Konbentzioak dira: gizakien arteko akordio baten emaitza, eta, beraz, erlatiboak eta aldagarriak.",
+     "Giza konbentzioak dira eta, beraz, erlatiboak eta aldagarriak.",
      "Nahitaez unibertsoaren naturatik eratortzen dira.",
      "Lege bidezkoak filosofoek ezartzen dituztenak dira."
     ],
@@ -3270,8 +3270,8 @@ const QUIZZES = {
    {
     "q": "Gertaera hauetako zein erabiltzen dute sofistek nomosa (kultura) giza sorkuntza dela baieztatzeko arrazoi gisa?",
     "o": [
-     "Delfoseko orakuluaren errebelazioa.",
-     "Atenasek beste herri batzuekin izandako harremana (erlatibismo kulturala), Atenasko legeriaren aldaketak eta mekanizismo atomista, naturako helburu oro ukatzen duena.",
+     "Delfosko orakuluaren errebelazioa, hiri bakoitzaren legeak eman zituena.",
+     "Beste herri batzuekiko harremana eta Atenasko legeen aldaketak.",
      "Sokratesen heriotza-zigorra.",
      "Gerra Medikoetako garaipena."
     ],
@@ -3281,9 +3281,9 @@ const QUIZZES = {
    {
     "q": "«Gizakia da gauza guztien neurria.» Nork baieztatu zuen eta zer adierazten du esaldiak?",
     "o": [
-     "Sokrates; intelektualismo morala adierazten du.",
+     "Sokrates; intelektualismoa adierazten du: ongia ezagutzen duenak ongia egiten du.",
      "Gorgias; ezer ez dela existitzen adierazten du.",
-     "Protagoras; erlatibismoa adierazten du: ez dago egia, ongi edo justizia bakar bat, gizakiaren (indibiduala edo kolektiboa) mende baizik.",
+     "Protagoras; erlatibismoa adierazten du: egia gizakiaren mende dago.",
      "Parmenides; izatea soilik dela adierazten du."
     ],
     "a": 2,
@@ -3315,7 +3315,7 @@ const QUIZZES = {
     "q": "Gorgiasentzat, zer da hizkuntza?",
     "o": [
      "Gauzak zer diren adierazteko tresna leial bat.",
-     "Limurtze- eta manipulazio-tresna bat: errealitatea ezin duenez adierazi, besteak iradokitzeko eta haiei nagusitzeko balio du; hortik erretorikaren garrantzia.",
+     "Limurtzeko tresna bat: ezin du errealitatea adierazi.",
      "Definizio unibertsalak aurkitzeko bidea.",
      "Poetek transmititutako jainkoen dohain bat."
     ],
@@ -3326,8 +3326,8 @@ const QUIZZES = {
     "q": "Ironia sokratikoa (metodoaren zati suntsitzailea) honetan datza:…",
     "o": [
      "sofistez batzarrean iseka egitea.",
-     "solaskidea bere ezjakintasuna aurkitzera daramaten galderak egitea: haren erantzunak errefusatzen dira irtenbiderik gabeko kale-itsu batera iritsi arte (aporia).",
-     "dizipuluei doktrina bat zuzenean transmititzea.",
+     "galderak egitea, besteak bere ezjakintasuna aurkitu arte.",
+     "ikasleei jada amaitutako doktrina bat transmititzea, galderarik gabe.",
      "erretorika irakasteagatik kobratzea."
     ],
     "a": 1,
@@ -3336,10 +3336,10 @@ const QUIZZES = {
    {
     "q": "Maieutika (metodo sokratikoaren zati eraikitzailea) honetan datza:…",
     "o": [
-     "galderen bidez laguntzea, solaskideak bere baitan daraman egia «erditu» dezan eta definizio unibertsal batera irits dadin.",
+     "norberak barruan daraman egia galderen bidez «erditzen» laguntzea.",
      "Sokratesen ikuspuntua ezartzea.",
      "bidegabea bidezko itxuraz jartzen irakastea.",
-     "pertsona bakoitzak bere egia duela frogatzea."
+     "pertsona bakoitzak bere egia duela adibideen bidez frogatzea."
     ],
     "a": 0,
     "fb": "Maieutikak egia «erditzen» eta definizio unibertsal batera iristen laguntzen du."
@@ -3348,7 +3348,7 @@ const QUIZZES = {
     "q": "Sokratesi buruzko baieztapen hauetako zein da zuzena?",
     "o": [
      "Sofisten erlatibismoa onartzen du: bakoitzak bere egia du.",
-     "Erlatibismoa baztertzen du: elkarrizketaren bidez definitu beharreko egia eta balio unibertsalak (justizia, ongia, bertutea) existitzen dira; ongia ezagutzeak ongi jokatzera darama (intelektualismo morala).",
+     "Balio unibertsalak daude, eta ongia ezagutzen duenak ongi jokatzen du.",
      "Bere irakaspenengatik kobratzen zuen, sofistek bezala.",
      "Erretorika irakasten zuen auzitegietan arrakasta izateko."
     ],
@@ -3359,7 +3359,7 @@ const QUIZZES = {
     "q": "Aspasia Miletokoa…",
     "o": [
      "Atenasko hiritarra izan zen, batzarrean botoa emateko eskubidearekin.",
-     "erretorika-maistra eta logografoa (hitzaldiak idazten zituen) izan zen, sofistatzat ere hartua; gizonei eta emakumeei irakasten zien, eta Sokratesek «nire maistra» deitzen dio Platonen Menexeno-n.",
+     "erretorika-maistra izan zen, eta hitzaldiak idazten zituen.",
      "Sokratesen emaztea izan zen.",
      "Alexandriako filosofo neoplatonikoa izan zen."
     ],
@@ -3494,7 +3494,7 @@ const QUIZZES = {
     "q": "Zer esan nahi du Agustinen barrentasunak?",
     "o": [
      "Filosofia politikara mugatzea.",
-     "Zentzumenen datuak bakarrik onartzea.",
+     "Zentzumenen datuak bakarrik onartzea, inoiz engainatzen ez dutelako.",
      "Egia bilatzeko subjektuaren barne-esperientziara jotzea.",
      "Jainkoaren existentzia ukatzea."
     ],
@@ -3540,7 +3540,7 @@ const QUIZZES = {
      "Denboraren arazoa erabat baztertzen duelako.",
      "Denbora ilusio hutsa dela frogatzen duelako.",
      "Denbora soilik mugimendu astronomikoa dela esaten duelako.",
-     "Denboraren esperientzia oroimen, arreta eta itxaropenaren bidez aztertzen duelako."
+     "Oroimenetik, arretatik eta itxaropenetik azaltzen duelako."
     ],
     "a": 3,
     "fb": "Agustinek denbora subjektuaren barne-bizitzan kokatzen du: han memoriak iragana atxikitzen du, arretak orainari eusten dio eta itxaropenak etorkizuna irekitzen du."
@@ -3549,45 +3549,45 @@ const QUIZZES = {
     "q": "Zer alde dago sorkuntzaren eta emanazioaren artean?",
     "o": [
      "Sorkuntza librea da eta ezerezetik; emanazioa beharrezko gainezkatzea da.",
-     "Gauza bera dira, zehatz-mehatz.",
-     "Emanazioa librea eta borondatezkoa da.",
-     "Sorkuntza beharrezkoa eta inkontzientea da."
+     "Batere ez: biek azaltzen dute Jainkoak nola ordenatzen duen lehendik zegoen materia.",
+     "Sorkuntza ariman gertatzen da; emanazioa, gorputzen munduan.",
+     "Sorkuntza beharrezkoa eta inkontzientea da; emanazioa, librea eta nahitakoa."
     ],
     "a": 0,
     "fb": "Agustinek Jainko pertsonal baten sorkuntza librea Plotinoren emanazio beharrezkoari kontrajartzen dio."
    },
    {
-    "q": "Zer zeregin du denborak Agustinengan?",
+    "q": "Eszeptiko batek dio ezer ez dela segurua, ezta existitzen garela ere. Zer erantzungo lioke Agustinek?",
     "o": [
-     "Denbora arimaren neurria da: oroimena, arreta eta itxaropena.",
-     "Denbora erabat objektiboa da eta astroen bidez neurgarria.",
-     "Denbora ez da existitzen.",
-     "Denbora unibertsoaren mugimendu zirkularra baino ez da."
+     "Arrazoi duela, eta horregatik fedea bakarrik geratzen zaigula.",
+     "Engainatzen bada, existitzen dela: existitzen ez dena ezin da oker egon.",
+     "Zentzumenez fidatzeko, haiek ez baitira inoiz oker egoten.",
+     "Matematika ikasteko, haietan bakarrik baitaude egiak."
     ],
-    "a": 0,
-    "fb": "Agustinek denbora ariman kokatzen du: oroimenak iragana atxikitzen du, arretak oraina eusten du eta itxaropenak etorkizuna irekitzen du."
+    "a": 1,
+    "fb": "«Engainatzen banaiz, existitzen naiz»: denean oker dagoenak ere ziur jakin dezake existitzen dela. Mende batzuk geroago, Descartesek antzeko bidea egingo du cogitoarekin."
    },
    {
-    "q": "Zer jarrera hartzen du Agustinek gaizkiaz?",
+    "q": "Jainkoak badaki dagoeneko bihar zer egingo duzun. Agustinen arabera, askea zara hori egitean?",
     "o": [
-     "Gaizkia ongiaren gabezia edo desordena da, ez Jainkoaren ondoko substantzia bat.",
-     "Gaizkia Jainkoak sortutako substantzia bat da.",
-     "Gaizkia materia bera da.",
-     "Gaizkia erabat fisikoa da."
+     "Ez: Jainkoak jada badaki, dena aldez aurretik erabakita dago.",
+     "Ez, giza borondateak gaizkia egiteko bakarrik balio duelako.",
+     "Bai, Jainkoak ezin duelako ezer jakin oraindik gertatu ez denaz.",
+     "Bai: norbaitek zer egingo duzun jakiteak ez zaitu egitera behartzen."
     ],
-    "a": 0,
-    "fb": "Manikeismoaren aurrean, Agustinek ukatzen du gaizkia substantzia bat denik: ongiaren gabezia edo ustelkeria da."
+    "a": 3,
+    "fb": "Agustinek oroimenarekin alderatzen du: atzo egin zenuena gogoratzeak ez zintuen hura egitera behartu; bihar egingo duzuna jakiteak ere ez zaitu behartzen."
    },
    {
-    "q": "Zergatik kokatzen du Agustinek egia barnean?",
+    "q": "Agustinen arabera, zerk bereizten du Jainkoaren hiria lurreko hiritik?",
     "o": [
-     "Barnera itzuliz arimak berari argitzen dion egia aldaezina aurkitzen duelako.",
-     "Egia zentzumenetan dagoelako.",
-     "Egia kanpokoa eta aldakorra delako.",
-     "Ez delako inolako egiarik existitzen."
+     "Maite denak: batean, Jainkoa; bestean, norbera.",
+     "Lekuak: bata Jerusalemen dago eta bestea, Erroman.",
+     "Denborak: bata iraganekoa da eta bestea, etorkizunekoa.",
+     "Aberastasunak: bata pobreena da eta bestea, aberatsena."
     ],
     "a": 0,
-    "fb": "«Ez irten kanpora, itzuli zeure baitara; gizakiaren barnean bizi da egia.»"
+    "fb": "«Bi maitasunek bi hiri sortu zituzten»: ez dira mapako bi leku, maite denaren araberako bi bizimodu baizik."
    }
   ]
  },
@@ -3622,7 +3622,7 @@ const QUIZZES = {
     "q": "Nola lortzen du Hildegardek autoritate intelektuala?",
     "o": [
      "Metodo geometriko baten bidez.",
-     "Unibertsitateko katedra ofizial baten bidez soilik.",
+     "Parisko unibertsitateko katedra ofizial baten bidez bakarrik.",
      "Ikuspen profetikoen eta hizkuntza sinbolikoaren bidez.",
      "Esperimentu mekanikoen bidez bakarrik."
     ],
@@ -3652,26 +3652,26 @@ const QUIZZES = {
     "fb": "Hildegardak garrantzia du erakusten duelako Erdi Aroko jakintza ez dela forma eskolastiko eta unibertsitariora mugatzen, gehienbat maskulinoa zen horretara."
    },
    {
-    "q": "Zer esan nahi du viriditasek?",
+    "q": "Zer esan nahi du Hildegardak gizakiari «mikrokosmos» deitzean?",
     "o": [
-     "Natura, osasuna eta Jainkoaren indarra lotzen dituen berdetasuna eta indar bizia.",
-     "Substantzia pentsatzaile hutsa.",
-     "Gizarte-kontratuaren sinadura.",
-     "Judizioaren etetea."
+     "Hain txikia dela, ezen ez duen ezertarako axola unibertsoan.",
+     "Beste makina bat dela, lege matematikoek mugitua.",
+     "Mundu txiki bat dela, unibertsoaren ordenaren isla.",
+     "Naturatik kanpo dagoela eta hura menderatu behar duela."
     ],
-    "a": 0,
-    "fb": "Viriditasek bizitzaren emankortasuna eta indarra adierazten ditu, Hildegardaren mundu integralaren gakoa."
+    "a": 2,
+    "fb": "Gizakia «mundu txiki» bat da, makrokosmosa islatzen duena, hau da, Jainkoak sortutako unibertso ordenatua: horregatik ez dago naturatik kanpo."
    },
    {
-    "q": "Zergatik ez da Hildegarda eredu eskolastikoan sartzen?",
+    "q": "Nola ulertzen du Hildegardak bekatua, arau bat hausteaz gain?",
     "o": [
-     "Autoritatea bide mistiko eta sinbolikotik lortu zuen, ez unibertsitateko katedra batetik.",
-     "Unibertsitateko katedra zuen emakume bakarra zen.",
-     "Jakintza erlijioso oro baztertu zuen.",
-     "Politikari soilik ekin zion."
+     "Logikaren bidez zuzentzen den kalkulu-akats gisa.",
+     "Harmonia galtze gisa, osasunari ere eragiten diona.",
+     "Elizak jendea beldurtzeko asmatutako zerbait gisa.",
+     "Arimari bakarrik dagokion eta gorputzari inoiz ez dagokion zerbait gisa."
     ],
-    "a": 0,
-    "fb": "XII. mendeko emakume gisa, Hildegardak autoritatea ikuspen profetikoen eta sinbolismoaren bidez lortu zuen, eredu akademikotik kanpo."
+    "a": 1,
+    "fb": "Harentzat, desordena moralak kosmosaren harmonia hausten du; horregatik agertzen dira elkarrekin osasuna, etika eta espiritualtasuna."
    },
    {
     "q": "Zein alor landu zituen Hildegardak?",
@@ -3685,15 +3685,15 @@ const QUIZZES = {
     "fb": "Hildegardak fedea, zientzia eta artea batu zituen: medikuntzaz eta natura-zientziez idatzi zuen eta musika konposatu zuen."
    },
    {
-    "q": "Zer erakusten du Hildegardaren irudiak Erdi Aroko jakintzari buruz?",
+    "q": "Zertan bereizten da Hildegardaren pentsamoldea eskolastikaren pentsamoldetik?",
     "o": [
-     "Erdi Aroko jakintzak forma eskolastiko maskulino unibertsitarioa gainditu zuela.",
-     "Emakumeek Erdi Aroko jakintzan parte hartu ez zutela.",
-     "Erdi Aroko filosofia guztia eskolastika unibertsitarioa izan zela.",
-     "Erdi Aroko jakintza gizonen kontua soilik izan zela."
+     "Hildegardak formulekin arrazoitzen du; eskolastikak, esperimentuekin.",
+     "Hildegardak fedea baztertzen du; eskolastika hartan bakarrik oinarritzen da.",
+     "Hildegardak Bibliaren aurka idazten du; eskolastikak iruzkindu egiten du.",
+     "Hildegardak irudiekin pentsatzen du; eskolastikak, argudio eta objekzioekin."
     ],
-    "a": 0,
-    "fb": "Hildegardaren kasuak frogatzen du bazirela jakintza ez-eskolastikoak eta emakumeek landu zituztela."
+    "a": 3,
+    "fb": "Hildegardak irudiak, koloreak, argia eta musika erabiltzen ditu. Ez doa arrazoiaren aurka: arrazoitzeko beste modu bat da, sinbolikoa. Eskolastikak galdera, argudio eta objekzioekin egiten du aurrera."
    }
   ]
  },
@@ -3741,7 +3741,7 @@ const QUIZZES = {
      "Zientzia esperimentalaren oinarriak jarriz.",
      "Nominalismoa ezarriz eta unibertsalak ukatuz.",
      "Esentzia/existentzia bereizketa eta Aristotelesen irakasgaiak transmitituz.",
-     "Platon eta Aristotelesen arteko eztabaida baztertuz."
+     "Platonek eta Aristotelesek izateari buruz esandako guztia baztertuz."
     ],
     "a": 2,
     "fb": "Latinera itzulita, Avizenak eskolastikari transmititu zizkion esentzia/existentzia bereizketa eta ondare aristotelikoa, Tomasek serio hartu behar izan zituenak."
@@ -3758,26 +3758,26 @@ const QUIZZES = {
     "fb": "Avizenak mundu islamiarrean garatu zuen bere filosofia, arrazoiaren eta fedearen arteko zubiak eraikiz, Europak Aristoteles berreskuratu baino lehen."
    },
    {
-    "q": "Zein da Avizenaren bereizketa metafisiko ospetsuena?",
+    "q": "Zer gertatzen zaio izaki kontingente bati, Avizenaren arabera?",
     "o": [
-     "Esentziaren eta existentziaren arteko bereizketa.",
-     "Materiaren eta formaren arteko bereizketa aristotelikoa.",
-     "Sentsazioaren eta intuizioaren artekoa.",
-     "Gorputzaren eta arimaren artekoa."
+     "Ez dela existitzen: adimenaren ideia bat baino ez da.",
+     "Existitzen dela, baina ez du bere baitan existitzeko arrazoia.",
+     "Beti existitzen dela eta ezin diola existitzeari utzi.",
+     "Jainkoaren gauza bera dela, beste alde batetik ikusita."
     ],
-    "a": 0,
-    "fb": "Avizenak esentzia (zer den zerbait) existentziatik (benetan badela) bereizten du."
+    "a": 1,
+    "fb": "Izaki kontingente bat izan daiteke edo ez izan: beste zerbaiten mende dago. Hortik igarotzen da Avizena izaki beharrezkora, bere kabuz existitzen denera."
    },
    {
-    "q": "Zein testuingurutan garatu zen Avizenaren pentsamendua?",
+    "q": "Zertan dute antza Avizenaren gizon hegalariak eta Descartesen cogitoak?",
     "o": [
-     "Mundu islamikoan, Europak Aristoteles berreskuratu baino lehen.",
-     "Parisko unibertsitatean.",
-     "Grezia klasikoan.",
-     "Erromatar Inperioan."
+     "Biek frogatzen dutela kanpoko mundua existitzen dela.",
+     "Biek frogatzen dutela gorputzak arima mugitzen duela.",
+     "Biek erakusten dutela existitzen naizela, gorputza kontuan hartu gabe.",
+     "Biak zentzumenen esperientziatik abiatzen direla."
     ],
-    "a": 0,
-    "fb": "Avizenak mundu islamikoan lan egin zuen, arrazoiaren eta fedearen artean zubiak eraikiz, Aristotelesen harrera latinoaren aurretik."
+    "a": 2,
+    "fb": "Airean esekita eta zentzumenak erabili gabe, gizaki horrek jakingo luke oraindik existitzen dela. Mende batzuk geroago, cogitoak ideia hori gogorarazten du."
    }
   ]
  },
@@ -3790,7 +3790,7 @@ const QUIZZES = {
     "q": "Zer defendatzen du nominalismoak unibertsalen inguruan?",
     "o": [
      "Unibertsalak gauzetatik kanpo existitzen direla, Platonen moduan.",
-     "Unibertsalak izen edo kontzeptu orokorrak direla, ez errealitate independenteak.",
+     "Unibertsalak izenak edo kontzeptuak direla, ez aparteko errealitateak.",
      "Unibertsalak gorputzetan barruan dauden forma errealak direla.",
      "Unibertsalak Jainkoaren ideietan soilik daudela."
     ],
@@ -3811,7 +3811,7 @@ const QUIZZES = {
    {
     "q": "Nola aldatzen ditu Ockhamek fedea eta arrazoiaren arteko harremanak?",
     "o": [
-     "Gehiago bereiziz: arrazoia ez da nahikoa teologiaren egia guztiak frogatzeko.",
+     "Gehiago bereiziz: arrazoiak ez du frogatzen fedearen egia osoa.",
      "Biak guztiz bateratuz, Tomasen sintesiaren bidetik.",
      "Arrazoia soilik erabili behar dela esanez, fedea alboratuz.",
      "Fedea zientziaren bidez frogatu daitekeela erakutsiz."
@@ -3834,7 +3834,7 @@ const QUIZZES = {
     "q": "Zertan da Ockham \"modernitaterako atea\"?",
     "o": [
      "Zientzia esperimentala zuzenean sortu zuelako.",
-     "Banakoen garrantzia, azalpen-ekonomia eta arrazoiaren mugak azpimarratzen dituelako.",
+     "Indibidualaren balioa eta arrazoiaren mugak azpimarratzen dituelako.",
      "Kapitalismo modernoaren oinarri ekonomikoak formulatu zituelako.",
      "Arrazionalismoaren metodo geometrikoa sortu zuelako."
     ],
@@ -3852,7 +3852,7 @@ const QUIZZES = {
     "q": "Zein da Tomasen proiektu nagusia?",
     "o": [
      "Gizarte-kontratu modernoa formulatzea.",
-     "Esperientzia oro ukatzea eta fideismoa ezartzea.",
+     "Esperientziaren balioa ukatzea eta fedeak bakarrik balio duela defendatzea.",
      "Aristotelesen filosofia eta kristautasuna sintesi batean ulertzea.",
      "Kausalitatea ohitura hutsera murriztea."
     ],
@@ -3874,7 +3874,7 @@ const QUIZZES = {
     "q": "Zertatik abiatzen dira Tomasen bost bideak?",
     "o": [
      "Jainkoaren kontzeptu edo definizio hutsetik soilik, esperientziarik gabe.",
-     "Munduko mugimendu, kausa, kontingentzia, perfekzio eta helburutasunetik.",
+     "Mugimendutik, kausetatik, ordenatik eta munduaren beste ezaugarri batzuetatik.",
      "Herritarren arteko gizarte-kontratuaren ideia hipotetikotik abiatuta.",
      "Norberaren barneko inpresio eta sentimendu psikologiko hutsetatik abiatuta."
     ],
@@ -3913,10 +3913,10 @@ const QUIZZES = {
    {
     "q": "Errenazimentuaren berritasuna zein da?",
     "o": [
-     "Tradizioa berdin errepikatzea.",
+     "Erdi Aroko tradizioa aldaketarik gabe eta arreta handiagoz errepikatzea.",
      "Gizakia, natura eta klasikoak modu aktiboan berrirakurtzea.",
-     "Politika alde batera uztea.",
-     "Metodo zientifikoari uko egitea."
+     "Filosofia artetik eta hirietako bizitzatik urruntzea.",
+     "Egile paganoei uko egitea eta Biblia bakarrik irakurtzea."
     ],
     "a": 1,
     "fb": "Errenazimentuak klasikoen, gizakiaren eta naturaren berrirakurketa aktibo bat dakar (ad fontes), ez tradizioaren errepikapen hutsa."
@@ -3925,7 +3925,7 @@ const QUIZZES = {
     "q": "Protestantismoak zer eragin filosofiko-politiko izan dezake?",
     "o": [
      "Metodo esperimentala debekatzen du.",
-     "Autoritate bakarra indartzen du.",
+     "Aita santuak kontzientzien gainean duen agintaritza bakarra indartzen du.",
      "Autoritatea, kontzientzia eta interpretazioa berriz planteatzen ditu.",
      "Humanismoa desagerrarazten du."
     ],
@@ -3936,7 +3936,7 @@ const QUIZZES = {
     "q": "Iraultza zientifikoak zer aldatzen du?",
     "o": [
      "Zientzia Erdi Aroko ereduetara itzultzen du.",
-     "Naturaren behaketa baztertzen du.",
+     "Behaketa baztertzen du eta antzinako egileen liburuetara itzultzen da.",
      "Autoritatea egia bakar bihurtzen du.",
      "Natura matematikaz eta esperimentuaz ikertzea sendotzen du."
     ],
@@ -3947,7 +3947,7 @@ const QUIZZES = {
     "q": "Zer azpimarratzen du humanismo historikoak?",
     "o": [
      "Klasikoak beren benetako testuinguruan ulertu behar direla.",
-     "Tradizioak automatikoki egia bermatzen duela.",
+     "Tradizioak berez eta automatikoki egia bermatzen duela.",
      "Matematika fede erlijiosoaren ordezkoa dela.",
      "Politika dela giltza bakarra."
     ],
@@ -3981,7 +3981,7 @@ const QUIZZES = {
     "o": [
      "Ezagutzaren eta ideien hedapena irauli zuen.",
      "Erlijioari soilik eragin zion.",
-     "Hedapen kulturala geldiarazi zuen.",
+     "Kulturaren hedapena erabat geldiarazi zuen.",
      "Ez zuen eraginik izan."
     ],
     "a": 0,
@@ -3991,9 +3991,9 @@ const QUIZZES = {
     "q": "Zer berritasun dakar Kopernikoren heliozentrismoak?",
     "o": [
      "Lurra erdigunetik lekualdatzea eta Eguzkia erdigunean kokatzea.",
-     "Lurra erdigunean mantentzea.",
-     "Erdigune oro ezabatzea.",
-     "Geozentrismoa baieztatzea."
+     "Lurra geldirik uztea eta gainerako planeta guztiak biraka jartzea.",
+     "Ilargia erdigunean jartzea eta Eguzkia haren inguruan biraka jartzea.",
+     "Ptolomeok planetei buruz arrazoia zuela frogatzea."
     ],
     "a": 0,
     "fb": "Kopernikok heliozentrismoa proposatzen du, unibertsoaren irudi berriaren gakoa."
@@ -4002,7 +4002,7 @@ const QUIZZES = {
     "q": "Zer defendatzen du mekanizismoak naturaren ikuspegi berri gisa?",
     "o": [
      "Natura lege fisikoek gobernatutako makina gisa ulertzea.",
-     "Helburuak dituen organismo gisa ulertzea.",
+     "Denak helburu bat duen organismo bizidun gisa ulertzea.",
      "Lege naturalak ukatzea.",
      "Zientzia teologiaren mende jartzea."
     ],
@@ -4013,7 +4013,7 @@ const QUIZZES = {
     "q": "Zer dio Comteren positibismoak?",
     "o": [
      "Egiazko ezagutza enpirikoki egiazta daitekeena baino ez da.",
-     "Metafisika zientzia gorena da.",
+     "Metafisika zientzia gorena da eta beste guztiak funtsatzen ditu.",
      "Zientzia teologiaren mende jartzen da.",
      "Jaiotzatiko ideiak nahikoa dira."
     ],
@@ -4075,7 +4075,7 @@ const QUIZZES = {
     "q": "Zertarako erabiltzen du Descartesek Jainkoaren bermea?",
     "o": [
      "Enpirismoa arrazionalismoaren gainetik jartzeko.",
-     "Zalantza metodikoa betiko mantentzeko.",
+     "Zalantza metodikoa irekita mantentzeko, inoiz ziurtasun batera iritsi gabe.",
      "Gorputzak existitzen ez direla frogatzeko.",
      "Ideia argi eta bereizien egia-balioa bermatzeko."
     ],
@@ -4083,59 +4083,59 @@ const QUIZZES = {
     "fb": "Jainko perfektu bat ezin da engainatzaile sistematikoa izan, eta horregatik bermatzen ditu ideia argi eta bereizien fidagarritasuna eta egia."
    },
    {
-    "q": "Zer bilatzen du proiektu kartesiarrak?",
+    "q": "Descartesen arabera, zer motatako ideia da sirena batena?",
     "o": [
-     "Erabat ziur eta segurua den ezagutza.",
-     "Tradizioa zalantzarik gabe onartzea.",
-     "Ziurtasun oro ukatzea.",
-     "Iritziak sistematizatzea soilik."
+     "Jaiotzatikoa: denok dugu jaiotzen garenetik.",
+     "Adventizioa: kanpotik datorkigu zentzumenen bidez.",
+     "Argia eta bereizia: horregatik dakigu existitzen dela.",
+     "Faktizioa: adimenak asmatzen du beste ideia batzuk elkartuz."
     ],
-    "a": 0,
-    "fb": "Descartesek erabateko ziurtasun bat bilatzen du, jakintza berreraikitzeko abiapuntu izango dena."
+    "a": 3,
+    "fb": "Ideia adventizioak (kanpotik datozela dirudite, eguzkiarena adibidez), faktizioak (adimenak asmatuak, sirenarena adibidez) eta jaiotzatikoak (Jainkoarena edo triangeluarena adibidez) daude."
    },
    {
     "q": "Zein etapa igarotzen ditu zalantza metodikoak?",
     "o": [
-     "Zentzumenez, ezagutzaz eta matematikaz zalantza egitea.",
-     "Matematika zalantzarik gabe onartzea.",
-     "Zentzumenez soilik zalantza egitea.",
-     "Ezertaz ez zalantza egitea."
+     "Zentzumenez, esna egoteaz eta matematikaz zalantza egitea.",
+     "Erregeez, legeez eta ohiturez zalantza egitea.",
+     "Zentzumenez bakarrik zalantza egitea, eta matematika osoa segurutzat jotzea.",
+     "Denaz batera zalantza egitea, inolako ordenarik gabe."
     ],
     "a": 0,
-    "fb": "Zalantzak zentzumenak, eguneroko ezagutza eta baita matematika ere zeharkatzen ditu."
+    "fb": "Zalantzak zentzumenak, loaren eta esna egotearen arteko aldea eta matematika ere hartzen ditu."
    },
    {
-    "q": "Zein zeregin du Jainkoaren bermeak Descartesengan?",
+    "q": "Zertarako irudikatzen du Descartesek engainatzen gaituen jeinu gaizto bat?",
     "o": [
-     "Ideia argi eta bereizien fidagarritasuna bermatzen du.",
-     "Zalantzaren oinarria da.",
-     "Arrazoia ukatzen du.",
-     "Federako soilik balio du."
+     "Zalantza muturreraino eramateko eta zerbaitek eusten dion ikusteko.",
+     "Gaizkia eta sufrimendua nondik datozen azaltzeko.",
+     "Zientzia deabruaren lana dela frogatzeko.",
+     "Jainkoa existitzen ez dela edo ona ez dela frogatzeko."
     ],
     "a": 0,
-    "fb": "Iruzurtia ez den Jainko batek argi eta bereizia denaren egia-balioa bermatzen du."
+    "fb": "Esperimentu bat da: oso boteretsua den izaki batek denean engainatuko banindu, geratuko al litzateke ezer segururik? Bai: engainatzen banau, pentsatzen dudalako eta existitzen naizelako da."
    },
    {
     "q": "Nola definitzen ditu Descartesek bi substantziak?",
     "o": [
      "res cogitans (pentsatzailea) eta res extensa (hedadura).",
-     "Materia eta forma.",
-     "Arima eta atomoa.",
-     "Jainkoa eta mundua."
+     "Gauzak eginda dauden materia eta haien forma.",
+     "Arima arrazionala eta hutsean mugitzen diren atomoak.",
+     "Ideien mundua eta gauza sentigarrien mundua."
     ],
     "a": 0,
     "fb": "Dualismo kartesiarrak substantzia pentsatzailea eta hedatua bereizten ditu."
    },
    {
-    "q": "Zein da dualismo kartesiarraren arazoa?",
+    "q": "Arazo bat izugarria iruditzen zaizu eta zati txikietan banatzen duzu. Descartesen zein arau aplikatzen duzu?",
     "o": [
-     "Adimenak eta gorputzak nola elkarreragiten duten azaltzea.",
-     "Substantzia bakarra dagoela frogatzea.",
-     "Enpirismoa frogatzea.",
-     "Pertzepzio sentigarria azaltzea."
+     "Ebidentzia: argia eta bereizia dena bakarrik onartzea.",
+     "Sintesia: erraza denetik konplikatua denera joatea.",
+     "Analisia: zaila dena zati errazetan banatzea.",
+     "Berrikuspena: ezer ahazten ez dela egiaztatzea."
     ],
-    "a": 0,
-    "fb": "Dualismoaren korapiloa res cogitans eta res extensa arteko elkarreragina da."
+    "a": 2,
+    "fb": "Lau arauak ebidentzia, analisia, sintesia eta berrikuspena dira. Zailtasuna zatitan banatzea analisia da; zatiak ordenan berriz elkartzea, sintesia."
    }
   ]
  },
@@ -4147,7 +4147,7 @@ const QUIZZES = {
    {
     "q": "Zer esan nahi du Deus sive Natura formulak?",
     "o": [
-     "Jainkoa mundutik guztiz kanpo dagoela.",
+     "Jainkoak natura sortu zuela eta hartatik kanpo dagoela.",
      "Jainkoa edo Natura substantzia bakarra direla.",
      "Natura ilusio hutsa dela.",
      "Ez dagoela ordena arrazionalik."
@@ -4159,7 +4159,7 @@ const QUIZZES = {
     "q": "Zer kritikatzen du Spinozak Descartesen sisteman?",
     "o": [
      "Matematikaren eredua erabiltzea.",
-     "Zalantza metodikoa inoiz erabiltzea.",
+     "Zalantza metodikoa erabili izana, zentzumenez fidatu beharrean.",
      "Pentsamendua eta hedadura bi substantzia bereizi gisa uztea.",
      "Subjektuaren existentzia baieztatzea."
     ],
@@ -4169,10 +4169,10 @@ const QUIZZES = {
    {
     "q": "Zer da atributua Spinozarengan?",
     "o": [
-     "Metodoaren laugarren araua.",
-     "Izaki guztietatik kanpo dagoen lege politikoa.",
-     "Ohitura psikologiko hutsa.",
-     "Substantzia bakarra ulertzeko modu nagusietako bat."
+     "Ideia argietara daraman metodoaren arau bakoitza.",
+     "Gauza partikular bat, zuhaitz bat edo pertsona zehatz bat bezala.",
+     "Adimenaren ohitura bat, dena errepikatzea espero duena.",
+     "Substantzia ulertzeko funtsezko modu bakoitza, pentsamendua adibidez."
     ],
     "a": 3,
     "fb": "Atributua substantzia bakarra ulertzeko funtsezko modu bakoitza da; Spinozarentzat, pentsamendua eta hedadura."
@@ -4192,7 +4192,7 @@ const QUIZZES = {
     "q": "Nola ulertzen du Spinozak askatasuna?",
     "o": [
      "Beharrezkotasuna ulertzea eta pasio itsuetatik askatzea.",
-     "Kausarik gabe jardutea.",
+     "Kausarik gabe jardutea, norberaren borondatearen apeta hutsez.",
      "Naturaren legeetatik kanpo egotea.",
      "Botere politikoa lortzea."
     ],
@@ -4211,15 +4211,15 @@ const QUIZZES = {
     "fb": "Infinitu atributuetatik, gizakiak pentsamendua eta hedadura ezagutzen ditu."
    },
    {
-    "q": "Zer kritikatzen dio Spinozak Descartesi?",
+    "q": "Zer dira poza eta tristura Spinozarentzat?",
     "o": [
-     "Pentsamendua eta hedadura bi substantzia bereizi gisa uztea.",
-     "Metodo matematikoa erabiltzea.",
-     "Zentzumenez zalantza egitea.",
-     "cogito baieztatzea."
+     "Jainkoak egiten dugunaren arabera bidaltzen dituen bi zigor.",
+     "Jarduteko dugun indarra handitzen edo txikitzen duten afektuak.",
+     "Pertsona jakintsu batek inoiz sentitzen ez dituen akatsak.",
+     "Gertatzen zaigunaren mende ez dauden jaiotzatiko ideiak."
     ],
-    "a": 0,
-    "fb": "Spinozak bi substantzia ukatzen ditu: pentsamendua eta hedadura substantzia bakar baten atributuak dira."
+    "a": 1,
+    "fb": "Afektuek ere kausa naturalak dituzte. Pozak jarduteko ahalmena handitzen digu, eta tristurak txikitu; haien kausak ulertzeak askeago egiten gaitu."
    }
   ]
  },
@@ -4233,7 +4233,7 @@ const QUIZZES = {
     "o": [
      "Adimenak bere kabuz ideiak sortzen dituela, esperientziarik gabe.",
      "Giza adimenak ideia innatuak dituela jaiotzatik.",
-     "Giza adimena jaiotzean orri zuri bat dela, eta ideia guztiak esperientziatik datozela.",
+     "Adimena jaiotzean orri zuri bat dela, ideiarik gabea.",
      "Adimena Jainkoak programatuta dagoela."
     ],
     "a": 2,
@@ -4265,8 +4265,8 @@ const QUIZZES = {
     "q": "Lockeren filosofia politikoaren arabera, gobernuaren boterea...",
     "o": [
      "Indarraren bidez lortzen da eta mugarik ez du.",
-     "Jainkoaren borondatetik dator eta absolutua da.",
-     "Herriaren baimenetik dator eta mugatua da; herriak gobernua kentzeko eskubidea du.",
+     "Jainkoaren borondatetik dator, eta haren aurrean bakarrik erantzuten du.",
+     "Herriaren baimenetik dator, eta herriak baimen hori ken dezake.",
      "Naturaren legeetatik automatikoki sortzen da."
     ],
     "a": 2,
@@ -4284,37 +4284,37 @@ const QUIZZES = {
     "fb": "Lockek gizaki guztiei aitortzen dizkien eskubide naturalak bizitza, askatasuna eta jabetza dira."
    },
    {
-    "q": "Zer da Lockeren tabula rasa?",
+    "q": "Lockeren arabera, limoi baten horia da…",
     "o": [
-     "Adimena, jaiotzean, esperientziaz betetzen den orri zuria da.",
-     "Adimenak jaiotzatiko ideiak ditu.",
-     "Adimenak ideiak bakarrik sortzen ditu.",
-     "Adimena jada idatzitako orri bat da."
+     "lehen mailako kualitate bat: limoian dago, ikusten dugun bezala.",
+     "jaiotzatiko ideia bat: limoia ikusi aurretik genuen.",
+     "bigarren mailako kualitate bat: gure zentzumenetako efektu bat.",
+     "substantzia bat: limoia denaren azpian dena."
     ],
-    "a": 0,
-    "fb": "Lockerentzat ez dago jaiotzatiko ideiarik: ezagutza guztia esperientziatik dator."
+    "a": 2,
+    "fb": "Forma edo tamaina objektuan daude (lehen mailako kualitateak); kolorea, usaina edo zaporea gure zentzumenetako efektuak dira (bigarren mailako kualitateak)."
    },
    {
-    "q": "Zein dira esperientziaren bi iturriak Lockerengan?",
+    "q": "Lockerentzat, zertan bereizten dira ideia sinpleak eta konplexuak?",
     "o": [
-     "Sentsazioa eta gogoeta.",
-     "Arrazoimena eta fedea.",
-     "Intuizioa eta oroimena.",
-     "Aztura eta ohitura."
+     "Sinpleak adimenak jasotzen ditu; konplexuak berak eraikitzen ditu.",
+     "Sinpleak jaiotzatikoak dira; konplexuak zentzumenetatik datoz.",
+     "Sinpleak faltsuak dira; konplexuak, egiazkoak.",
+     "Sinpleak haurrek dituzte; konplexuak, helduek."
     ],
     "a": 0,
-    "fb": "Lockek sentsazioa (kanpokoak) eta gogoeta (barne-eragiketak) bereizten ditu."
+    "fb": "Adimenak ezin du ideia sinplerik asmatu (kolore bat, soinu bat): jaso egiten du. Aldiz, ideia sinpleak konbinatzen ditu konplexuak osatzeko."
    },
    {
-    "q": "Zer-nolako izaera du botere politikoak Lockeren arabera?",
+    "q": "Norbaitek sagarrak biltzen ditu inorena ez den baso batean. Lockerentzat, zergatik bihurtzen dira bereak?",
     "o": [
-     "Mugatua, adostasunetik dator eta errebogagarria da.",
-     "Absolutua eta mugagabea.",
-     "Naturala eta betierekoa da.",
-     "Erregeari soilik dagokio."
+     "Erregeak haiek biltzeko baimena eman diolako.",
+     "Besteek baino behar handiagoa duelako.",
+     "Basora beste inor baino lehenago iritsi delako.",
+     "Bere lana haiekin nahasi duelako."
     ],
-    "a": 0,
-    "fb": "Lockeren boterea mugatua da eta herriaren adostasunetik eratortzen da."
+    "a": 3,
+    "fb": "Lockerentzat, pertsona bakoitza bere lanaren jabe da; naturak guztiei eskaintzen dien zerbaitekin nahastean, bere egiten du."
    }
   ]
  },
@@ -4338,7 +4338,7 @@ const QUIZZES = {
     "q": "Zer kritikatzen du Humek kausalitatearen inguruan?",
     "o": [
      "Kausa eta efektua beti ikus daitezkeela modu zuzenean.",
-     "Ez dugula beharrezko lotura bera hautematen, gertakarien segida baizik.",
+     "Ez dugula beharrezko lotura hautematen, segida bakarrik baizik.",
      "Kausalitatea matematikako egia bat dela.",
      "Ohiturak ez duela ezagutzan inolako rolik."
     ],
@@ -4350,7 +4350,7 @@ const QUIZZES = {
     "o": [
      "Substantzia bakarra dagoela erakustea.",
      "Ideia guztiak jaiotzetik datozela frogatzea.",
-     "Iraganeko esperientziatik etorkizunari buruzko ondorioa logikoki ezin frogatzea.",
+     "Iraganeko esperientziatik etorkizuna ezin frogatzea.",
      "Moralak sentimenduekin zerikusirik ez duela azaltzea."
     ],
     "a": 2,
@@ -4372,7 +4372,7 @@ const QUIZZES = {
     "o": [
      "Arrazionalismo dogmatikoa bere horretan onartzen duelako.",
      "Kausalitatearen eta beharrezkotasunaren arazoa muturreraino eramaten duelako.",
-     "Esperientzia ez dela ezagutzan sartzen defendatzen duelako.",
+     "Esperientziak ezagutzan inoiz parte hartzen ez duela defendatzen duelako.",
      "Politika liberalaren teoria nagusia sortu zuelako."
     ],
     "a": 1,
@@ -4383,7 +4383,7 @@ const QUIZZES = {
     "o": [
      "Ezagutza guztia esperientziatik dator.",
      "Jaiotzatiko ideiak daude.",
-     "Arrazoiak esperientziarik gabe ezagutzen du.",
+     "Arrazoiak zentzumenen laguntzarik gabe ezagutzen du errealitatea.",
      "Metafisika zientzia gorena da."
     ],
     "a": 0,
@@ -4392,35 +4392,35 @@ const QUIZZES = {
    {
     "q": "Zer dira inpresioak Humerengan?",
     "o": [
-     "Zentzumenen bidez jasotako pertzepzio biziak.",
-     "Ideien kopia ahulak.",
-     "Ideia innatuak.",
-     "Arrazoiaren egiak."
+     "Pertzepzio biziak: ikusten, entzuten edo sentitzen duguna.",
+     "Ideiek oroimenean uzten dituzten kopia ahulak.",
+     "Jaiotzetik ditugun berezko ideiak.",
+     "Arrazoiak zentzumenik gabe ondorioztatzen dituen egiak."
     ],
     "a": 0,
     "fb": "Inpresioak pertzepzio biziak dira; ideiak, haien kopiak."
    },
    {
-    "q": "Zer dio Humek kausalitateari buruz?",
+    "q": "«Eguzkia bihar aterako da.» Humeren arabera, zer motatako baieztapena da?",
     "o": [
-     "Ez dugu lotura beharrezkorik hautematen, ohituraz errepikatzen den segida soilik baizik.",
-     "Kausalitatea agerikoa da arrazoiarentzat.",
-     "Egia matematiko bat da.",
-     "Zuzenean hautematen dugu."
+     "Ideien arteko erlazio bat: ukatzea kontraesana da.",
+     "Egitatezko kontu bat: haren kontrakoa pentsa daiteke.",
+     "Jaiotzatiko ideia bat: eguzkia ikusi gabe dakigu.",
+     "Zentzurik gabeko esaldi bat: ezin da gaur egiaztatu."
     ],
-    "a": 0,
-    "fb": "Kausa-itxaropena azturatik jaiotzen da, errepikapena behatu ondoren."
+    "a": 1,
+    "fb": "Kontrakoa («bihar ez da aterako») kontraesanik gabe pentsa daiteke. Esperientziak eta ohiturak bakarrik eragiten digute aterako dela espero izatea."
    },
    {
-    "q": "Zer da nia Humeren arabera?",
+    "q": "«Beti horrela egin izan da; beraz, horrela egin behar dugu.» Zer objekzio jarriko luke Humek?",
     "o": [
-     "Pertzepzio aldakorren sorta edo jario bat.",
-     "Substantzia aldaezin bat.",
-     "Jaiotzatiko ideia bat.",
-     "Arima hilezkorra."
+     "Ohiturak beti txarrak direla eta aldatu egin behar direla.",
+     "Arrazoiak bere kabuz frogatzen duela zer den ona.",
+     "Zerbait nola den ikusita ez dela ondorioztatzen nola izan behar duen.",
+     "Erlijioak bakarrik esan diezagukeela zer egin behar dugun."
     ],
-    "a": 0,
-    "fb": "Ez dugu ni iraunkor baten inpresiorik; pertzepzio segidakoak soilik."
+    "a": 2,
+    "fb": "Humeren legea da: «da» duten esaldietatik ez da logikoki igarotzen «behar du» duten esaldietara. Balio bat gehitu behar da."
    }
   ]
  },
@@ -4479,43 +4479,43 @@ const QUIZZES = {
      "Descartesen metodoa bakarrik errepikatu.",
      "Arrazionalismoa eta enpirismoa biak baztertu, ezer hartu gabe.",
      "Humeren eszeptizismoa dogma bihurtu.",
-     "Galdera berrantolatu: esperientzia objektiboa zer baldintzek egiten duten posible."
+     "Zer baldintzak egiten duten posible esperientzia galdetu."
     ],
     "a": 3,
     "fb": "Kantek arazoa berrantolatzen du eta esperientzia objektiboa ahalbidetzen duten baldintzak aztertzen ditu, bi bideetako bat aukeratu beharrean."
    },
    {
-    "q": "Zein da arrazionalismoaren eta enpirismoaren galdera nagusia?",
+    "q": "«Ideia batzuekin jaiotzen gara, Jainkoarenarekin adibidez.» Nork ukatuko luke hori?",
     "o": [
-     "Nola lor daitekeen ezagutza fidagarri bat.",
-     "Hiri justua nola antolatu.",
-     "Fedea nola frogatu.",
-     "Natura metodorik gabe nola ezagutu."
+     "Enpirista batek: esperientziarik gabe, adimena zurian dago.",
+     "Arrazionalista batek: dakigun guztia begietatik sartzen da.",
+     "Descartesek: ideia bakoitza inpresio baten kopia da.",
+     "Inork ez: bi taldeek defendatzen dituzte jaiotzatiko ideiak."
     ],
     "a": 0,
-    "fb": "Modernitateak ezagutzaren fidagarritasunaz galdetzen du."
+    "fb": "Arrazionalistek jaiotzatiko ideiak onartzen dituzte; enpiristek, Lockek adibidez, diote adimena jaiotzean paper zuri bat bezalakoa dela."
    },
    {
-    "q": "Zer ekartzen dio Humeren kritikak kausalitateari?",
+    "q": "Unitate honen arabera, zein ahulgune du korronte bakoitzak?",
     "o": [
-     "Erakusten du ez dugula lotura beharrezkoa hautematen.",
-     "Kausalitate agerikoa frogatzen du.",
-     "Metafisika oinarritzen du.",
-     "Esperientzia ukatzen du."
+     "Arrazionalismoak ez du arrazoian sinesten; enpirismoak, ezertan.",
+     "Arrazionalismoak Jainkoa ukatzen du; enpirismoak, natura.",
+     "Arrazionalismoak matematika mespretxatzen du; enpirismoak, zentzumenak.",
+     "Arrazionalismoak esperientzia alde batera uzten du; enpirismoak, beharrezkotasuna."
     ],
-    "a": 0,
-    "fb": "Humek erakusten du kausa-lotura ez dela hautematen, segida soilik baizik."
+    "a": 3,
+    "fb": "Arrazionalismoari esperientziaren edukiak ihes egiten dio. Humeren enpirismoan, kausalitatea eta indukzioa ez dira beharrezko izatera iristen. Hortik abiatzen da Kant."
    },
    {
-    "q": "Zer proposatzen du Kantek talka honen aurrean?",
+    "q": "Zertan bereizten dira Descartesen nia eta Humerena?",
     "o": [
-     "Arazoa berrantolatzea, esperientzia objektiboaren baldintzak aztertuz.",
-     "Arrazionalismoa hautatzea.",
-     "Enpirismoa besterik gabe hartzea.",
-     "Aukera oro ukatzea."
+     "Descartesena gorputza da; Humerena, garuna.",
+     "Descartesena substantzia bat da; Humerena, pertzepzio-sorta bat.",
+     "Descartesena beti aldatzen da; Humerena betierekoa da.",
+     "Ezertan ere ez: biek arima hilezkortzat hartzen dute."
     ],
-    "a": 0,
-    "fb": "Kantek talka gainditzen du objektibotasuna posible egiten duten baldintzak aztertuz."
+    "a": 1,
+    "fb": "Descartesek pentsatzen duen gauza bat ikusten du nian. Humek barrura begiratzen du eta aldatzen diren pertzepzioak bakarrik aurkitzen ditu, ez irauten duen substantzia bat."
    }
   ]
  },
@@ -4527,10 +4527,10 @@ const QUIZZES = {
    {
     "q": "Zein da metafisika modernoaren galdera nagusia?",
     "o": [
-     "Filosofo modernoen jaiotza-datak buruz ikastea.",
-     "Errealitatea nola antolatu: adimena, gorputza, natura eta Jainkoa nola lotzen diren.",
-     "Erdi Aroko unibertsitateen historia azaltzea.",
-     "Humeren indukzioaren arazoa bakarrik lantzea."
+     "Noiz jaio eta hil ziren Aro Modernoko filosofoak.",
+     "Nola erlazionatzen diren adimena, gorputza, natura eta Jainkoa.",
+     "Nola antolatzen ziren Erdi Aroko unibertsitateak.",
+     "Nola justifikatzen den indukzioa, Humeren arabera."
     ],
     "a": 1,
     "fb": "Metafisika modernoak galdetzen du nola antolatu errealitatea —nola lotzen diren gogoa, gorputza, natura eta Jainkoa— substantziaren kontzeptuaren inguruan."
@@ -4550,7 +4550,7 @@ const QUIZZES = {
     "q": "Zer defendatzen du materialismoak?",
     "o": [
      "Jainkoa eta Natura gauza bera direla nahitaez.",
-     "Pentsamendua gorputzetik guztiz kanpo dagoela.",
+     "Pentsamendua gorputzetik guztiz kanpo dagoela, eta hura gabe bizi daitekeela.",
      "Errealitatea gorputz eta prozesu naturalen bidez azal daitekeela.",
      "Ez dagoela zientzia berririk."
     ],
@@ -4563,7 +4563,7 @@ const QUIZZES = {
      "Subjektu modernoa ez delako agertzen.",
      "Filosofiak gorputzari buruz hitz egiteari uzten diolako.",
      "Askatasunaren arazoa automatikoki desagertzen delako.",
-     "Zientzia berriak natura lege, neurketa eta mugimenduaren bidez azaltzen duelako."
+     "Zientzia berriak natura legeen eta neurketen bidez azaltzen duelako."
     ],
     "a": 3,
     "fb": "Natura mekanikoa garrantzitsua da, zientzia berriak (Galileo, Newton) fenomenoak legeen, neurketaren eta mugimenduaren bidez azaltzen dituelako."
@@ -4574,7 +4574,7 @@ const QUIZZES = {
      "Unitateak autore bakar baten biografia kontatzen duelako.",
      "Pentsalariak arazo komun baten erantzun gisa ulertu behar direlako.",
      "Taulak eta kontzeptuak debekatuta daudelako.",
-     "Metafisikak ez duelako gaurko galderarik prestatzen."
+     "Metafisika modernoak ez duelako lantzen gaur axola duen galderarik."
     ],
     "a": 1,
     "fb": "Metafisika modernoaren egileak arazo komun bati emandako erantzun desberdin gisa ulertu behar dira: subjektua eta natura mekanikoa aldi berean pentsatzea."
@@ -4595,7 +4595,7 @@ const QUIZZES = {
     "o": [
      "Pentsamendua garunaren eta materiaren jarduera gisa.",
      "Substantzia espiritual bat.",
-     "Bereizitako printzipio immaterial bat.",
+     "Gorputzik gabe bizirik jarraitzen duen printzipio ez-materiala.",
      "Arima forma hilezkor gisa."
     ],
     "a": 0,
@@ -4623,9 +4623,9 @@ const QUIZZES = {
     "q": "Zer da gizarte-kontratua unitate honetan?",
     "o": [
      "Zientzia mekanikoaren lege fisiko bat.",
-     "Historialariek aurkitu duten dokumentu bakarra.",
+     "Historialariek aurkitu duten dokumentu historiko bakarra.",
      "Boterea beti heredatu behar dela dioen teoria.",
-     "Botere legitimoa adostasun edo hitzarmen teoriko baten bidez azaltzeko eredua."
+     "Botere legitimoa itun baten bidez azaltzen duen eredua."
     ],
     "a": 3,
     "fb": "Gizarte-kontratua ez da gertaera historiko bat, botere legitimoa herritarren adostasunaren bidez azaltzen duen eredu teoriko bat baizik."
@@ -4647,7 +4647,7 @@ const QUIZZES = {
      "Askatasuna ez dela arazo politikoa.",
      "Subiranoak ez duela inolako mugarik behar.",
      "Gobernuak eskubide naturalak babestu behar dituela, ez zapaldu.",
-     "Boterea tradizio hutsaren bidez legitimatzen dela."
+     "Boterea tradizioak eta erregeen oinordetzak legitimatzen dutela."
     ],
     "a": 2,
     "fb": "Lockerentzat gobernua eskubideen zaindaria da, ez jabea: bizitza, askatasuna eta jabetza babestu behar ditu, ez urratu."
@@ -4655,7 +4655,7 @@ const QUIZZES = {
    {
     "q": "Zergatik da garrantzitsua botere banaketa?",
     "o": [
-     "Gizarte-kontratua metafisika bihurtzeko.",
+     "Erregea gatazka guztien azken epaile bihurtzeko.",
      "Estatua guztiz desagerrarazteko.",
      "Herritarrek eskubiderik ez dutela frogatzeko.",
      "Boterearen gehiegikeria mugatzeko eta askatasun politikoa babesteko."
@@ -4664,45 +4664,45 @@ const QUIZZES = {
     "fb": "Botere legegilea, betearazlea eta judiziala bereizteak (Montesquieu) botereak boterea geldiaraztea dakar, haren gehiegikeria mugatuz eta askatasun politikoa bermatuz."
    },
    {
-    "q": "Zein da gizarte-kontratuaren galdera nagusia?",
+    "q": "Zerk bereizten ditu Hobbes eta Locke Estaturik gabeko bizitza irudikatzean?",
     "o": [
-     "Nondik datorren botere politikoa eta noiz den legitimoa.",
-     "Ekonomia nola antolatu.",
-     "Fedea nola frogatu.",
-     "Kausalitatea nola azaldu."
+     "Hobbesek paradisu gisa ikusten du; Lockek, etengabeko gerra gisa.",
+     "Hobbesek benetan existitu zela uste du; Lockek, ipuin bat dela.",
+     "Hobbesek gerra bat ikusten du; Lockek, inork ondo babesten ez dituen eskubideak.",
+     "Ezerk ez: biek uste dute orduan dena denena izango litzatekeela."
     ],
-    "a": 0,
-    "fb": "Kontratuak boterearen jatorriaz eta legitimotasunaz galdetzen du."
+    "a": 2,
+    "fb": "Hobbesentzat guztien guztien aurkako gerra da. Lockerentzat badaude jada eskubideak (bizitza, askatasuna, jabetza), baina ez daude oso seguru: horregatik behar da gobernu bat."
    },
    {
     "q": "Zer da naturazko egoera Hobbesen arabera?",
     "o": [
      "Guztien guztien aurkako gerra bat.",
      "Bake perfektuko egoera bat.",
-     "Gatazkarik gabeko egoera bat.",
+     "Inolako gatazkarik gabeko egoera bat.",
      "Gizarte ideala."
     ],
     "a": 0,
     "fb": "Hobbes berekoi eta bortitza den naturazko egoera batetik abiatzen da."
    },
    {
-    "q": "Zer babesten du Lockeren gobernu mugatuak?",
+    "q": "Gizakia naturaz ona bada, nola azaltzen du Rousseauk hainbeste gaiztakeria egotea?",
     "o": [
-     "Eskubide naturalak: bizitza, askatasuna eta jabetza.",
-     "Botere absolutua.",
-     "Herriaren mendekotasuna.",
-     "Segurtasuna soilik."
+     "Gizarteko bizitzagatik: jabetzak desberdintasuna eta mendekotasuna dakartza.",
+     "Bekatuagatik: gizakia gaizkira makurtuta jaiotzen da.",
+     "Gaiztoei beldurra emango dien errege indartsurik ez dagoelako.",
+     "Ezjakintasunagatik: zientziak ikasten dituena on bihurtzen da."
     ],
     "a": 0,
-    "fb": "Lockek boterea mugatzen du eskubide naturalak babesteko."
+    "fb": "Naturazko egoeran norberarenganako maitasuna eta errukia daude. Jabetzarekin aberatsak eta pobreak datoz, eta denak bihurtzen dira denen mendeko."
    },
    {
     "q": "Zer da borondate orokorra Rousseaurengan?",
     "o": [
      "Interes komuna, ez interes partikularren batura.",
-     "Interes pribatua.",
-     "Monarkaren borondatea.",
-     "Gehiengoaren iritzia."
+     "Lur eta diru gehien dutenen interesa.",
+     "Monarkaren borondatea, bere herriaren izenean hitz egiten duena.",
+     "Gehiengoaren iritzia, bakoitzaren botoak batzen dituena."
     ],
     "a": 0,
     "fb": "Borondate orokorrak on komuna gorpuzten du."
@@ -4719,7 +4719,7 @@ const QUIZZES = {
     "o": [
      "Rawlsen biografia osoa azaltzea.",
      "Ongizatea, askatasuna eta justizia batera pentsatzea.",
-     "Kapitalismoa naturala dela frogatzea.",
+     "Kapitalismoa sistema natural bakarra dela frogatzea.",
      "Gizarte-kontratua berriro errepikatzea."
     ],
     "a": 1,
@@ -4729,9 +4729,9 @@ const QUIZZES = {
     "q": "Zer azpimarratzen du utilitarismoak?",
     "o": [
      "Eskubideak ez direla inoiz kontuan hartu behar.",
-     "Askatasuna beti kalterik gabe muga daitekeela.",
-     "Ekintzen eta erakundeen ondorioak ongizatearen arabera neurtzea.",
-     "Merkatua ez dela gizartearekin lotzen."
+     "Pertsona bakoitzaren askatasunak edozein ondoriok baino gehiago axola duela.",
+     "Ekintzak eta erakundeak sortzen duten ongizatearen arabera neurtzen direla.",
+     "Bakoitzak bere betebeharra bete behar duela, emaitzan pentsatu gabe."
     ],
     "a": 2,
     "fb": "Utilitarismoak ekintzen eta erakundeen balioa haien ondorioen arabera neurtzen du, ongizate edo zoriontasun terminoetan."
@@ -4752,8 +4752,8 @@ const QUIZZES = {
     "o": [
      "Liberalismo ekonomikoak ez duelako jabetzarik aipatzen.",
      "Biak beti aurkari absolutuak direlako.",
-     "Liberalismo politikoak askatasuna ukatzen duelako.",
-     "Eskubide politikoen defentsa eta merkatu askatasuna ez direlako beti gauza bera."
+     "Liberalismo politikoak pertsonen askatasuna ukatzen duelako.",
+     "Eskubide politikoek ez dutelako mugarik gabeko merkaturik eskatzen."
     ],
     "a": 3,
     "fb": "Bereizten dira, eskubide politikoak eta legearen aurreko berdintasuna defenda daitezkeelako eta, aldi berean, merkatuko desberdintasunak zuzendu behar direla sostenga daitekeelako."
@@ -4762,42 +4762,42 @@ const QUIZZES = {
     "q": "Zein da kalkulu utilitaristaren arrisku bat?",
     "o": [
      "Ondorioak inoiz ez aztertzea.",
-     "Ongizate osoaren izenean gutxiengo edo banako batzuk sakrifikatzea.",
-     "Askatasuna beti gehiegi babestea.",
+     "Ongizate osoaren izenean gutxiengoak edo banakoak sakrifikatzea.",
+     "Gutxiengoen banako-askatasuna beti eta gehiegi babestea.",
      "Justiziaren galdera automatikoki ixtea."
     ],
     "a": 1,
     "fb": "Kalkulu utilitaristaren arriskua gutxiengoak edo norbanakoak sakrifikatzea da, gehiengoaren ongizate osoaren izenean."
    },
    {
-    "q": "Zer defendatzen du utilitarismoak?",
+    "q": "Millen arabera, zergatik izan daiteke liburu on bat irakurtzea gozoki bat jatea baino baliotsuagoa?",
     "o": [
-     "Ekintzen ondorioak ongizatearen arabera neurtzea.",
-     "Eskubide absolutuak.",
-     "Arrazoia helburu gisa.",
-     "Obedientzia itsua."
+     "Irakurtzea doan delako eta jateak dirua balio duelako.",
+     "Gozokiaren plazerak minutu gutxiago irauten duelako.",
+     "Gorputzaren plazerak beti txarrak direlako.",
+     "Goragoko plazerak daudelako, espirituarenak."
     ],
-    "a": 0,
-    "fb": "Utilitarismoak ekintzak zoriontasunean dituzten ondorioengatik epaitzen ditu."
+    "a": 3,
+    "fb": "Benthamek plazer-kantitatea neurtu nahi zuen. Millek kalitatea gehitzen du: espirituaren plazerak gorputzarenak baino gorago daude."
    },
    {
-    "q": "Zergatik bereizten da liberalismo politikoa ekonomikotik?",
+    "q": "Heldu batek berarentzat bakarrik arriskutsua den kirol bat egiten du. Zer esango lioke Millek debekatu nahi dionari?",
     "o": [
-     "Zeren eskubide politikoak defenda baitaitezke eta, aldi berean, merkatuaren desberdintasunak zuzendu.",
-     "Gauza bera dira.",
-     "Politikoak askatasuna ukatzen du.",
-     "Ekonomikoak jabetza deuseztatzen du."
+     "Ondo egiten duela: jendea bere buruarengandik babestu behar da.",
+     "Ezin duela: besteei kalte egiten diena bakarrik debeka daiteke.",
+     "Gehiengoak erabaki dezala, beti arrazoia duelako.",
+     "Merkatuak erabaki dezala, aseguruak balio duenaren arabera."
     ],
-    "a": 0,
-    "fb": "Eskubide politikoak eta askatasun ekonomikoa ez datoz beti bat."
+    "a": 1,
+    "fb": "Kaltearen printzipioa da: gizarteak nire askatasuna muga dezake besteei kalterik egin ez diezaiedan, baina ez nire onerako."
    },
    {
     "q": "Zer da Smithen esku ikusezina?",
     "o": [
      "Merkatuak interes berekoiak gizartearen mesederako harmonizatzen ditu.",
-     "Estatuak dena kontrolatzen du.",
-     "Lankidetza ezinezkoa da.",
-     "Merkatuak beti huts egiten du."
+     "Estatuak isilpean zuzentzen ditu prezioak, behartsuei laguntzeko.",
+     "Merkatariak ados jartzen dira prezioak finkatzeko.",
+     "Probidentziak bere interesa bilatzen duena zigortzen du."
     ],
     "a": 0,
     "fb": "Smithentzat norberaren interesak ongizate orokorrera darama."
@@ -4813,8 +4813,8 @@ const QUIZZES = {
     "q": "Zer adierazten du Kanten \"Sapere aude\" lemak?",
     "o": [
      "Zientzia politikatik guztiz bereiztea.",
-     "Autoritate erlijiosoari itsu men egitea.",
-     "Norberaren adimena erabiltzeko adore intelektual eta zibila.",
+     "Gure ordez pentsatzen duen agintaritza erlijiosoari obeditzea.",
+     "Norberaren adimena erabiltzera ausartzea, besteen tutoretzarik gabe.",
      "Eskubideak tradizioaren arabera banatzea."
     ],
     "a": 2,
@@ -4823,7 +4823,7 @@ const QUIZZES = {
    {
     "q": "Zergatik da espazio publikoa funtsezkoa proiektu ilustratuan?",
     "o": [
-     "Hezkuntza pribatua bakarrik defendatzen duelako.",
+     "Hezkuntza pribatua soilik eta beti defendatzen duelako.",
      "Monarkia absolutua sendotzeko tresna delako.",
      "Jakintza sekretu mantentzeko modua delako.",
      "Ideiak argudiatu, zabaldu eta kritikatzeko gunea delako."
@@ -4834,7 +4834,7 @@ const QUIZZES = {
    {
     "q": "Zer arazo irekitzen du eskubide naturalen hizkuntzak?",
     "o": [
-     "Eskubide guztiak estamentuaren arabera ematea.",
+     "Eskubideak estamentuaren arabera banatu beharra.",
      "Eskubideak benetan norentzat diren probatu beharra.",
      "Arrazoia erlijioaren menpe uztea.",
      "Eztabaida publikoa debekatzea."
@@ -4848,7 +4848,7 @@ const QUIZZES = {
      "Hezkuntza auzia politikatik kanpo uzten du.",
      "Ilustrazioaren printzipio guztiak baztertzen ditu.",
      "Unibertsaltasun ilustratua emakumeen bazterketaren aurrean probatzen du.",
-     "Eskubideak gizonen pribilegio natural gisa defendatzen ditu."
+     "Eskubide politikoak gizonen pribilegio natural gisa defendatzen ditu."
     ],
     "a": 2,
     "fb": "De Gougesek Adierazpena bere buruaren aurka itzultzen du eta unibertsaltasun ilustratua probatzen du, emakumeen bazterketa politikoa salatzean."
@@ -4857,42 +4857,42 @@ const QUIZZES = {
     "q": "Wollstonecraften arabera, nondik dator emakumeen gutxiagotasun itxurazkoa?",
     "o": [
      "Espazio publikoan gehiegi parte hartzetik.",
-     "Naturak ezarritako ezaugarri aldaezinetatik.",
-     "Zientziaren gehiegizko erabileratik.",
-     "Hezkuntza desorekatu, ohitura sozial eta dependentzia historikoetatik."
+     "Naturak berak ezarritako ezaugarri aldaezinetatik.",
+     "Etxetik kanpo gauzak ikasteko interesik ez dutelako.",
+     "Hezkuntza desberdinetik, ohituretatik eta mendekotasunetik."
     ],
     "a": 3,
     "fb": "Wollstonecraftentzat emakumeen menderakuntza ez da naturala, hezkuntza desberdinaren, ohituren eta mendekotasun ekonomikoaren fruitua baizik."
    },
    {
-    "q": "Zer zeregin izan zuen espazio publikoak Ilustrazioan?",
+    "q": "Funtzionario batek agindu bat betetzen du eta gero artikulu batean kritikatzen du. Zer esango luke Kantek?",
     "o": [
-     "Ideiak argudiatzeko, zabaltzeko eta kritikatzeko lekua da.",
-     "Beharrezkoa ez den luxu bat da.",
-     "Propagandarako soilik balio du.",
-     "Ez du arrazoiarekin loturarik."
+     "Gaizki egiten duela: agindu bat kritikatzen duenak ez du bete behar.",
+     "Gaizki egiten duela: funtzionario batek ezin du inoiz iritzirik eman.",
+     "Ondo egiten duela: bere karguan obeditu eta jakitun gisa kritikatzen du.",
+     "Ondo egiten duela, betiere inork artikulua irakurtzen ez badu."
     ],
-    "a": 0,
-    "fb": "Espazio publikoa funtsezkoa da, bertan ideiak eztabaidatzen eta guztien aurrean probatzen baitira."
+    "a": 2,
+    "fb": "Karguan (arrazoimenaren erabilera pribatua) obeditu egiten da; irakurleen aurrean (erabilera publikoa) kritikak beti izan behar du askea."
    },
    {
-    "q": "Zer dio Wollstonecraftek emakumeen gutxiagotasunari buruz?",
+    "q": "Kanten arabera, zergatik jarraitzen du hainbeste jendek «adin-txikitasunean»?",
     "o": [
-     "Ez dela naturala, hezkuntza desberdinaren eta mendekotasunaren ondorioa baizik.",
-     "Aldaezineko gertaera biologiko bat dela.",
-     "Emakumezko arrazoiari erantzuten diola.",
-     "Naturaren dohain bat dela."
+     "Nagikeriagatik eta koldarkeriagatik: erosoa da besteek norberaren ordez pentsatzea.",
+     "Adimen faltagatik: pertsona gutxi jaiotzen dira harekin.",
+     "Pobreziagatik: dirurik ez duenak ezin du ikasi.",
+     "Adinagatik: hemezortzi urte bete arte inork ezin du pentsatu."
     ],
     "a": 0,
-    "fb": "Wollstonecraftentzat emakumeen mendekotasuna hezkuntzatik eta ohituretatik dator, ez naturatik."
+    "fb": "Adin-txikitasuna «erruduna» da: ez da adimena falta dena, hura besteren gidaritzarik gabe erabiltzeko erabakia eta adorea baizik."
    },
    {
     "q": "Zer da deismo ilustratua?",
     "o": [
-     "Dogmarik eta mirarrik gabeko erlijio arrazionala, printzipio gisa Jainko batean oinarritua.",
+     "Erlijio arrazional bat, dogmarik eta mirarik gabea.",
      "Agintaritza erlijiosoarekiko fede itsua.",
      "Mirarien erlijio bat.",
-     "Jainkotasun oro ukatzea."
+     "Jainkotasun ororen eta erlijio ororen ukapena."
     ],
     "a": 0,
     "fb": "Deismoak mirarietan esku hartzen ez duen Jainko arrazional bat pentsatzen du, Ilustrazioaren ikuspegi mekanizistarekin bat etorriz."
@@ -4921,7 +4921,7 @@ const QUIZZES = {
      "Gauza bere baitan zuzenean nolakoa den deskribatzea.",
      "Esperientzia objektiboa posible egiten duten baldintzak zein diren galdetzea.",
      "Morala sentimenduetan soilik oinarritzea.",
-     "Metafisikaren froga dogmatikoak berreskuratzea."
+     "Metafisikak Jainkoaren existentzia frogatzeko erabiltzen zituen argudioak berreskuratzea."
     ],
     "a": 1,
     "fb": "Galdera transzendentalak ez du ikertzen gauza bere baitan nolakoa den, esperientzia objektiboa ahalbidetzen duten baldintzak zein diren baizik."
@@ -4929,7 +4929,7 @@ const QUIZZES = {
    {
     "q": "Zer dira judizio sintetiko a prioriak?",
     "o": [
-     "Subjektuak predikatua bere baitan duen definizio hutsak.",
+     "Subjektuak predikatua bere baitan duen definizio hutsak, ezer berririk eman gabe.",
      "Esperientziatik ateratako ohitura kontingenteak.",
      "Ezagutza zabaltzen duten eta aldi berean beharrezkoak diren epaiketak.",
      "Arrazoimen praktikoaren postulatu erlijiosoak."
@@ -4951,7 +4951,7 @@ const QUIZZES = {
    {
     "q": "Zer eskatzen du inperatibo kategorikoak?",
     "o": [
-     "Ekintzaren maxima lege unibertsal bihur daitekeen eta pertsona helburu gisa errespetatzen duen probatzea.",
+     "Maxima lege unibertsala izan daitekeen eta pertsona helburu gisa errespetatzen duen probatzea.",
      "Ondorio atseginenak sortzen dituen ekintza beti aukeratzea.",
      "Kanpoko aginduari itsu-itsuan obeditzea.",
      "Norberaren interes pribatuak moralaren azken oinarri egitea."
@@ -4963,23 +4963,23 @@ const QUIZZES = {
     "q": "Zergatik dira postulatu praktikoak garrantzitsuak?",
     "o": [
      "Zientziaren objektu esperimental arruntak direlako.",
-     "Arrazoimen teorikoak frogatu ezin dituen baina moralaren horizonteak behar dituen ideiak direlako.",
+     "Moralak behar dituelako, nahiz eta arrazoimen teorikoak ezin dituen frogatu.",
      "Metafisikaren froga dogmatikoak direlako.",
-     "Zoriontasunaren kalkulua ordezkatzen ez dutelako."
+     "Kasu bakoitzean zein ekintzak emango duen zoriontasun gehien kalkulatzeko aukera ematen dutelako."
     ],
     "a": 1,
     "fb": "Askatasuna, Jainkoa eta hilezkortasuna ez dira teorikoki frogatzen, baina arrazoimen praktikoak moralaren horizonte gisa behar ditu."
    },
    {
-    "q": "Zer zeregin dute postulatu praktikoek?",
+    "q": "«Edukirik gabeko pentsamenduak hutsak dira; kontzepturik gabeko intuizioak, itsuak.» Zer esan nahi du Kantek?",
     "o": [
-     "Askatasuna, Jainkoa eta hilezkortasuna, moralak behar dituen ideia gisa, nahiz eta arrazoi teorikoak frogatzen ez dituen.",
-     "Zientziaren objektuak dira.",
-     "Froga dogmatikoak dira.",
-     "Hipotesi hutsak dira."
+     "Zentzumenek engainatzen dutela eta arrazoimenak bakarrik ezagutzen duela benetan.",
+     "Ezagutzeko sentimena eta adimena behar direla aldi berean.",
+     "Pertsona itsuek ezin dutela kontzeptu argirik izan.",
+     "Gauzak diren bezala ezagutzen ditugula, guk ezer jarri gabe."
     ],
-    "a": 0,
-    "fb": "Postulatu praktikoak arrazoi praktikoaren eskakizunak dira, teorikoak froga ezin dituenak."
+    "a": 1,
+    "fb": "Sentimenak objektuak ematen dizkigu eta adimenak pentsatu egiten ditu. Bietako bat ere ez da aski bere kabuz: horrela batzen du Kantek arrazionalistek eta enpiristek bereizten zutena."
    }
   ]
  },
@@ -4993,7 +4993,7 @@ const QUIZZES = {
     "o": [
      "XIX. mendeak Ilustrazioaren ideia guztiak aldaketarik gabe errepikatzen ditu.",
      "XIX. mendea egile isolatuen bilduma da, arazo komun nabarmenik gabe.",
-     "XIX. mendeak Kant eta Ilustrazioa Marx, Nietzsche eta Freuden susmoaren pentsamendura eramaten dituen zubia osatzen du.",
+     "XIX. mendea Ilustrazioaren eta susmoaren filosofoen arteko zubia da.",
      "XIX. mendeko filosofia Darwinera mugatzen da."
     ],
     "a": 2,
@@ -5014,7 +5014,7 @@ const QUIZZES = {
     "q": "Zein da Hegelen dialektikaren gakoa?",
     "o": [
      "Historiak ez duela inolako norabiderik edo egiturarik.",
-     "Kontraesana ez dela akats hutsa, baizik eta prozesu historikoaren eta kontzeptualaren motorra.",
+     "Kontraesana dela historiaren eta pentsamenduaren motorra.",
      "Askatasuna erakundeetatik kanpoko nahi pribatu hutsa dela.",
      "Pentsamendua naturaren imitazio pasiboa dela."
     ],
@@ -5026,7 +5026,7 @@ const QUIZZES = {
     "o": [
      "Hautespen naturalak helburu moral unibertsal bat duela.",
      "Gizakia naturatik guztiz kanpo dagoela.",
-     "Gizakia biziaren historia ebolutiboaren barruan kokatzen dela, salbuespen metafisiko gisa ulertu gabe.",
+     "Gizakia biziaren historia ebolutiboaren parte dela.",
      "Darwinismo biologikoa zuzenean programa politiko bihurtu behar dela."
     ],
     "a": 2,
@@ -5038,32 +5038,32 @@ const QUIZZES = {
      "Darwinismo sozialaren aldeko mugimendua izan zelako.",
      "Hegelen dialektika biologikoki frogatzen duelako.",
      "Schopenhauerren borondate itsuaren teoria ukatzen duelako soilik.",
-     "Eskubide modernoen unibertsaltasuna proban jartzen duelako, emakumeak herritar oso gisa aitortzea eskatuz."
+     "Eskubide modernoek emakumeentzat ere balio dezaten eskatzen duelako."
     ],
     "a": 3,
     "fb": "Sufragismoak eskubide modernoen unibertsaltasuna probatzen du, emakumeak herritar oso gisa aitor daitezen eskatzean."
    },
    {
-    "q": "Zerk lotzen du XIX. mendeko pentsamendua?",
+    "q": "Zer aurkitzen du Schopenhauerrek gure arrazoien eta existitzen den guztiaren atzean?",
     "o": [
-     "Kantengandik Marx, Nietzsche eta Freuden susmoaren filosofiara doan zubia osatzen du.",
-     "Ideia ilustratuak errepikatzen ditu.",
-     "Loturarik gabeko egileen bilduma bat da.",
-     "Biologiara mugatzen da."
+     "Izaki bakoitza zaintzen duen Jainko on bat.",
+     "Beti askatasunerantz doan arrazoi bat.",
+     "Lege matematiko perfektuen multzo bat.",
+     "Borondate itsu bat, desiratzen duena eta inoiz asetzen ez dena."
     ],
-    "a": 0,
-    "fb": "XIX. mendeak Ilustrazioa susmoaren filosofoekin lotzen du."
+    "a": 3,
+    "fb": "Hegelen aurrean, Schopenhauerrek ez du arrazoirik ikusten munduaren hondoan, desira eta sufrimendua baizik. Hortik abiatuko da Nietzsche, baina bizitza baieztatzeko."
    },
    {
-    "q": "Zergatik da garrantzitsua sufragismoa?",
+    "q": "Zer esango lioke Comtek gauzen esentzia ezkutua bilatzen duenari?",
     "o": [
-     "Eskubideen unibertsaltasuna probatzen du, emakumeentzat herritartasun osoa eskatuz.",
-     "Darwinismo soziala babesten du.",
-     "Ilustrazioa ukatzen du.",
-     "Gizonen botoa soilik bilatzen du."
+     "Utz dezala: gertaera behagarrietatik dator jakintza bakarra.",
+     "Jarrai dezala: metafisika jakintzaren formarik gorena da.",
+     "Otoitz egin dezala: fedea bakarrik iristen da gauzen hondora.",
+     "Bere barrura begira dezala: egia sentimenduan dago."
     ],
     "a": 0,
-    "fb": "Sufragismoak eskubide modernoak emakumeei aplikatzea eskatzen du, proban jarriz."
+    "fb": "Positibismoa da: behaketan eta egiazta daitezkeen gertaeretan oinarritzen denak bakarrik merezi du ezagutza izena; espekulazio metafisikoa kanpoan geratzen da."
    }
   ]
  },
@@ -5075,8 +5075,8 @@ const QUIZZES = {
    {
     "q": "Zer esan nahi du Marxek Hegelen dialektika \"hankaz gora\" jartzen duela esateak?",
     "o": [
-     "Hegelen idealismoa osorik onartzen duela.",
-     "Kontraesanen logika mantendu, baina Espirituaren ordez baldintza materialak jartzen dituela.",
+     "Hegelen idealismoa osorik onartzen duela, baina alderantziz azaltzen duela.",
+     "Dialektika gordetzen duela, baina Espirituaren ordez materiala jartzen duela.",
      "Historiak ez duela inolako gatazkarik dioela.",
      "Filosofia erlijioaren menpe jarri nahi duela."
     ],
@@ -5087,8 +5087,8 @@ const QUIZZES = {
     "q": "Zer da alienazio ekonomikoa Marxentzat?",
     "o": [
      "Ideiek historiarik ez dutela baieztatzea.",
-     "Erlijioak sufrimenduari kontsolamendua ematea soilik.",
-     "Langilea bere lanaren produktuarekiko, jarduerarekiko eta gaitasun sortzailearekiko arrotz bihurtzea.",
+     "Erlijioak langileari bere sufrimendurako kontsolamendua ematea.",
+     "Langilea bere produktuarekiko eta bere lanarekiko arrotz izatea.",
      "Kapitalismoak klase guztiak berdintzea."
     ],
     "a": 2,
@@ -5097,10 +5097,10 @@ const QUIZZES = {
    {
     "q": "Zer bereizten dute azpiegiturak eta gainegiturak?",
     "o": [
-     "Marxek ez ditu bereizten.",
+     "Azpiegitura ideiak dira; gainegitura, lantegiak eta dirua.",
      "Azpiegitura kultura da; gainegitura natura biologikoa.",
      "Biak kontzeptu psikologiko hutsak dira.",
-     "Azpiegitura oinarri ekonomikoa da; gainegitura forma juridiko, politiko eta kulturalak."
+     "Azpiegitura ekonomia da; gainegitura, legeak eta kultura."
     ],
     "a": 3,
     "fb": "Azpiegitura oinarri ekonomikoa da, eta gainegitura, haren gainean eraikitzen diren forma juridiko, politiko eta ideologikoak."
@@ -5110,7 +5110,7 @@ const QUIZZES = {
     "o": [
      "Langileak soldatan jasotzen duen guztia.",
      "Langileak sortu baina soldatan jasotzen ez duen balio soberakina.",
-     "Merkatuan salgai batek duen erabilera-balioa bakarrik.",
+     "Salgai batek merkatuan duen erabilera-balioa, eta ez besterik.",
      "Erlijioak ematen duen kontsolamendua."
     ],
     "a": 1,
@@ -5119,35 +5119,35 @@ const QUIZZES = {
    {
     "q": "Zergatik da ideologia garrantzitsua Marxengan?",
     "o": [
-     "Gizarte-antolamendu batek bere burua natural eta bidezko balitz bezala aurkez dezakeelako.",
+     "Gizarte-antolamendu batek bere burua natural eta bidezko gisa aurkez dezakeelako.",
      "Ideiak beti guztiz autonomoak direlako.",
-     "Ideologiak klase-harremanak ez dituelako inoiz ukitzen.",
+     "Ideologiak klaseen arteko harremanak diren bezala deskribatzen dituelako.",
      "Ideologia zientzia neutral hutsa delako."
     ],
     "a": 0,
     "fb": "Ideologiak garrantzia du, gizarte-ordena historiko bat natural, bidezko edo aldaezin gisa aurkeztea eragiten duelako."
    },
    {
-    "q": "Zer esan nahi du «Hegel buruz behera jartzeak»?",
+    "q": "Zer da «merkantziaren fetitxismoa»?",
     "o": [
-     "Dialektika mantentzea baina baldintza materialei lehentasuna ematea.",
-     "Idealismo hegeliarra onartzea.",
-     "Kontraesan oro ukatzea.",
-     "Filosofia erlijioaren mende jartzea."
+     "Behar direnak baino gauza gehiago erosten direla.",
+     "Objektu erlijiosoak gainerakoak bezala saltzen direla.",
+     "Balioa gauzetatik sortzen dela dirudiela, ez lanetik.",
+     "Prezioak igo egiten direla merkantzia bat falta denean."
     ],
-    "a": 0,
-    "fb": "Marxek kontraesanen logika mantentzen du baina materialean oinarritzen du, ez Espirituan."
+    "a": 2,
+    "fb": "Merkatuan, badirudi gauzek berez balio dutela. Atzean pertsonen arteko harreman bat dago: haiek egin dituztenen lana."
    },
    {
-    "q": "Zer zeregin du ideologiak Marxengan?",
+    "q": "«Gizakiek egiten dute historia, baina ez beraiek aukeratzen dituzten baldintzetan.» Zer esan nahi du Marxek?",
     "o": [
-     "Gizarte-ordena historiko bat natural eta bidezko gisa aurkezten du.",
-     "Neutroa eta zientifikoa da.",
-     "Ez ditu klaseak ukitzen.",
-     "Azken egia da."
+     "Gizon handi gutxi batzuek erabakitzen dutela historia.",
+     "Dena erabakita dagoela eta berdin dela guk zer egiten dugun.",
+     "Pertsona bakoitzak mundua alda dezakeela ahalegintzen bada.",
+     "Jaso ditugun harreman ekonomikoen barruan jarduten dugula."
     ],
-    "a": 0,
-    "fb": "Ideologiak ordena konkretu bat natural iduri arazten du, menderakuntza legitimatuz."
+    "a": 3,
+    "fb": "Jasotako ekoizpen-moduek, jabetzak eta klaseek aukera batzuk irekitzen dituzte eta beste batzuk ixten. Horregatik ez da determinismo mekaniko bat: ekintza badago, baina mugekin."
    }
   ]
  },
@@ -5181,8 +5181,8 @@ const QUIZZES = {
    {
     "q": "Zer da nihilismo pasiboa?",
     "o": [
-     "Balio berriak sortzeko aukera aktiboa.",
-     "Balio zaharren erorketaren aurrean etsipenean eta erosotasun txikian geratzea.",
+     "Balio zaharrak erori ondoren, azkenean balio berriak sortzeko aukera.",
+     "Balio zaharrak erortzen ikusten dituenaren etsipena eta erosotasuna.",
      "Tragedia greziarraren forma estetikoa.",
      "Lanaren produktuarekiko alienazioa."
     ],
@@ -5193,7 +5193,7 @@ const QUIZZES = {
     "q": "Zer da balioen transmutazioa?",
     "o": [
      "Moral kristaua osorik indartzea.",
-     "Balio zaharrak izen berriekin mantentzea.",
+     "Balio zaharrei eustea, baina izen berriekin eta hobeto azalduta.",
      "Bizitza ukatzen duten balioak gainditu eta balio berriak sortzea.",
      "Egia objektibo bakarra aurkitzea."
     ],
@@ -5244,7 +5244,7 @@ const QUIZZES = {
     "q": "Zer da errepresioa?",
     "o": [
      "Langileak bere produktua galtzea.",
-     "Balio zaharrak suntsitu eta berriak sortzea.",
+     "Balio zaharrak suntsitu eta haien ordez bizitza baieztatuko duten berriak sortzea.",
      "Eduki gatazkatsu bat kontzientziatik baztertzea, baina desagerrarazi gabe.",
      "Historia helburu bakar batera doala pentsatzea."
     ],
@@ -5265,8 +5265,8 @@ const QUIZZES = {
    {
     "q": "Zer gehitzen dio Ricoeurrek susmoaren maisuen irakurketari?",
     "o": [
-     "Marx, Nietzsche eta Freudek ez dutela inolako loturarik.",
-     "Susmoak esanahi faltsuak hausten dituela, baina interpretazio berreraikitzailea ere behar dela.",
+     "Marx, Nietzsche eta Freudek ez dutela inolako loturarik elkarrekin.",
+     "Susmoaren ondoren berreraikiko duen interpretazio bat behar dela.",
      "Kontzientzia beti gardena dela.",
      "Inkontzienteak ez duela kulturarekin zerikusirik."
     ],
@@ -5274,26 +5274,26 @@ const QUIZZES = {
     "fb": "Ricoeurrek gaineratzen du, esanahi faltsuak hautsi ondoren, susmoak zentzua berreraikiko duen hermeneutika bat behar duela."
    },
    {
-    "q": "Zergatik dira garrantzitsuak ametsak?",
+    "q": "Zertaz susmatzera garamatza hiru maisuetako bakoitzak?",
     "o": [
-     "Inkontzienterako sarbide bat dira.",
-     "Esanahi literala soilik dute.",
-     "Ez dute desioarekin loturarik.",
-     "Ekonomia azaltzen dute."
+     "Marxek, zientziaz; Nietzschek, arteaz; Freudek, familiaz.",
+     "Marxek, ekonomiaz; Nietzschek, moralaz; Freudek, kontzientziaz.",
+     "Marxek, moralaz; Nietzschek, ametsez; Freudek, ekonomiaz.",
+     "Marxek, erlijioaz; Nietzschek, politikaz; Freudek, maitasunaz."
     ],
-    "a": 0,
-    "fb": "Ametsek errepresatutako desioak agerian jartzen dituzte, mozorrotuta agertzen badira ere."
+    "a": 1,
+    "fb": "Pentsatzen dugunaren azpian interes ekonomikoak (Marx), bizitza ukatzen duten balioak (Nietzsche) eta ezagutzen ez ditugun desirak (Freud) daude."
    },
    {
-    "q": "Zer gehitzen die Ricoeurrek susmoaren maisuei?",
+    "q": "Norbait errudun sentitzen da zerbait desiratu izanagatik bakarrik. Freuden arabera, bere adimenaren zein atalek akusatzen du?",
     "o": [
-     "Mozorroa kentzeaz gain, interpretazio berreraikitzaile bat behar dela.",
-     "Ez dutela loturarik.",
-     "Kontzientzia gardena dela.",
-     "Inkontzienteak ez duela axola."
+     "Elloak, berehalako plazera bilatzen duenak.",
+     "Niak, kanpoko errealitatearekin tratatzen duenak.",
+     "Ametsak, ezkutuko desirak betetzen dituenak.",
+     "Superniak, ikasitako arauak gordetzen dituenak."
     ],
-    "a": 0,
-    "fb": "Ricoeurrek susmoaren ondoren zentzua berreraikiko duen hermeneutika bat eskatzen du."
+    "a": 3,
+    "fb": "Supernia geure egin ditugun arauak eta debekuak dira: horregatik zigor dezake, ezer egin ez bada ere."
    }
   ]
  },
@@ -5307,7 +5307,7 @@ const QUIZZES = {
     "o": [
      "Iraultzak ez duela antolakuntzarik behar.",
      "Kapitalismoa ekonomiarekin zerikusirik ez duen sistema dela.",
-     "Dominazioa kulturaren, zentzu komunaren eta baimen sozialaren bidez ere antolatzen dela.",
+     "Dominazioa kulturaren bidez ere antolatzen dela.",
      "Kultura beti botere-harremanetatik kanpo dagoela."
     ],
     "a": 2,
@@ -5328,7 +5328,7 @@ const QUIZZES = {
     "q": "Zer esan nahi du Marcuseren gizarte unidimentsionalak?",
     "o": [
      "Gizarteak dimentsio ekonomikorik ez duela.",
-     "Sistemak kritika eta oposizioa bere barruan xurgatzeko gaitasuna duela.",
+     "Sistemak bere barruan xurgatzen dituela kritika eta oposizioa.",
      "Desira beti askatzailea dela.",
      "Kultura industrialak subjektua automatikoki askatzen duela."
     ],
@@ -5340,7 +5340,7 @@ const QUIZZES = {
     "o": [
      "Kulturak ez duela desirarik moldatzen frogatzeko.",
      "Psikoanalisia ekonomia guztiz ordezkatzeko.",
-     "Desira eta errepresioa gizarte kapitalistaren antolaketan ere aztertzeko.",
+     "Gizarte kapitalistan desiraren errepresioa aztertzeko.",
      "Askatasuna kontsumo-aukeraren berdina dela defendatzeko."
     ],
     "a": 2,
@@ -5351,55 +5351,55 @@ const QUIZZES = {
     "o": [
      "Hizkuntzak ez duela politikan garrantzirik defendatzea.",
      "Demokrazia deliberatiboa baztertzea.",
-     "Arrazoia beti kontrol tekniko hutsa dela esatea.",
-     "Arrazoi komunikatiboa eta esfera publikoa teoria kritikoaren berreraikuntza gisa ulertzea."
+     "Arrazoia beti kontrol teknikoa dela eta beste ezer ezin duela egin esatea.",
+     "Teoria kritikoa arrazoi komunikatiboarekin eta esfera publikoarekin berregitea."
     ],
     "a": 3,
     "fb": "Habermasek arrazoi komunikatiboa eta esfera publikoa teoria kritikoaren berreraikuntza eta demokrazia deliberatibo baten oinarri gisa ulertzen ditu."
    },
    {
-    "q": "Zer gehitzen du Gramscik?",
+    "q": "Zer aurpegiratu zion Rosa Luxemburgek Lenini?",
     "o": [
-     "Menderatzea kulturaren, zentzu komunaren eta baimenaren bidez ere antolatzen dela.",
-     "Iraultzak ez duela antolakuntzarik behar.",
-     "Kultura neutrala dela.",
-     "Kapitalismoa ekonomiaren mende ez dagoela."
+     "Demokraziarik eta askatasunik gabe iraultzari traizio egiten zaiola.",
+     "Langile-klaseak gehiago aginduko duen buruzagi bat behar duela.",
+     "Kapitalismoa bere kabuz erori arte itxaron behar zela.",
+     "Iraultza hauteskundeen bidez bakarrik egin behar zela."
     ],
     "a": 0,
-    "fb": "Hegemonia kulturalarekin, Gramscik baimenaren bidezko menderatzea erakusten du."
+    "fb": "Luxemburgek ohartarazi zuen alderdi baten diktadurak iraultzari traizio egin ziezaiokeela, eta langileen berezko ekimena balioetsi zuen."
    },
    {
-    "q": "Zer kritikatzen dute Adornok eta Horkheimerrek arrazoi instrumentalarekin?",
+    "q": "Plataforma batek oso antzekoak diren mila telesail eskaintzen dizkizu eta aukeratzen duzula sentitzen duzu. Zer esango lukete Adornok eta Horkheimerrek?",
     "o": [
-     "Arrazoia kalkulura eta kontrolera murriztea, helburuak eztabaidatu gabe.",
-     "Kritika gehiegi.",
-     "Demokrazia deliberatiboa.",
-     "Arrazionaltasun komunikatiboa."
+     "Aurrerapena dela: kultura mundu guztiarengana iristen da azkenean.",
+     "Kultura-industria dela: askatasuna dirudi eta konformismoa sortzen du.",
+     "Arte kritikoa dela: telesailek norbere kabuz pentsatzen irakasten dute.",
+     "Arazo teknikoa dela: telesail gehiagorekin konpontzen da."
     ],
-    "a": 0,
-    "fb": "Arrazoi instrumentalak arrazoia eraginkortasunera murrizten du, kontrolaren zerbitzura."
+    "a": 1,
+    "fb": "Industria bihurtutako kulturak produktu estandarizatuak ematen ditu, subjektua kontsumitzaile pasibo bihurtzen du eta konformismoari askatasun-itxura ematen dio."
    },
    {
-    "q": "Zer da Marcuseren gizarte unidimentsionala?",
+    "q": "Zer proposatzen dio Popperrek gizarte perfektuaren errezeta agintzen duenari?",
     "o": [
-     "Kritika eta oposizioa xurgatzen dituen sistema bat, kontsumo bihurtuz.",
-     "Ekonomiarik gabeko gizarte bat.",
-     "Erabat aske den gizarte bat.",
-     "Kulturarik gabeko gizarte bat."
+     "Lehenbailehen aplika dezala, inori entzun gabe.",
+     "Itxaron dezala historiaren legeek ekarri arte.",
+     "Haren ordez, zuzendu daitezkeen erreforma txikiak egin ditzala.",
+     "Filosofoen esku utz dezala, gehiago baitakite."
     ],
-    "a": 0,
-    "fb": "Gizarte unidimentsionalak kritika bere baitan hartzen du eta salgai gisa neutralizatzen du."
+    "a": 2,
+    "fb": "Errezeta izatea sinesteak totalitarismora darama. Gizarte irekiak erreforma mailakatuekin egiten du aurrera, huts egiten badute zuzentzen diren esperimentuak bezala."
    },
    {
-    "q": "Zein da Habermasen ekarpena?",
+    "q": "Fanonen arabera, zer kentzen dio kolonialismoak herri bati, lurraz gain?",
     "o": [
-     "Arrazoi komunikatiboa eta esfera publikoa demokrazia deliberatiboaren oinarri gisa.",
-     "Gizarte unidimentsionala.",
-     "Arrazoi instrumentala.",
-     "Hegemonia kulturala."
+     "Besterik ez: dena konpontzen da lurraldea berreskuratzean.",
+     "Lan egiteko gogoa, independentziarekin itzultzen dena.",
+     "Antzinako erlijioa, atzerapenaren kausa baitzen.",
+     "Hizkuntza, bere buruaz duen irudia eta duintasuna."
     ],
-    "a": 0,
-    "fb": "Habermasek teoria kritikoa arrazoi komunikatibotik berreraikitzen du."
+    "a": 3,
+    "fb": "Kolonialismoa ez da atzerriko administrazio bat bakarrik: mundua bitan zatitzen du eta kolonizatuaren gorputzean eta adimenean ere markak uzten ditu."
    }
   ]
  },
@@ -5411,8 +5411,8 @@ const QUIZZES = {
    {
     "q": "Arendten arabera, zer da totalitarismoa?",
     "o": [
-     "Tirania klasikoaren bertsio gogor bat.",
-     "XX. mendeko botere politiko forma berria, ideologia totalizatzailean eta terrorean oinarritua.",
+     "Greziarrek jada ezagutzen zuten tiraniaren bertsio gogorrago bat.",
+     "Botere-forma berri bat, ideologian eta terrorean oinarritua.",
      "Demokraziaren forma zaharra.",
      "Kaos soziala."
     ],
@@ -5433,19 +5433,19 @@ const QUIZZES = {
    {
     "q": "Zein dira Arendten Vita activa-ren hiru forma?",
     "o": [
-     "Lana, kontsumoa, aisialdia.",
+     "Nekea, kontsumoa, aisialdia.",
      "Begetatiboa, sentikorra, arrazionala.",
-     "Lana, egitea, ekintza.",
+     "Nekea, lana, ekintza.",
      "Teoria, praktika, poesia."
     ],
     "a": 2,
-    "fb": "Vita activak hiru jarduera bereizten ditu: lana (mantentze biologikoa), obra (objektuen mundu bat sortzea) eta ekintza (besteekin hitzaren bidez jardutea)."
+    "fb": "Vita activak hiru jarduera bereizten ditu: nekea (mantentze biologikoa), lana (objektuen mundu bat sortzea) eta ekintza (besteekin hitzaren bidez jardutea)."
    },
    {
     "q": "Zergatik da garrantzitsua jaiotza (natalitatea) Arendten pentsamenduan?",
     "o": [
      "Bizi biologikoa soilik azaltzeko.",
-     "Gizakiak denboran zehar mugitzen direlako.",
+     "Gizaki guztiak denboran zehar mugitzen direlako.",
      "Heriotzaren logika gainditzeko.",
      "Berritasuna eta askatasuna posible egiten dituelako."
     ],
@@ -5455,35 +5455,35 @@ const QUIZZES = {
    {
     "q": "Nola bereizten ditu Arendtek boterea eta indarkeria?",
     "o": [
-     "Indarkeria beti boterearen oinarria da.",
+     "Boterea indarkeriatik sortzen da: besteak indarrez behar ditzakeenak agintzen du.",
      "Boterea jendeak elkarrekin ekitean sortzen da; indarkeria boterearen ordezkoa da.",
-     "Boterea indarkeriaren forma bat da.",
-     "Ez dago bereizketarik."
+     "Boterea Estatuak erabiltzen duen indarkeria da; indarkeria, partikularrena.",
+     "Boterea gobernariena da; indarkeria, matxinatzen direnena bakarrik."
     ],
     "a": 1,
     "fb": "Boterea elkarrekin jardutetik eta berdinen arteko akordiotik sortzen da; indarkeria boterea falta den lekuan agertzen da, haren ordezko gisa, inoiz ez haren oinarri gisa («Ekintza eta espazio publikoa» atala)."
    },
    {
-    "q": "Zer da totalitarismoa Arendtentzat?",
+    "q": "Auzokide batzuk biltzen dira, berdinen artean hitz egin eta elkarrekin erabakitzen dute. Arendtentzat, zein jarduera da?",
     "o": [
-     "XX. mendeko berrikuntza politiko bat, ideologia totalean eta izuan oinarritua.",
-     "Tirania klasiko bat.",
-     "Antzinako demokrazia.",
-     "Kaos soziala."
+     "Nekea: espeziea bizirik mantentzen du, jateak edo lo egiteak bezala.",
+     "Ekintza: besteekin hitzaren bidez jardutean agertzen da.",
+     "Lana: urte askotan iraungo duen objektu bat sortzen du.",
+     "Indarkeria: batzuek besteei ezartzen diete zer egin."
     ],
-    "a": 0,
-    "fb": "Totalitarismoa botere-forma berri bat da, ideologian eta izuan oinarritua."
+    "a": 1,
+    "fb": "Nekeak bizitza mantentzen du, lanak gauzen mundu bat sortzen du eta ekintza berdinen artean gertatzen da, hitzaren bidez, espazio publikoan."
    },
    {
-    "q": "Zer da «gaizkiaren banaltasuna»?",
+    "q": "Arendten arabera, zein bi fenomenok prestatu zioten bidea totalitarismoari?",
     "o": [
-     "Gaizkia pentsatzeari uko egitetik eta obedientziatik sor daitekeela.",
-     "Gaizkia nahita egindakoa eta muturrekoa dela.",
-     "Gaizkia jainkozkoa dela.",
-     "Gaizkia ezin dela saihestu."
+     "Antisemitismo modernoak eta inperialismoak.",
+     "Ilustrazioak eta emakumeen sufragioak.",
+     "Erdi Aroko kristautasunak eta gurutzadek.",
+     "Greziako demokraziak eta zuzenbide erromatarrak."
     ],
     "a": 0,
-    "fb": "Eichmannen kasuak gaizki burokratikoa erakusten du, pentsatu gabe."
+    "fb": "Batak juduak nazioaren etsaitzat seinalatu zituen; besteak mugarik gabeko hedapena eta arrazaren ideologia ekarri zituen."
    }
   ]
  },
@@ -5495,10 +5495,10 @@ const QUIZZES = {
    {
     "q": "Beauvoirren esaldi ospetsuaren arabera, \"emakume ez da jaiotzen, egiten da\". Zer esan nahi du?",
     "o": [
-     "Gizonezko subjektu unibertsalaren arabera definitutako bigarren mailako izaera.",
-     "Emakumeen boto eskubidea eta berdintasun juridikoa.",
-     "Generoa eraikuntza sozial eta kulturala dela, ez datu biologiko hutsa.",
-     "Askatasuna ez delako abstraktua, baizik eta baldintza material eta sozialek baldintzatua."
+     "Emakumeak ezkondu eta ama izan behar duela benetan emakume izateko.",
+     "Neskak sexurik gabe jaiotzen direla, eta heldutzean aukeratzen dutela.",
+     "Emakume izatea gizarteak eraikitzen duela, ez biologiak bakarrik.",
+     "Naturak emakume bihurtzen duela bakoitza, pubertarora iristean."
     ],
     "a": 2,
     "fb": "Esaldiak Beauvoirren tesi existentzialista laburbiltzen du: feminitatea ez da patu biologiko bat, kulturak, hezkuntzak eta erakundeek eraikitzen duten esanahi bat baizik («Emakumea eraikuntza historiko gisa» atala)."
@@ -5506,10 +5506,10 @@ const QUIZZES = {
    {
     "q": "Zer da \"bestea\" Beauvoirrentzat?",
     "o": [
-     "Askatasuna ez delako abstraktua, baizik eta baldintza material eta sozialek baldintzatua.",
-     "Emakumeen boto eskubidea eta berdintasun juridikoa.",
-     "Generoa eraikuntza sozial eta kulturala dela, ez datu biologiko hutsa.",
-     "Gizonezko subjektu unibertsalaren arabera definitutako bigarren mailako izaera."
+     "Emakume atzerritarra, komunitatekoa ez dena.",
+     "Independentzia ekonomikoa lortu duen emakumea.",
+     "Pertsona bakoitzaren kontzientzia moralari ematen dion izena.",
+     "Emakumea, gizonarekiko bigarren mailako izaki gisa ikusia."
     ],
     "a": 3,
     "fb": "Emakumea «Bestea» gisa definitu da, beti gizonarekiko neurtutako bigarren mailako alteritatea, gizona subjektu absolutu eta unibertsaltzat hartuta («Emakumea “Bestea” gisa» atala)."
@@ -5518,8 +5518,8 @@ const QUIZZES = {
     "q": "Nola bereizten ditu Beauvoirrek inmanentzia eta transzendentzia?",
     "o": [
      "Inmanentzia askatasuna da; transzendentzia zapalkuntza.",
-     "Inmanentzia errepikapena eta pasibotasuna da; transzendentzia etorkizunerantz gainditzeko gaitasuna.",
-     "Transzendentzia etxeko lana da; inmanentzia lana.",
+     "Inmanentzia errepikapena eta pasibotasuna da; transzendentzia, etorkizunerantz norbere burua gainditzea.",
+     "Transzendentzia etxeko lana da; inmanentzia, aldiz, etxetik kanpo soldatapean egiten den lana.",
      "Transzendentzia biologikoa da; inmanentzia kulturala."
     ],
     "a": 1,
@@ -5528,10 +5528,10 @@ const QUIZZES = {
    {
     "q": "Zergatik kritikatzen ditu Beauvoirrek ezkontza eta amatasuna?",
     "o": [
-     "Gizonei mesede egiten ez dietelako.",
-     "Naturalak direlako.",
+     "Gizonei mesederik egiten ez dietelako, haiekin askatasuna galtzen baitute.",
+     "Betebehar naturalak direlako eta legeek behar adina babesten ez dituztelako.",
      "Emakumearen dependentzia eta inmanentzia indartzen dituztelako.",
-     "Emakumea askatzen dutelako."
+     "Familian emakumeari gizonari baino botere handiagoa ematen diotelako."
     ],
     "a": 2,
     "fb": "Beauvoirrek ez ditu betebehar naturaltzat hartzen: ezkontzak mendekotasun ekonomikoa sortzen du eta zaintza-lanak emakumea isolatzen du, inmanentziara bultzatuz («Ezkontza, amatasuna eta etxeko lana» atala)."
@@ -5539,24 +5539,24 @@ const QUIZZES = {
    {
     "q": "Zer da Beauvoirren anbiguotasunaren etika?",
     "o": [
-     "Etika absolutuan oinarritua.",
-     "Emakumeak obeditzea eskatzen duela.",
-     "Etika ezinbestekoa ez dela.",
-     "Askatasuna egoeran negoziatu behar dela, besteen askatasuna errespetatuz."
+     "Arau absolutuen etika bat, edozein egoeratarako berdinak direnena.",
+     "Gehiengoaren ongia askatasunaren aurretik jartzen duen etika bat.",
+     "Epaitzeari uko egiten dion etika bat, denak berdin balio duelako.",
+     "Askatasunaren etika bat, egoeran kokatua, besteena errespetatzen duena."
     ],
     "a": 3,
     "fb": "Anbiguotasunaren etikak ez du formula itxirik aplikatzen: askatasuna egoera bakoitzean erabakitzen da, eta legitimoa da soilik besteen askatasuna ukatzen ez badu («libre izan nahi izatea besteak libre nahi izatea da»)."
    },
    {
-    "q": "Zer da «Bestea» Beauvoirren arabera?",
+    "q": "Beauvoirren arabera, zergatik kostatu zaie emakumeei beste talde zapaldu batzuei baino gehiago «gu» esatea?",
     "o": [
-     "Emakumea bigarren sexu gisa definitua, gizona subjektu gisa hartuta.",
-     "Eskubideen berdintasuna.",
-     "Boto-eskubidea.",
-     "Independentzia biologikoa."
+     "Politika eta bizitza publikoa interesatzen ez zitzaizkielako.",
+     "Legeek elkarrekin hitz egitea debekatzen zietelako.",
+     "Gizonen artean sakabanatuta bizi direlako, lurralde propiorik gabe.",
+     "Ia guztiak pozik zeudelako beren egoerarekin."
     ],
-    "a": 0,
-    "fb": "Emakumea «bestea» izan da gizonarekiko, subjektu absolutuarekiko."
+    "a": 2,
+    "fb": "Ez dute komunitate bereizi bat osatzen, historia edo lurralde batekin: gizateriaren erdia dira eta beren familiako edo klaseko gizonei lotuta bizi dira."
    }
   ]
  },
@@ -5568,7 +5568,7 @@ const QUIZZES = {
    {
     "q": "Zer esan nahi du Ortegaren \"ni naiz ni eta nire zirkunstantzia\" formulak?",
     "o": [
-     "Gizakia esentzia finko biologikoa dela soilik.",
+     "Gizakia esentzia finko bat dela, berdina edozein garaitan eta lekutan.",
      "Nia eta bizi-baldintza historiko-sozialak ezin direla banandu.",
      "Askatasuna ezinezkoa dela.",
      "Politika beti totalitarismoa dela."
@@ -5579,7 +5579,7 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten dira Sartre eta Ortega?",
     "o": [
-     "Sartrek determinismo biologikoa defendatzen du.",
+     "Sartrek zirkunstantzian kokatzen du askatasuna; Ortegak ez dela existitzen defendatzen du.",
      "Ortegak ez du bizitzari buruz hitz egiten.",
      "Sartrek askatasun erradikala azpimarratzen du; Ortegak askatasuna zirkunstantzian kokatzen du.",
      "Biek ukatzen dute gizakiak proiekturik duenik."
@@ -5591,20 +5591,20 @@ const QUIZZES = {
     "q": "Heideggerren Dasein kontzeptuak zer azpimarratzen du?",
     "o": [
      "Gizakia munduan dagoen eta bere izateaz galdetzen duen izakia dela.",
-     "Gizakiak ez du aurrez emandako izaera moral itxirik eta bere burua egin behar duela.",
-     "Aukera eta erantzukizuna ezin direlako erabat kanpora bota.",
-     "Subjektua ez dela isolatua, baizik eta egoera historiko batean kokatua."
+     "Gizakia mundutik bereizitako substantzia pentsatzaile bat dela.",
+     "Gizakia beste organismo bat baino ez dela, izateari buruzko galderarik gabea.",
+     "Gizakiak esentzia finko bat duela, behin betiko emana."
     ],
     "a": 0,
-    "fb": "Daseinak gizakia izendatzen du munduan dagoen eta, berezitasunez, bere izateaz galde dezakeen izaki gisa («Heidegger: Dasein» atala)."
+    "fb": "Daseinak gizakia izendatzen du munduan dagoen eta, berezitasunez, bere izateaz galde dezakeen izaki gisa («Heidegger: Dasein, izatea eta heriotzaranzko izatea» atala)."
    },
    {
     "q": "Sartreren existentziak esentziaren aurretik formula zer da?",
     "o": [
-     "Subjektua ez dela isolatua, baizik eta egoera historiko batean kokatua.",
+     "Gizakia gero garatzen duen esentzia batekin jaiotzen dela.",
      "Gizakia munduan dagoen eta bere izateaz galdetzen duen izakia dela.",
-     "Aukera eta erantzukizuna ezin direlako erabat kanpora bota.",
-     "Gizakiak ez du aurrez emandako izaera moral itxirik eta bere burua egin behar duela."
+     "Aukeratzea ezinezkoa dela, dena jaio aurretik erabakita dagoelako.",
+     "Gizakiak ez duela emandako izaerarik, eta bere burua egin behar duela."
     ],
     "a": 3,
     "fb": "Esan nahi du gizakia ez datorrela natura amaitu batekin: lehenik existitzen da, eta gero bere burua egiten du bere ekintzen bidez («Sartre: existentzia esentziaren aurretik dator» atala)."
@@ -5612,46 +5612,46 @@ const QUIZZES = {
    {
     "q": "Zergatik da askatasuna zama Sartrengan?",
     "o": [
-     "Gizakia munduan dagoen eta bere izateaz galdetzen duen izakia dela.",
-     "Aukera eta erantzukizuna ezin direlako erabat kanpora bota.",
-     "Gizakiak ez du aurrez emandako izaera moral itxirik eta bere burua egin behar duela.",
-     "Subjektua ez dela isolatua, baizik eta egoera historiko batean kokatua."
+     "Aukeratzea ezinezkoa delako eta dena zoriaren mende dagoelako.",
+     "Ezin diogulako aukeratzeari utzi, ezta erantzukizuna gainetik kendu ere.",
+     "Pertsona bakoitzaren esentzia jaio aurretik finkatuta dagoelako.",
+     "Gizarteak beti zigortzen duelako bere kabuz erabakitzen duena."
     ],
     "a": 1,
     "fb": "Askatasunak pisua du, aukera bakoitzaren erantzule garelako aitzakiarik gabe: libre izatera kondenatuta gaude, eta ezin dugu erantzukizun hori rol baten edo esentzia baten atzean utzi («Sartre» atala)."
    },
    {
-    "q": "Zer esan nahi du «ni neu naiz eta nire zirkunstantzia» esaldiak?",
+    "q": "Zer barne-borroka deskribatzen du Unamunok «bizitzaren sentimendu tragikoan»?",
     "o": [
-     "Nia eta bere egoera historiko-soziala bereiztezinak direla.",
-     "Nia esentzia finko bat dela.",
-     "Askatasuna ezinezkoa dela.",
-     "Zirkunstantziak ez duela axola."
+     "Aberats izan nahi duen pobrearena, aspertzen den aberatsaren aurka.",
+     "Plazera eskatzen duen desirarena, hura debekatzen duen betebeharraren aurka.",
+     "Itzultzen ez den iraganarena, beldurra ematen duen etorkizunaren aurka.",
+     "Hilezkortasuna ukatzen duen arrazoiarena, hura desiratzen duen bihotzaren aurka."
     ],
-    "a": 0,
-    "fb": "Ortegak nia bere zirkunstantzia zehatzari lotzen dio."
+    "a": 3,
+    "fb": "«Haragi eta hezurrezko» gizakiak badaki hilko dela eta ez du etsitzen: borroka horretan bizi da, konpondu ezinik."
    },
    {
-    "q": "Zer esan nahi du «existentziak esentziari aurrea hartzen dio» esaldiak?",
+    "q": "Nondik sortzen da absurdoa, Camusen arabera?",
     "o": [
-     "Gizakiak bere burua egiten duela, ez duela natura amaitu bat.",
-     "Aurretiazko esentzia finko bat dagoela.",
-     "Biologiak gizakia definitzen duela.",
-     "Gizakiak ez duela erabakitzen."
+     "Zientziak oraindik unibertsoa azaldu ez duelako.",
+     "Erantzuten ez duen mundu bati zentzua eskatzen diogulako.",
+     "Jendeak gehiegi hitz egin eta elkarri entzuten ez diolako.",
+     "Jainkoak galdera zailak egiten dituena zigortzen duelako."
     ],
-    "a": 0,
-    "fb": "Lehenik existitzen gara eta gero geure ekintzekin definitzen gara."
+    "a": 1,
+    "fb": "Absurdoa gure zentzu-egarriaren eta munduaren isiltasunaren arteko talkan dago. Camusen erantzuna ez da etsitzea, matxinada baizik: nork bere burua engainatu gabe bizitzea."
    },
    {
-    "q": "Zergatik da askatasuna zama bat Sartrengan?",
+    "q": "«Ni horrelakoa naiz, ez nuen aukerarik izan», dio norbaitek bere burua justifikatzeko. Zer pentsatuko luke Sartrek?",
     "o": [
-     "Aitzakiarik gabe, hautu bakoitzaren erantzule garelako.",
-     "Askatasuna existitzen ez delako.",
-     "Beti obeditu behar delako.",
-     "Erosotasuna ematen digulako."
+     "Zintzoa dela: bakoitza bere izaerarekin jaiotzen da.",
+     "Apala dela: besteek berari agintzen diotela aitortzen du.",
+     "Fede txarra dela: bere burua engainatzen du aske ez ikusteko.",
+     "Errealista dela: aberatsek bakarrik aukera dezakete."
     ],
-    "a": 0,
-    "fb": "Aske izatera kondenatuta gaude; hautu bakoitzak erantzule egiten gaitu."
+    "a": 2,
+    "fb": "Fede txarra nork bere burua engainatzea da, paper edo izaera baten preso balitz bezala ulertuz. Sartrerentzat beti dago aukera: ez aukeratzea ere aukeratzea da."
    }
   ]
  },
@@ -5666,7 +5666,7 @@ const QUIZZES = {
      "Zientziaren metodo unibertsala.",
      "Eguneroko bizitzako kontakizun txiki eta lokal bat.",
      "Historia eta ezagutza modu globalean legitimatzen duen kontakizun handia.",
-     "Errealitatea modu neutroan deskribatzen duen diskurtsoa."
+     "Errealitatea modu erabat neutroan deskribatzen duen diskurtsoa."
     ],
     "a": 2,
     "fb": "Metakontakizunak historia eta jakintza globalki legitimatzen dituzten kontakizun handiak dira (Ilustrazioa, Hegel, marxismoa), eta postmodernitateak haien sinesgarritasuna krisian jartzen du («Lyotard» atala)."
@@ -5674,10 +5674,10 @@ const QUIZZES = {
    {
     "q": "Zer esan nahi du Derridaren differance kontzeptuak?",
     "o": [
-     "Egiazko esanahia hitzen atzean ezkutatzen dela.",
+     "Egiazko esanahia hitzen atzean ezkutatzen dela, eta aurkitu egin behar dela.",
      "Hizkuntza eta mundua isomorfikoak direla.",
      "Esanahia erabileran datzala.",
-     "Esanahia ez dela inoiz guztiz presente, diferentzia eta atzerapen jokoan beti geratzen dela."
+     "Esanahia ez dagoela inoiz erabat presente: beti atzeratzen da."
     ],
     "a": 3,
     "fb": "Différance hitzak adierazten du zentzua ez dagoela inoiz erabat presente: beti geroratu eta atzeratu egiten da beste hitz batzuekiko diferentzien jokoan («Derrida: différance eta dekonstrukzioa» atala)."
@@ -5686,8 +5686,8 @@ const QUIZZES = {
     "q": "Zer azpimarratzen du Foucaulten botere / ezagutza loturak?",
     "o": [
      "Zientzia boteretik independentea dela.",
-     "Egia ere botere-egituren barruan ekoizten dela, ez dela inoiz neutroa.",
-     "Boterea goitik beherako aginte hutsa dela.",
+     "Egia ere botere-egituren barruan ekoizten dela.",
+     "Boterea agindu hutsa dela: batzuek agindu eta besteek obeditu egiten dute.",
      "Ezagutza beti askatzen duela, inoiz ez zapaltzen."
     ],
     "a": 1,
@@ -5698,7 +5698,7 @@ const QUIZZES = {
     "o": [
      "Egiazko errealitatea ezkutatzen duen itxura soila.",
      "Errealitatea modu fidagarrian islatzen duen zeinua.",
-     "Irudiak errealitatearen ordezko bihurtzen direnean sortzen den egoera, hipererrealitatea.",
+     "Irudiek errealitatea ordezten duten egoera.",
      "Artearen bidezko errealitatearen kritika."
     ],
     "a": 2,
@@ -5708,45 +5708,45 @@ const QUIZZES = {
     "q": "Zer esan nahi du Vattimoren \"pentsamendu ahulak\"?",
     "o": [
      "Zientzia eta teknologia baztertzen dituen pentsamendua.",
-     "Egia absolutuak bilatzen dituen pentsamendu sendo eta dogmatikoa.",
+     "Egia absolutuak eta betierekoak bilatzen dituen pentsamendua.",
      "Pentsamendu hutsala eta arduragabea.",
-     "Indar absolutuaren pretentsiorik gabeko pentsamendua, interpretazioa lehenesten duena."
+     "Oinarri absoluturik gabeko pentsamendua, interpretatzen duena."
     ],
     "a": 3,
     "fb": "«Ahulak» ez du banala esan nahi, indar absolutuaren asmorik gabea baizik: Vattimok oinarri metafisiko sendoei uko egiten die eta interpretazioari ematen dio lehentasuna («Vattimo: pentsamendu ahula» atala)."
    },
    {
-    "q": "Zer da Derridaren différance-a?",
+    "q": "Zer egiten du Derridaren dekonstrukzioak arrazoia/emozioa bezalako bikote batekin?",
     "o": [
-     "Esanahia inoiz ez dagoela erabat present, baizik eta atzeratua eta luzatua.",
-     "Zentzua finkoa dela.",
-     "Hizkuntza munduarekiko isomorfoa dela.",
-     "Esanahi bakar bat dagoela."
+     "Batak bestea agintzen duela erakusten du, eta ez naturaz.",
+     "Arrazoiak emozioak baino gehiago balio duela beti frogatzen du.",
+     "Bi hitzak ezabatzen ditu, inork berriro erabil ez ditzan.",
+     "Bietako zein agertu zen lehenago historian bilatzen du."
     ],
     "a": 0,
-    "fb": "Différance-ak adierazten du zentzua desberdintasunen jokoan atzeratzen dela."
+    "fb": "Dekonstruitzea ez da suntsitzea: bikote horietan ezkutatutako hierarkia argitara ateratzea da, eta eraikia dela erakustea."
    },
    {
-    "q": "Zer azpimarratzen du botere/jakintza loturak Foucaultengan?",
+    "q": "Kamera bat dago kalean eta ondo portatzen zara, agian itzalita egon arren. Foucaulten zein ideia erakusten du?",
     "o": [
-     "Egia botere-egituren barruan ekoizten dela.",
-     "Zientzia neutrala dela.",
-     "Boterea errepresiboa soilik dela.",
-     "Jakintzak beti askatzen duela."
+     "Errizoma: dena denarekin lotuta dago, erdigunerik gabe.",
+     "Simulakroa: irudiak errealaren lekua hartu du.",
+     "Erresistentzia: boterea dagoen lekuan, norbaitek aurre egiten dio.",
+     "Panoptikoa: zaindua dagoela uste duenak bere burua kontrolatzen du."
     ],
-    "a": 0,
-    "fb": "Foucaultentzat jakintza eta boterea bereiztezinak dira."
+    "a": 3,
+    "fb": "Benthamen kartzela idealean, presoak ez daki noiz begiratzen dioten. Foucaultek gure barrura sartzen den botere bat ikusten du hor."
    },
    {
-    "q": "Zer da Vattimoren «pentsamendu ahula»?",
+    "q": "Kritika postmodernoaren aurrean, zer defendatzen du Habermasek modernitateari buruz?",
     "o": [
-     "Indar absolutuari uko egitea eta interpretazioari lehentasuna ematea.",
-     "Pentsamendu hutsal bat.",
-     "Dogmatismoa.",
-     "Egia absolutuaren bilaketa."
+     "Amaitu dela eta tradiziora itzuli behar dela.",
+     "Proiektu osatugabe bat dela, jarraitzea merezi duena.",
+     "Engainua izan zela eta haren idealak ahaztea komeni dela.",
+     "Erabat bete dela eta ez duela hobekuntzarik onartzen."
     ],
-    "a": 0,
-    "fb": "Pentsamendu ahulak ez du oinarri sendorik bilatzen."
+    "a": 1,
+    "fb": "Habermas beldur da, irizpide komun guztiak desegiten badira, kritika ere euskarririk gabe geratuko ote den. Modernitateari elkarrizketaren bidez jarraitzea proposatzen du."
    }
   ]
  },
@@ -5759,7 +5759,7 @@ const QUIZZES = {
     "q": "Zer defendatzen zuen egiaztagarritasunaren irizpideak?",
     "o": [
      "Teoria guztiak egiazkoak direla nahikoa datu metatuz gero.",
-     "Enuntziatu batek zentzua izateko egiaztatzeko baldintzak izan behar dituela.",
+     "Enuntziatu batek egiazta daitekeenean bakarrik duela zentzua.",
      "Metafisika zientziaren adar gorena dela.",
      "Hizkuntzak ez duela garrantzirik filosofian."
     ],
@@ -5805,7 +5805,7 @@ const QUIZZES = {
      "Hitz guztiek esanahi poetikoa baino ez dutela.",
      "Hizkuntzak munduaren egitura logikoa irudika dezakeela.",
      "Zientziak ez duela zentzurik.",
-     "Arazo filosofiko guztiak politikoak direla."
+     "Arazo filosofiko guztiak, funtsean, politikoak direla."
     ],
     "a": 1,
     "fb": "Tractatuseko lehen Wittgensteinek isomorfismoa defendatzen du: zentzuzko proposizioak munduko gertakarien egitura logikoa irudikatzen du («Lehen Wittgenstein» atala)."
@@ -5831,7 +5831,7 @@ const QUIZZES = {
    {
     "q": "Zergatik da zaintzaren etika garrantzitsua?",
     "o": [
-     "Eskubide juridikoak alferrikakoak direla esaten duelako.",
+     "Eskubide juridikoak alferrikakoak direla eta ezabatu egin beharko liratekeela esaten duelako.",
      "Askatasuna soilik merkatuan gertatzen dela defendatzen duelako.",
      "Generoa naturala eta aldaezina dela frogatzen duelako.",
      "Autonomia abstraktuaren azpian interdependentzia eta lan ikusezina daudela erakusten duelako."
@@ -5842,10 +5842,10 @@ const QUIZZES = {
    {
     "q": "Zer aldarrikatzen zuen sufragismoak, lehen olatu feministaren barruan?",
     "o": [
-     "Generoa eraikuntza sozial eta kulturala dela, ez datu biologiko hutsa.",
+     "Etxeko lana gizonen eta emakumeen artean banatzea.",
      "Emakumeen boto eskubidea eta berdintasun juridikoa.",
-     "Gizonezko subjektu unibertsalaren arabera definitutako bigarren mailako izaera.",
-     "Askatasuna ez delako abstraktua, baizik eta baldintza material eta sozialek baldintzatua."
+     "Gizon eta emakume kategoriak desagerraraztea.",
+     "Emakumeen arteko arraza- eta klase-desberdintasunak aitortzea."
     ],
     "a": 1,
     "fb": "Lehen olatua Ilustrazioan sortzen da eta sufragismoraino iristen da; hark boto-eskubidean eta emakumeen berdintasun juridikoan zentratu zituen bere aldarrikapenak («Olatuak» kontzeptua)."
@@ -5854,7 +5854,7 @@ const QUIZZES = {
     "q": "Zer esan nahi du Butlerrentzat generoa performatiboa dela?",
     "o": [
      "Generoa boto eskubidearekin bakarrik lotzen dela.",
-     "Generoa datu biologiko finko eta naturala dela.",
+     "Generoa datu biologiko finkoa dela, pertsona bakoitzak jaiotzean dakarrena.",
      "Generoa arau eta errepikapen sozialen bidez etengabe sortzen dela.",
      "Generoa ekonomia-auzi hutsa dela."
     ],
@@ -5873,15 +5873,15 @@ const QUIZZES = {
     "fb": "Fraserrek dio genero-justiziak aldi berean baliabideen birbanaketa eta aitortza sinbolikoa eskatzen dituela, bata bestera murriztu gabe («Fraser: birbanaketa eta aitortza» atala)."
    },
    {
-    "q": "Zer esan nahi du generoa performatiboa dela Butlerrentzat?",
+    "q": "Sexua biologikoa omen da, eta generoa, kulturala. Zer objekzio jartzen dio Butlerrek banaketa horri?",
     "o": [
-     "Generoa arauen eta ekintzen errepikapenaren bidez ekoizten dela.",
-     "Generoa biologikoa eta finkoa dela.",
-     "Ekonomikoa soilik dela.",
-     "Jaiotzatikoa dela."
+     "Generoa ere biologikoa dela eta ezin dela aldatu.",
+     "Sexuak ez duela inolako garrantzirik gizartean.",
+     "Banaketa gizonek asmatu zutela XVIII. mendean.",
+     "Sexua ere ez dela datu neutro bat, kulturaren aurrekoa."
     ],
-    "a": 0,
-    "fb": "Performatibitateak erakusten du generoa egin egiten dela."
+    "a": 3,
+    "fb": "«Neska da» esateak ez du deskribatu bakarrik egiten: gorputz hori irakurtzeko arau batzuk aplikatzen ditu. Medikuntzak, legeak eta hizkuntzak ere sailkatu egiten dute."
    }
   ]
  },
@@ -5894,8 +5894,8 @@ const QUIZZES = {
     "q": "Zergatik da adimen artifiziala arazo filosofiko-politikoa?",
     "o": [
      "Teknologia guztia neutroa dela frogatzen duelako.",
-     "Datuen, boterearen, erantzukizunaren eta diskriminazioaren galderak irekitzen dituelako.",
-     "Filosofia iraganeko gaia dela erakusten duelako.",
+     "Datuak nork kontrolatzen dituen eta haien erantzulea nor den planteatzen duelako.",
+     "Filosofia iraganeko kontua dela eta jada inork behar ez duela frogatzen duelako.",
      "Ekologiarekin zerikusirik ez duelako."
     ],
     "a": 1,
@@ -5904,9 +5904,9 @@ const QUIZZES = {
    {
     "q": "Zer defendatzen du justizia klimatikoaren ikuspegiak?",
     "o": [
-     "Hazkunde mugagabea beti jasangarria dela.",
+     "Hazkunde mugagabea beti izango dela jasangarria.",
      "Naturak ez duela politikarik ukitzen.",
-     "Krisi ekologikoa eta desberdintasun sozialak batera aztertu behar direla.",
+     "Krisi ekologikoa eta desberdintasuna batera doazela.",
      "Klima arazo tekniko hutsa dela."
     ],
     "a": 2,
@@ -5916,7 +5916,7 @@ const QUIZZES = {
     "q": "Zer erakusten du globalizazioaren kritikak?",
     "o": [
      "Filosofiak ez duela zeresanik gaur egun.",
-     "Estatuek jada ez dutela inolako garrantzirik.",
+     "Estatuek jada ez dutela inolako garrantzirik munduko politikan.",
      "Desberdintasun guztiak desagertu direla.",
      "Ekonomia, komunikazioa eta boterea mundu mailan lotuta daudela."
     ],
@@ -5926,8 +5926,8 @@ const QUIZZES = {
    {
     "q": "Zer da modernitate likidoa Baumanentzat?",
     "o": [
-     "Industria iraultzaren fase tekniko bat.",
-     "Loturak eta egiturak ezegonkorrago bihurtzen diren gizarte egoera.",
+     "Industria-iraultzaren fase tekniko bat, lurrunarena.",
+     "Loturak eta erakundeak ezegonkorrak diren garaia.",
      "Naturaren eta kulturaren batasun klasikoa.",
      "Metafisika berri baten izena."
     ],
@@ -5946,37 +5946,37 @@ const QUIZZES = {
     "fb": "Chomskyk salatzen du hedabideek eta botere ekonomikoak iritzi publikoa moldatzen dutela, informazioa hautatuz eta markoak ezarriz («Chomsky: hizkuntza, boterea eta iritzi publikoa» atala)."
    },
    {
-    "q": "Zergatik da AA arazo filosofiko bat?",
+    "q": "Inork ez dizu agintzen, baina egunero gehiago errenditzea eskatzen diozu zeure buruari. Zer esango luke Byung-Chul Hanek?",
     "o": [
-     "Datuen, boterearen, erantzukizunaren eta diskriminazioaren galderak irekitzen ditu.",
-     "Teknologia neutrala delako.",
-     "Filosofia iraganekoa delako.",
-     "Ekologia ukitzen ez duelako."
+     "Zeure burua esplotatzen duzula eta askatasuna deitzen diozula.",
+     "Azkenean askea zarela: jada ez duzu nagusirik.",
+     "Alferra zarela: are gehiago eskatu beharko zenioke zeure buruari.",
+     "Izaera-kontua dela eta gizarteak ez duela eraginik."
     ],
     "a": 0,
-    "fb": "AA ez da neutrala: boterea eta erantzukizuna planteatzen ditu."
+    "fb": "Diziplina-gizartean debekuek agintzen zuten. Errendimenduarenean, agindua «zuk ahal duzu» da: norberarengandik dator eta nekean amaitzen da."
    },
    {
-    "q": "Zer da Baumanen modernitate likidoa?",
+    "q": "Bi herrialde berdin aberatsak dira, baina batean neskek ezin dute eskolara joan. Zer esango luke Nussbaumek?",
     "o": [
-     "Loturen eta erakundeen ezegonkortasuna eta prekarietatea.",
-     "Fase tekniko bat.",
-     "Natura-kultura batasuna.",
-     "Metafisika berri bat."
+     "Berdin bidezkoak direla, aberastasun bera dutelako.",
+     "Ezin direla alderatu, kultura bakoitza desberdina delako.",
+     "Ez direla berdin bidezkoak: benetako aukerek axola dute.",
+     "Bigarrena bidezkoagoa dela dirua hobeto gastatzen badu."
     ],
-    "a": 0,
-    "fb": "Likidoak forma gordetzen ez duena izendatzen du."
+    "a": 2,
+    "fb": "Gaitasunen ikuspegiak ez dio herrialde baten diruari bakarrik begiratzen, pertsona bakoitzak bizitza duina izateko dituen benetako aukerei baizik."
    },
    {
-    "q": "Zer azpimarratzen du Chomskyk hedabideei buruz?",
+    "q": "Zer esan nahi du «ekomendekoak» garela esateak?",
     "o": [
-     "Diskurtso publikoa interes jakinen arabera moldatzen dela.",
-     "Hedabideak neutralak direla.",
-     "Informazioa askea dela.",
-     "Politika hizkuntzaren mende ez dagoela."
+     "Naturak norbaitek zuzentzea behar duela.",
+     "Bizitza eta ekonomia planetaren mugen mende daudela.",
+     "Landako jendea bakarrik dagoela naturaren mende.",
+     "Teknologiak ura eta lurzorua alferrikakoak bihurtuko dituela."
     ],
-    "a": 0,
-    "fb": "Chomskyk baimenaren fabrikazioa salatzen du."
+    "a": 1,
+    "fb": "Ura, lurzorua, energia eta beste izaki bizidun batzuk behar ditugu. Horregatik ekonomia ezin da hazi planetak mugarik ez balu bezala."
    }
   ]
  },
@@ -6108,7 +6108,7 @@ const QUIZZES = {
      "Naturaren arkhé-a ura den ala ez.",
      "Hiriak iritziaren eta persuasioaren bidez justizia okertu dezakeela.",
      "Mitoa logosaren gainetik jarri behar dela.",
-     "Ezagutza zentzumenen bidez bakarrik lortzen dela."
+     "Ezagutza zentzumenen bidez bakarrik lortzen dela, eta inoiz ez arrazoiaren bidez."
     ],
     "a": 1,
     "fb": "Hiriak justuena kondenatzeak Platoni planteatzen dio politikak, iritzi aldakorraren eta pertsuasioaren esku utzita, justizia oker dezakeela."
@@ -6117,7 +6117,7 @@ const QUIZZES = {
     "q": "Zer da Ideia Platonentzat?",
     "o": [
      "Zentzumenen bidez ikusten den objektu fisikoa.",
-     "Pertsona bakoitzaren iritzi subjektiboa.",
+     "Pertsona bakoitzak inguruko gauzez osatzen duen iritzia.",
      "Gauzen forma unibertsal, aldaezin eta inteligiblea.",
      "Hiriak aldatzen duen lege konbentzionala."
     ],
@@ -6174,7 +6174,7 @@ const QUIZZES = {
      "Begetatiboa, sentikorra eta arrazionala.",
      "Arrazionala, suminkorra eta irrikatsua.",
      "Pentsatzailea, hedatua eta jainkozkoa.",
-     "Lana, lanketa eta ekintza."
+     "Nekea, lana eta ekintza."
     ],
     "a": 1,
     "fb": "Platonek arima arrazionala (burua, gobernatu behar duena), suminkorra (bularra, adorea) eta irrikatsua (sabela, desirak) bereizten ditu."
@@ -6193,24 +6193,24 @@ const QUIZZES = {
    {
     "q": "Zer sinbolizatzen du presoak kobazulotik argirantz egiten duen irteerak?",
     "o": [
-     "Arimaren igoera Ideien eta Ongiaren Ideiaren ezagutzarantz.",
+     "Arimaren igoera, Ideiak eta Ongia ezagutu arte.",
      "Ezjakintasunerantz jaistea.",
-     "Gehiengoaren iritziari men egitea.",
+     "Jakintsua gehiengoaren iritziaren mende jartzea, hura onartuz.",
      "Hezkuntza oro alde batera uztea."
     ],
     "a": 0,
     "fb": "Argirako igoerak hezkuntza (paideia) irudikatzen du, arimaren igoera gisa itzalen mundutik mundu adigarrira eta Ongira (Eguzkia) arte."
    },
    {
-    "q": "Zer arazo politiko planteatzen dio Platoni Sokratesen kondenak?",
+    "q": "Norbaitek gauza eder asko ikusten ditu eta edertasuna hori baino ez dela uste du. Zer esango lioke Platonek?",
     "o": [
-     "Filosofia hiri orotatik aldendu behar dela.",
-     "Hiria, iritziaren eta limurtzearen esku utzita, justizia oker dezakeela.",
-     "Atenasko demokrazia perfektua zela.",
-     "Politika ezabatu behar dela."
+     "Arrazoi duela: ikusten eta ukitzen dena bakarrik existitzen da.",
+     "Edertasuna gustu bat dela eta bakoitzak berea duela.",
+     "Gauza ederrak eta Edertasuna, aldatzen ez dena, nahasten dituela.",
+     "Gauza ederrei begiratzeari utzi behar diola, engainatzen dutelako."
     ],
-    "a": 1,
-    "fb": "Gizonik zuzenenaren kondenak Platoni erakusten dio iritzi aldakorrak eta limurtzeak gidatutako politika batek justizia kondena dezakeela; hortik gobernatzeko jakintza baten beharra."
+    "a": 2,
+    "fb": "Gauza ederrak aldatu eta desagertu egiten dira; Edertasunaren Ideia, ez. Ikusten dugun edertasuna harenganaino igotzeko lehen urratsa izan daiteke, Oturuntza-k kontatzen duen bezala."
    }
   ]
  },
@@ -6258,7 +6258,7 @@ const QUIZZES = {
      "Zentzumenak erabat baztertuz.",
      "Ideien mundua gogoratuz.",
      "Esperientziatik, abstrakzioz eta logikaz.",
-     "Mitoei kritikarik gabe jarraituz."
+     "Mitoei inolako kritikarik gabe jarraituz."
     ],
     "a": 2,
     "fb": "Aristotelesentzat ezagutza esperientzia sentigarritik abiatzen da eta, abstrakzioaren eta logikaren bidez, egitura orokorrak atzematen ditu."
@@ -6269,7 +6269,7 @@ const QUIZZES = {
      "Ezagutza oro Ideien mundua gogoratzea delako.",
      "Arima gorputzetik guztiz bereizita dagoelako.",
      "Zoriontasuna plazer pribatu hutsa delako.",
-     "Bizitza ona polisaren baldintzetan eta bertutearen heziketan garatzen delako."
+     "Bizitza ona eta bertutea polisaren barruan garatzen direlako."
     ],
     "a": 3,
     "fb": "Etika eta politika bereizezinak dira, bizitza ona eta bertutea polisak eskaintzen dituen baldintzetan eta hezkuntzan bakarrik lantzen direlako."
@@ -6288,8 +6288,8 @@ const QUIZZES = {
    {
     "q": "Zer da Aristotelesen «motor ibilgea»?",
     "o": [
-     "Aldaketaren lehen printzipioa, higitu gabe dena kausa final gisa erakartzen duen ekintza hutsa.",
-     "Zoriz higitzen den substantzia material bat.",
+     "Aldaketaren lehen printzipioa, mugitu gabe dena erakartzen duena.",
+     "Zoriz bere burua mugitzen duen substantzia material soil bat.",
      "Transmigratzen duen arima hilezkorra.",
      "Planeten mugimendu zirkularra."
     ],
@@ -6299,8 +6299,8 @@ const QUIZZES = {
    {
     "q": "Aristotelesen arabera, zertan datza bertute etikoa?",
     "o": [
-     "Bi bizioren arteko (gehiegikeria eta gabezia) erdiko puntua den ohitura batean, zuhurtziak zehaztua.",
-     "Ideien mundua kontenplatzean.",
+     "Erdibidea zuhurtziaz aukeratzeko ohituran.",
+     "Ideiak kontenplatzean eta bizitza komunetik aldentzean.",
      "Grinei azterketarik gabe obeditzean.",
      "Ekintza arbitrarioen errepikapenean."
     ],
@@ -6308,15 +6308,15 @@ const QUIZZES = {
     "fb": "Bertute etikoa ohitura hautatzaile bat da, gehiegikeriaren eta gabeziaren arteko erdiko puntua aukeratzen duena, zuhurtziak (phrónesis) zehazten duen neurria."
    },
    {
-    "q": "Zer zentzutan kritikatzen du Aristotelesek Ideiak gauzetatik «aparte» kokatzea?",
+    "q": "Adiskidetasun hauetatik, zein da Aristotelesentzat perfektuena?",
     "o": [
-     "Horrek errealitatearen ezagutza errazten duela.",
-     "Errealitatea bikoizten duela azaldu gabe, mundu paralelo bat gehituz.",
-     "Zientzia zorrotzagoa egiten duela.",
-     "Fedea eta arrazoia adiskidetzen dituela."
+     "Direnagatik, bertuteagatik, elkar maite dutenena.",
+     "Negozioetan elkarri lagundu eta irabazten ateratzen direnena.",
+     "Elkarrekin daudenean asko dibertitzen direnena.",
+     "Denari buruz beti gauza bera pentsatzen dutenena."
     ],
-    "a": 1,
-    "fb": "Aristotelesentzat, formak gauzetatik bereizitako mundu batean jartzeak errealitatea bikoiztu egiten du: forma gauza konkretuan bertan ulertu behar da."
+    "a": 0,
+    "fb": "Badira onuragatiko eta plazeragatiko adiskidetasunak, baina onura edo dibertsioa falta denean amaitzen dira. Bertutetik sortzen denak bestea berez maite du."
    }
   ]
  },
@@ -6330,7 +6330,7 @@ const QUIZZES = {
     "o": [
      "Forma gauzetan bertan bakarrik dagoela.",
      "Ezagutza sendoaren objektuak Ideia aldaezinak direla.",
-     "Substantzia akzidenteen batura dela.",
+     "Substantzia hautematen ditugun akzidenteen batura dela.",
      "Esperientzia hutsa nahikoa dela zientziarako."
     ],
     "a": 1,
@@ -6340,7 +6340,7 @@ const QUIZZES = {
     "q": "Zer kritikatzen dio Aristotelesek Platoni?",
     "o": [
      "Substantzia gauzetan kokatzen duela.",
-     "Aldaketa gehiegi baloratzen duela.",
+     "Gehiegi baloratzen dituela aldaketa eta zentzumenen datuak.",
      "Ideiak gauzetatik aparte kokatzeak errealitatea bikoizten duela.",
      "Esperientziatik abiatzen dela."
     ],
@@ -6352,7 +6352,7 @@ const QUIZZES = {
     "o": [
      "Gobernariak filosofoak izan behar direla.",
      "Ezagutza oro oroitzapena dela.",
-     "Mundu sentigarrira ez dela aztertu behar.",
+     "Mundu sentigarriak ez duela azterketarik merezi, etengabe aldatzen delako.",
      "Formak gauzetan bertan ulertu behar direla."
     ],
     "a": 3,
@@ -6405,35 +6405,35 @@ const QUIZZES = {
    {
     "q": "Zergatik da arazotsua «errealitatearen bikoizketa» bat?",
     "o": [
-     "Beharrik gabe mundu bat gehitzen duelako eta Ideien eta gauzen arteko lotura azaltzen ez duelako.",
+     "Mundu bat gehitzen duelako, gauzekin duen lotura azaldu gabe.",
      "Matematika korapilatzen duelako.",
      "Hezkuntza ezinezko bihurtzen duelako.",
-     "Esperientzia ezabatzen duelako."
+     "Zentzumenek ematen dutena bakarrik aztertzera behartzen duelako."
     ],
     "a": 0,
     "fb": "Ideiak gauzetatik aparte bizi badira, zaila da azaltzea nola parte hartzen edo imitatzen duten: errealitatea bikoiztu egiten da, izatearen eta bilakaeraren arazoa konpondu beharrean."
    },
    {
-    "q": "Zer kontraste dago igoera dialektikoaren eta abstrakzioaren bidearen artean?",
+    "q": "Aristotelesentzat, hauetako zein da lehen substantzia bat?",
     "o": [
-     "Lehenengoa sentigarritik Ideietara igotzen da; bigarrena esperientziatik abiatzen da forma gauzan bertan atzemateko.",
-     "Biek esperientzia ukatzen dute.",
-     "Lehenengoa enpirikoa da eta bigarrena, mistikoa.",
-     "Biek formak aparteko mundu batean kokatzen dituzte."
+     "Kolore marroia, zaldi askotan dagoena.",
+     "Zaldiaren Ideia, beste mundu batean bizi dena.",
+     "Altuagoa izatea, zaldiak alderatzean esaten dena.",
+     "Aurrean dudan zaldi zehatz hau."
     ],
-    "a": 0,
-    "fb": "Platonek Ideietarako igoera dialektiko bat proposatzen du; Aristotelesek, aldiz, esperientziatik abiatzea eta gauza konkretuan datzan forma abstraitzea."
+    "a": 3,
+    "fb": "Lehen substantziak gauza zehatzak dira. Kolorea, tamaina edo erlazioak haien mende daude: substantzia bati buruz esaten dira."
    },
    {
-    "q": "Zer esan nahi du forma «gauzetan beretan» ulertzeak, «bere baitan» ulertzearen aldean?",
+    "q": "Parmenidesek aldaketa ukatzen zuen. Nola azalduko luke Aristotelesek hazi bat zuhaitz bihurtzea?",
     "o": [
-     "Esentzia izaki konkretuan aurkitzen dela, ez mundu bereizi batean.",
-     "Esentzia inon ez dela aurkitzen.",
-     "Esentzia bakoitzaren iritzia besterik ez dela.",
-     "Forma erabat subjektiboa dela."
+     "Potentzian zuhaitz izatetik ekintzan izatera igarotzen da.",
+     "Existitzeari uzten dio eta ezerezetik zuhaitz bat ateratzen da.",
+     "Lehendik ezagutzen zuen zuhaitzaren Ideia gogoratzen du.",
+     "Aldatzen dela dirudi, baina zentzumenek engainatzen dute."
     ],
     "a": 0,
-    "fb": "Kontrapuntu aristotelikoak forma izaki konkretuaren egitura gisa aztertzen du (materia+forma), formak mundu adigarri bereizi batean kokatzen dituen eredu platonikoaren aurrean."
+    "fb": "Aldatzea ez da ezerezetik izatera igarotzea, gauzak lehendik zuen aukera bat erreal bihurtzea baizik."
    }
   ]
  },
@@ -6457,7 +6457,7 @@ const QUIZZES = {
     "q": "Zer da justizia Platonentzat?",
     "o": [
      "Zentzumenetatik hasten den ezagutza.",
-     "Gehiegikeriaren eta gabeziaren arteko kalkulu matematikoa.",
+     "Hiritar bakoitzak besteek adina jasotzea, inolako alderik gabe.",
      "Arimaren eta hiriaren atal bakoitzak bere funtzioa ordenaz betetzea.",
      "Gobernu-formen sailkapena."
     ],
@@ -6468,7 +6468,7 @@ const QUIZZES = {
     "q": "Aristotelesentzat bertutea nola lantzen da?",
     "o": [
      "Plazer guztiak bilatuz.",
-     "Ideien mundua gogoratuz bakarrik.",
+     "Arimak kontenplatu zuen Ideien mundua gogoratuz.",
      "Zigor politikoaren bidez soilik.",
      "Ohituraren eta ekintza zuzenen errepikapenaren bidez."
     ],
@@ -6502,7 +6502,7 @@ const QUIZZES = {
     "o": [
      "Gaizkia komeni denaren ezjakintasunagatik egiten dela.",
      "Gaizki jokatzen duena berreskuraezina dela.",
-     "Bertutea berezko dohain bat dela.",
+     "Bertutea irakatsi ezin den dohain natural bat dela.",
      "Plazera helburu bakarra dela."
     ],
     "a": 0,
@@ -6512,7 +6512,7 @@ const QUIZZES = {
     "q": "Zer harreman du zuhurtziak erdibidearekin?",
     "o": [
      "Zuhurtziak zehazten du zein den erdibide zuzena egoera konkretu bakoitzean.",
-     "Zuhurtziak edozein erdibide ezabatzen du.",
+     "Zuhurtziak erdibidea ezabatzen du, eta beti seguruena aukeratzen du.",
      "Biak gorputzaren bertuteak dira.",
      "Zuhurtziak aukera arrazionala kontraesaten du."
     ],
@@ -6522,32 +6522,32 @@ const QUIZZES = {
    {
     "q": "Nola eskuratzen dute gizakiek bertutea Sokratesen arabera?",
     "o": [
-     "Aberastasunaren edo leinuaren bidez.",
+     "Jaiotzen diren familiaren aberastasunaren eta leinuaren bidez.",
      "Ezagutzaren eta norberaren ideien azterketa arrazionalaren bidez.",
-     "Inposizio politikoaren bidez.",
-     "Tradizioarekiko obedientzia itsuaren bidez."
+     "Gobernariak ezartzen dituen zigorren beldurraren bidez.",
+     "Beren hiriko legeak eta tradizioa obedituz."
     ],
     "a": 1,
     "fb": "Sokratesentzat bertutea ez da jaiotzako dohain bat, ezagutzaren fruitua baizik: hausnartuz eta norberaren ideiak aztertuz ikasten da."
    },
    {
-    "q": "Zer da «bizitza ona» (eudaimonia) Aristotelesentzat?",
+    "q": "Badakizu zerbaitek kalte egiten dizula eta hala ere egiten duzu. Nola azaltzen dute Sokratesek eta Aristotelesek?",
     "o": [
-     "Gorputzaren une bateko plazer bat.",
-     "Arimaren jarduera, bertutearen araberakoa, bizitza osoan zehar.",
-     "Grina guztien betetzea.",
-     "Komunitateko bizitza erabat saihestea."
+     "Sokratesek: desirak garaitu zaitu; Aristotelesek: ez zenekien benetan.",
+     "Sokratesek: ez zenekien benetan; Aristotelesek: desirak garaitu zaitu.",
+     "Biek: jainkoek bultzatu zaituzte hori egitera.",
+     "Biek: inork ezin dio utzi gustatzen zaiona egiteari."
     ],
     "a": 1,
-    "fb": "Eudaimonia da bere buruarengatik bilatzen den azken helburua: bizitza betea, arimaren jarduera arrazoiaren eta bertutearen araberakoa bizitza osoan zehar."
+    "fb": "Sokratesek borondatearen ahultasuna ukatzen du: gaizki jokatzen duena oker dago. Aristotelesek onartu egiten du (akrasia): hoberena zer den jakin eta desirari amore eman dakioke; horregatik hezi behar da izaera."
    },
    {
     "q": "Zer dira bertute dianoetikoak Aristotelesen arabera?",
     "o": [
      "Adimenaren perfekzioak, irakaskuntzaren bidez ikasten direnak.",
-     "Gorputzaren ohiturak.",
-     "Erretorikaren arauak.",
-     "Nahimenaren bertuteak."
+     "Ekintza onak errepikatuz eskuratzen diren izaerako ohiturak.",
+     "Batzarrean konbentzitzeko erretorikaren arauak.",
+     "Jainkoek pertsona batzuei bakarrik ematen dizkieten dohainak."
     ],
     "a": 0,
     "fb": "Dianoetikoek arrazoia hobetzen dute (jakinduria, zuhurtzia) eta irakatsi egiten dira."
@@ -6562,7 +6562,7 @@ const QUIZZES = {
    {
     "q": "Zer lotzen ditu Platonen hiri justuaren teoriak?",
     "o": [
-     "Ekintza* eta potentzia.",
+     "Ekintza eta potentzia.",
      "Esperientzia eta abstrakzioa.",
      "Arimaren ordena eta polisaren egitura.",
      "Plazera eta ataraxia."
@@ -6574,7 +6574,7 @@ const QUIZZES = {
     "q": "Zergatik da garrantzitsua filosofo-gobernaria Platonentzat?",
     "o": [
      "Legeak alferrikakoak direlako beti.",
-     "Gehiengoak beti egia dakielako.",
+     "Gehiengoak beti dakielako egia, eta norbaitek obeditu egin behar diolako.",
      "Politika etikatik banatu behar delako.",
      "Hiriaren gobernuak Ongia ezagutzen duen gidaritza behar duelako."
     ],
@@ -6584,7 +6584,7 @@ const QUIZZES = {
    {
     "q": "Zer esan nahi du Aristotelesek gizakia animalia politikoa dela esatean?",
     "o": [
-     "Gizakia bakarrik bizi behar dela.",
+     "Gizakia beldurragatik eta itun batengatik bakarrik bizi dela gizartean.",
      "Gizakia komunitatean eta deliberazioan garatzen dela.",
      "Politika naturaren aurkakoa dela.",
      "Gobernu-forma guztiak berdinak direla."
@@ -6608,7 +6608,7 @@ const QUIZZES = {
     "o": [
      "Ohore militarraren gobernua.",
      "Pertsona bakar baten botere absolutua.",
-     "Aberatsen gobernu pribatua.",
+     "Beren onura bilatzen duten aberatsen gobernua.",
      "Askoren gobernu zuzena, legearen eta interes komunaren arabera."
     ],
     "a": 3,
@@ -6628,10 +6628,10 @@ const QUIZZES = {
    {
     "q": "Zein da errepublikaren (politeia) forma okerra Aristotelesen arabera?",
     "o": [
-     "Timokrazia.",
+     "Timokrazia, ohorea bilatzen dutenen gobernua.",
      "Demokrazia, eskuliburuek demagogia deitu ohi dutena.",
-     "Aristokrazia.",
-     "Monarkia."
+     "Oligarkia, aberatsek beren interesaren alde egiten duten gobernua.",
+     "Tirania, bakar batek bere onurarako egiten duen gobernua."
     ],
     "a": 1,
     "fb": "Aristotelesentzat, errepublika (politeia) ongi komuna bilatzen duen askoren gobernua da; haren forma okerra, pobreen interesa baino bilatzen ez duena, demokrazia da."
@@ -6641,7 +6641,7 @@ const QUIZZES = {
     "o": [
      "Ezegonkortasunaren iturria da.",
      "Ez du zerikusirik politikarekin.",
-     "Tiranien jatorria da.",
+     "Tiranien jatorria da, aberatsen inbidia duelako.",
      "Muturrak saihesten dituen orekaren oinarria da."
     ],
     "a": 3,
@@ -6650,8 +6650,8 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten da Platonen hiri ideala Aristotelesek aztertutakotik?",
     "o": [
-     "Platonek utopia bat diseinatzen duela eta Aristoteles benetako polisen behaketatik abiatzen dela.",
-     "Aristotelesek ere utopia bat diseinatzen duela.",
+     "Platonek utopia bat diseinatzen duela eta Aristotelesek benetako polisak behatzen dituela.",
+     "Platonek bere garaiko polisak deskribatzen dituela eta Aristotelesek utopia bat diseinatzen duela.",
      "Platon behaketa enpirikotik abiatzen dela.",
      "Biek filosofoaren funtzioa ukatzen dutela."
     ],
@@ -6662,7 +6662,7 @@ const QUIZZES = {
     "q": "Zergatik bultzatzen du Sokratesen kondenak Platon ordena politiko zuzen bat bilatzera?",
     "o": [
      "Atenasko demokrazia berarentzat eredu perfektua izan zelako.",
-     "Hiriak, iritziak eta limurtzeak gidatuta, gizonik zuzenena hil ahal izan zuelako.",
+     "Hiriak, iritziak gidatuta, gizonik zuzenena hil zuelako.",
      "Hezkuntza oro ezabatu nahi zuelako.",
      "Filosofia gutxiesten zuelako."
     ],
@@ -6673,7 +6673,7 @@ const QUIZZES = {
     "q": "Zer bi esperientzia kontatzen ditu Platonek VII. gutunean bere garaiko politikarekiko mesfidantza azaltzeko?",
     "o": [
      "Gerra Medikoetako garaipena eta Periklesen heriotza.",
-     "Hogeita Hamar Tiranoen gobernu bortitza eta berrezarritako demokraziak Sokratesi ezarritako kondena.",
+     "Hogeita Hamar Tiranoen gobernua eta Sokratesen kondena.",
      "Egiptora egindako bidaia eta Espartan egindako egonaldia.",
      "Lizeoaren sorrera eta Alexandroren heriotza."
     ],
@@ -6694,7 +6694,7 @@ const QUIZZES = {
    {
     "q": "Platonen arabera, zergatik erortzen da oligarkia?",
     "o": [
-     "Gerlariek ohorea bilatzen dutelako.",
+     "Gerlariek ohorea bilatzen dutelako eta hiriaren defentsa bertan behera uzten dutelako.",
      "Hiria bitan zatitzen delako, aberatsak eta pobreak, eta pobreak matxinatzen direlako.",
      "Filosofoek hezkuntza zabartzen dutelako.",
      "Tirano batek kanpotik konkistatzen duelako."
@@ -6705,8 +6705,8 @@ const QUIZZES = {
    {
     "q": "Zer erakusten du Aristotelesek gonbidatu bakoitzak plater bat daraman bazkariaren adibidearekin?",
     "o": [
-     "Jabetzak komuna izan behar duela.",
-     "Askok, elkarrekin, gutxi batzuek baino hobeto epai dezaketela, nahiz eta haietako bat bera ere bikaina ez izan bakarka.",
+     "Lurraren eta janariaren jabetzak komuna izan behar duela.",
+     "Askok elkarrekin gutxi batzuek baino hobeto epai dezaketela.",
      "Erregimenik onena tirania dela.",
      "Familia polisa baino lehenagokoa dela."
     ],
@@ -6723,10 +6723,10 @@ const QUIZZES = {
    {
     "q": "Zein da helenismoaren ezaugarri nagusietako bat?",
     "o": [
-     "Polisaren erreferentzia ahultzea eta kosmopolitismoa indartzea.",
+     "Polisa ahultzea eta kosmopolitismoa indartzea.",
      "Hiri idealaren teoria soilik garatzea.",
      "Mitoaren azalpen poetikoa lehenestea.",
-     "Filosofia presokratikora itzultzea soilik."
+     "Presokratikoen naturaren filosofiara itzultzea."
     ],
     "a": 0,
     "fb": "Helenismoaren ezaugarriak dira polisa erreferentzia gisa ahultzea eta horizonte kosmopolita baten gorakada."
@@ -6735,9 +6735,9 @@ const QUIZZES = {
     "q": "Zer bilatzen du epikureismoak?",
     "o": [
      "Botere politiko zuzena lortzea.",
-     "Ataraxia, desiren neurritasunaren eta beldurren gainditzearen bidez.",
+     "Ataraxia: desirak neurtzea eta beldurrak gainditzea.",
      "Pasio guztiak indartzea.",
-     "Ziurtasun absolutu metafisikoa lortzea."
+     "Munduaren jatorriari eta amaierari buruzko ziurtasun absolutua."
     ],
     "a": 1,
     "fb": "Epikureismoak ataraxia edo lasaitasuna bilatzen du, desirak neurtuz eta beldurrak uxatuz, batez ere jainkoekiko eta heriotzarekiko beldurrak."
@@ -6746,7 +6746,7 @@ const QUIZZES = {
     "q": "Estoikoen arabera, non dago askatasunaren gakoa?",
     "o": [
      "Edozein iritzi berdin onartzean.",
-     "Plazer guztiak pilatzean.",
+     "Desiratzen dugun guztia lortzean, inoren mende egon gabe.",
      "Gure esku dagoena eta ez dagoena bereiztean.",
      "Polis txiki batera itzultzean."
     ],
@@ -6756,7 +6756,7 @@ const QUIZZES = {
    {
     "q": "Zer da epojé?",
     "o": [
-     "Naturaren lau elementuen nahasketa.",
+     "Naturaren lau elementuak elkarrekin nahastea.",
      "Arima hilezkorra gogoratzea.",
      "Hiriaren gobernu aristokratikoa.",
      "Epaia etetea, ziurtasun dogmatikoen aurrean."
@@ -6770,7 +6770,7 @@ const QUIZZES = {
      "Platonen Akademia han sortu zelako.",
      "Jakintza, zientzia eta kultura kosmopolita antolatu zituelako.",
      "Sokrates han epaitu zutelako.",
-     "Filosofia klasikoa han erabat desagertu zelako."
+     "Filosofia klasikoa han erabat eta betiko desagertu zelako."
     ],
     "a": 1,
     "fb": "Alexandriak garrantzia du jakintza kosmopolitaren sinbolo gisa: haren Liburutegiak eta Museoak zientzia eta kultura antolatu zituzten mundu zabalago batean."
@@ -6802,7 +6802,7 @@ const QUIZZES = {
     "o": [
      "Gizaki guztiak mundu beraren hiritarrak dira.",
      "Hiri bakoitza mundu itxi bat da.",
-     "Jakintsuek soilik dute aberria.",
+     "Greziarrak bakarrik dira hiritarrak; gainerako herriak atzerritarrak dira.",
      "Hiritartasuna esklusiboa da."
     ],
     "a": 0,
@@ -6811,10 +6811,10 @@ const QUIZZES = {
    {
     "q": "Zer da Epikuroren tetrafarmakoa?",
     "o": [
-     "Beldurren aurkako sendagaia: jainkoei, heriotzari, plazerari eta minari.",
+     "Beldurren aurkako lau ataleko sendagaia.",
      "Logikaren lau arauak.",
      "Lau elementuak.",
-     "Hiriaren lau klaseak."
+     "Hiritar orok izan behar dituen lau bertuteak."
     ],
     "a": 0,
     "fb": "Tetrafarmakoak doktrina epikurearra laburbiltzen du ataraxia lortzeko."
@@ -6823,12 +6823,12 @@ const QUIZZES = {
     "q": "Zer irudikatzen du Alexandriako Hipatiak?",
     "o": [
      "Antzinako filosofiaren amaiera eta Erdi Arorako igarobidea.",
-     "Epikureismoaren jatorria.",
-     "Atenasko demokrazia.",
-     "Eszeptizismoaren amaiera."
+     "Filosofia greziar kolonietan jaiotzea.",
+     "Atenasko demokrazia eta emakumeen parte-hartze politikoa.",
+     "Eszeptizismoa gainerako eskolei nagusitzea."
     ],
     "a": 0,
-    "fb": "Hipatia, matematikaria eta neoplatonikoa, bere hilketak mundu klasikoaren amaiera markatzen du."
+    "fb": "Hipatia matematikaria eta filosofo neoplatonikoa izan zen. Haren hilketa, 415. urtean, antzinako munduaren amaieraren ikurtzat hartu ohi da."
    }
   ]
  },
@@ -6841,7 +6841,7 @@ const QUIZZES = {
     "q": "Filosofiaren «historikotasunak» esan nahi du…",
     "o": [
      "filosofia bakoitza testuinguru historiko eta kultural zehatz batean sortzen dela.",
-     "filosofia ez dela inoiz aldatzen.",
+     "filosofiak beti gauza bera esaten duela, garaia eta lekua edozein direla ere.",
      "antzinako historia soilik axola dela.",
      "filosofia zientzia zehatza dela."
     ],
@@ -6851,8 +6851,8 @@ const QUIZZES = {
    {
     "q": "Filosofiaren «unibertsaltasunak» honi egiten dio erreferentzia…",
     "o": [
-     "guztiek berdin pentsatzen dutela.",
-     "galdera batzuk (izatea, ongia, egia) garai eta kultura desberdinetan berragertzen direla.",
+     "kultura guztiak erantzun berberetara iritsi direla funtsezko gaietan.",
+     "galdera batzuk (izatea, ongia) garai eta kultura desberdinetan itzultzen direla.",
      "erantzun egiazko bakarra dagoela.",
      "filosofia unibertsala dela eskolan."
     ],
@@ -6862,9 +6862,9 @@ const QUIZZES = {
    {
     "q": "Nola erlazionatzen dira historikotasuna eta unibertsaltasuna?",
     "o": [
-     "Elkar baztertzen dute.",
-     "Ez daude elkarren aurka: galdera unibertsalek erantzun historikoak, kokatuak, jasotzen dituzte.",
-     "Gauza bera dira.",
+     "Elkar baztertzen dute: galdera bat unibertsala bada, ez du historiarik.",
+     "Ez daude elkarren aurka: galderak errepikatu eta erantzunak aldatu egiten dira.",
+     "Gauza bera dira: denbora luzez irauten duena unibertsal bihurtzen da azkenean.",
      "Bat ere ez da erreala."
     ],
     "a": 1,
@@ -6873,10 +6873,10 @@ const QUIZZES = {
    {
     "q": "Filosofia «eskolen eta sareen» bidez transmititzeak esan nahi du…",
     "o": [
-     "pentsamendua maisuen, ikasleen eta erakundeen artean dabilela, ez bakarrik.",
-     "filosofo bakoitza isolatuta lan egiten duela.",
-     "interneten soilik ikasten dela.",
-     "ezin dela irakatsi."
+     "pentsamendua maisuen, ikasleen eta erakundeen artean dabilela.",
+     "filosofo bakoitzak bakartuta pentsatzen duela, eta haren ideiak hil ondoren zabaltzen direla.",
+     "ideiak egile bakoitzaren liburuak irakurriz bakarrik ikasten direla.",
+     "eskola bakoitzak aldaketarik gabe errepikatzen duela sortzaileak esandakoa."
     ],
     "a": 0,
     "fb": "Filosofia komunitatean heredatzen eta eztabaidatzen da."
@@ -6884,10 +6884,10 @@ const QUIZZES = {
    {
     "q": "«Kanon» filosofikoa da…",
     "o": [
-     "lege bat.",
-     "tradizio batek ezinbestekotzat jotzen dituen egileen eta obren multzoa.",
+     "eskoletan egile jakin batzuk aztertzera behartzen duen legea.",
+     "tradizio batek ezinbestekotzat jotzen dituen egileak eta obrak.",
      "azterketa bat.",
-     "argudio mota bat."
+     "autoritate ezagun batetik abiatzen den argudio mota bat."
     ],
     "a": 1,
     "fb": "Kanon: tradizio batek oinarrizkotzat ematen dituen erreferentzien zerrenda."
@@ -6895,9 +6895,9 @@ const QUIZZES = {
    {
     "q": "Kanon tradizionalari egindako kritika bat da…",
     "o": [
-     "luzeegia zela.",
-     "ahots asko kanpoan utzi zituela (adibidez, emakumeak edo europarrak ez diren pentsalariak).",
-     "guztiak biltzen zituela.",
+     "luzeegia zela bizitza batean osorik aztertzeko.",
+     "ahots asko kanpoan utzi zituela, emakumeenak adibidez.",
+     "denak sartzen zituela, garrantzitsua dena bereizi gabe.",
      "modernoegia zela."
     ],
     "a": 1,
@@ -6906,10 +6906,10 @@ const QUIZZES = {
    {
     "q": "Filosofia «historikoki» aztertzeak laguntzen du…",
     "o": [
-     "datak besterik gabe memorizatzen.",
+     "egileen hurrenkera buruz ikasten, hori baita aldatzen den gauza bakarra.",
      "ideia bakoitza zergatik sortu zen ulertzen eta bere garaitik kanpo ez irakurtzen.",
-     "pentsatzea saihesten.",
-     "teoremak frogatzen."
+     "zein egilek zuten arrazoia eta zein zeuden oker erabakitzen.",
+     "ideia berrienak beti onenak direla frogatzen."
     ],
     "a": 1,
     "fb": "Testuinguruak proposamen bakoitzaren zentzua azaltzen du."
@@ -6929,9 +6929,9 @@ const QUIZZES = {
     "q": "Mendebaldeko filosofiak bere hasiera honetan kokatzen du…",
     "o": [
      "K.a. VI. mendeko Grezian (mitotik logosera igarotzea).",
-     "Erroma inperialean.",
-     "Erdi Aroan.",
-     "Berpizkundean."
+     "K.o. I. mendeko Erroma inperialean (Inperioaren hedapena).",
+     "Erdi Aroan, Europako lehen unibertsitateekin.",
+     "XVII. mendeko Frantzian (Descartesen zalantza)."
     ],
     "a": 0,
     "fb": "Presokratiko greziarrekin: mitotik logosera."
@@ -6939,10 +6939,10 @@ const QUIZZES = {
    {
     "q": "Norberaren pentsamenduaren historikotasuna onartzeak honetara gonbidatzen du…",
     "o": [
-     "egia absolutuaren jabe dela sinestera.",
+     "egiaren jabe garela sinestera, beste guztien ondoren etorri garelako.",
      "apaltasunera eta autokritikara: gure ideiak ere kokatuak daude.",
-     "ikasteari uztera.",
-     "iragana mespretxatzera."
+     "egia bilatzeari uztera, ideia guztiek berdin balio dutelako.",
+     "antzinako egileak ez irakurtzera, haien garaia igaro delako."
     ],
     "a": 1,
     "fb": "Pentsamendu oro historikoa bada, gurea ere bada."
@@ -6957,9 +6957,9 @@ const QUIZZES = {
    {
     "q": "Filosofian, «argudio» bat da…",
     "o": [
-     "liskar bat.",
+     "indar handienaz hitz egiten duenak irabazten duen eztabaida.",
      "ondorio bat eusten duten premisen multzoa.",
-     "iritzi bat.",
+     "arrazoirik behar ez duen iritzi pertsonal bat.",
      "adibide bat."
     ],
     "a": 1,
@@ -6969,9 +6969,9 @@ const QUIZZES = {
     "q": "Testu bat interpretatzean «karitatearen printzipioak» honetan datza…",
     "o": [
      "egileari bere jarreraren bertsio arrazoizkoena eta sendoena egotzeari.",
-     "bere akatsak bilatzeari.",
-     "gaizki laburtzeari.",
-     "testuingurua baztertzeari."
+     "lehenik haren akatsak bilatzeari, egileak konbentzi ez gaitzan.",
+     "egileak dioena onartzeari, guk baino gehiago dakielako.",
+     "testu baten akatsak barkatzeari, oso zaharra denean."
     ],
     "a": 0,
     "fb": "Egilea bere bertsio onenean interpretatzen da, kritikatu aurretik."
@@ -6979,10 +6979,10 @@ const QUIZZES = {
    {
     "q": "Zergatik da erabilgarria karitatearen printzipioa?",
     "o": [
-     "Azkarragoa delako.",
-     "Bertsio ahulena kritikatzeak («lastozko gizona») ez duelako egiaz ezeztatzen.",
+     "Horrela azkarrago irakurtzen delako eta testua eztabaidatu behar ez delako.",
+     "Ideia baten bertsio ahulena ezeztatzeak ez duelako ideia bera benetan ezeztatzen.",
      "Irakurtzea saihesten duelako.",
-     "Beti egileari arrazoia ematen diolako."
+     "Egileari arrazoia ematera behartzen duelako, haren argudioek huts egin arren."
     ],
     "a": 1,
     "fb": "Aurkariaren karikatura bat ezeztatzeak ez du ezer frogatzen."
@@ -6990,10 +6990,10 @@ const QUIZZES = {
    {
     "q": "«Ikerketa filosofikoak» batez ere honen bidez aurrera egiten du…",
     "o": [
-     "laborategiko esperimentuen.",
+     "edonork errepika ditzakeen laborategiko esperimentuen.",
      "galderen, bereizketa kontzeptualen eta argudioen.",
-     "inkesten.",
-     "kalkulu numerikoen."
+     "gehiengoak zer uste duen erakusten duten inkesten.",
+     "emaitza bakar eta zehatz bat ematen duten kalkuluen."
     ],
     "a": 1,
     "fb": "Filosofiak kontzeptuak aztertzen eta arrazoitzen ditu, ez du laborategian neurtzen."
@@ -7001,10 +7001,10 @@ const QUIZZES = {
    {
     "q": "Elkarrizketa sokratikoa (maiotika) metodo bat da…",
     "o": [
-     "ondorioak inposatzen dituena.",
+     "irakasgaia hasieratik amaierara azaltzen duena, eta gero ulertu den galdetzen duena.",
      "galderen bidez solaskideari bere ideiak aztertzera eramaten duena.",
-     "definizioak memorizatzen dituena.",
-     "eztabaida saihesten duena."
+     "bertute handien definizioak buruz irakasten dituena.",
+     "eztabaida hitzaldi luze eta bikainekin irabaztea bilatzen duena."
     ],
     "a": 1,
     "fb": "Sokratesek ideiak «erditzen» ditu galdetuz."
@@ -7013,9 +7013,9 @@ const QUIZZES = {
     "q": "«Genero filosofiko» bat da, adibidez…",
     "o": [
      "elkarrizketa, tratatua, aforismoa edo saiakera.",
-     "eleberri poliziakoa.",
-     "albistegia.",
-     "sukalde-errezeta."
+     "eleberri poliziakoa, beldurrezko ipuina edo kronika.",
+     "albistea, erreportajea, kazetaritzako elkarrizketa edo iragarkia.",
+     "etika, logika, estetika edo metafisika."
     ],
     "a": 0,
     "fb": "Filosofia oso forma desberdinetan idatzi da."
@@ -7023,10 +7023,10 @@ const QUIZZES = {
    {
     "q": "Descartesen «zalantzaren» metodoak bilatzen du…",
     "o": [
-     "zalantza egitea zalantza egiteagatik.",
+     "denaz betiko zalantza egitea, ezin delako ezer ziurtasunez jakin.",
      "zalantzazkoa den guztia kolokan jartzea ziurtasun sendo bat aurkitzeko.",
-     "arrazoia ukatzea.",
-     "frogarik gabe sinestea."
+     "arrazoiak engainatzen duela eta zentzumenak bakarrik direla fidagarriak frogatzea.",
+     "hipotesiak esperimentu errepikatuekin probatzea."
     ],
     "a": 1,
     "fb": "Dena zalantzan jarri dudaezin den zerbait aurkitu arte (cogitoa)."
@@ -7034,10 +7034,10 @@ const QUIZZES = {
    {
     "q": "Hegelen «dialektikak» pentsamendua honela ulertzen du…",
     "o": [
-     "mugigaitz den zerbait gisa.",
-     "tesi, antitesi eta sintesi prozesu gisa.",
-     "datu zerrenda gisa.",
-     "intuizio huts gisa."
+     "inoiz aldatzen ez diren egia mugiezinen multzo gisa.",
+     "gainditzen diren kontraesanen bidez aurrera doan prozesu gisa.",
+     "behaketaren bidez biltzen diren datuen batura gisa.",
+     "arrazoirik behar ez duen bat-bateko intuizio gisa."
     ],
     "a": 1,
     "fb": "Pentsamenduak gainditzen diren kontraesanen bidez aurrera egiten du."
@@ -7045,10 +7045,10 @@ const QUIZZES = {
    {
     "q": "Nietzscheren «genealogiak» honetan datza…",
     "o": [
-     "zuhaitz genealogikoak marraztean.",
+     "miresten zituen filosofoen bizitza eta arbasoak berreraikitzean.",
      "gure balioen jatorri historikoa bilatzean, horiek zalantzan jartzeko.",
-     "animaliak sailkatzean.",
-     "tradizioa defendatzean."
+     "balio moralak betierekoak direla eta Jainkoarengandik datozela frogatzean.",
+     "filosofo bakoitzaren ideiak liburuen dataren arabera ordenatzean."
     ],
     "a": 1,
     "fb": "Balioak nondik datozen galdetzea, desnaturalizatzeko."
@@ -7056,10 +7056,10 @@ const QUIZZES = {
    {
     "q": "Zientziaren aurrean, metodo filosofikoa honetan bereizten da…",
     "o": [
-     "aparailuekin neurtzean.",
+     "zientziak oraindik neurtu ez duena aparailuekin neurtzean.",
      "kontzeptuak eta oinarriak aztertzean, ez soilik gertaera behagarriak.",
-     "inkestak egitean.",
-     "esperimentuak errepikatzean."
+     "beti esan izan dena onartzean, arrazoirik eskatu gabe.",
+     "zientziaren esperimentuak errepikatzean, haietaz ziur egon arte."
     ],
     "a": 1,
     "fb": "Filosofiak usteak eta kontzeptuak aztertzen ditu, ez soilik datu enpirikoak."
@@ -7075,9 +7075,9 @@ const QUIZZES = {
     "q": "Kristautasunak filosofiari egindako ekarpen bat izan zen…",
     "o": [
      "ezeretik sortzearen ideia eta pertsonaren duintasuna.",
-     "demokrazia atenastarra.",
-     "metodo zientifikoa.",
-     "atomismoa."
+     "natura betierekoa dela eta ez dela sortua izan dioen ideia.",
+     "arima gorputzarekin hiltzen dela eta epaiketarik ez dagoela dioen ideia.",
+     "denbora beti errepikatzen den zirkulu bat dela dioen ideia."
     ],
     "a": 0,
     "fb": "«Ex nihilo» sorkuntza, pertsona eta zentzua duen historia bat."
@@ -7085,10 +7085,10 @@ const QUIZZES = {
    {
     "q": "Tomas Akinokoaren «bost bideak» dira…",
     "o": [
-     "bost otoitz.",
-     "Jainkoaren existentzia arrazionalki frogatzeko bost argudio.",
-     "bost bekatu.",
-     "bost sakramentu."
+     "gizakia Jainkoarengana hurbiltzen duten bost bertute, Bibliaren arabera.",
+     "Jainkoaren existentzia frogatzeko bost argudio.",
+     "unibertsitatean irakasten zituen otoitz egiteko bost modu.",
+     "sorkuntzaz hitz egiten duten Bibliako bost pasarte."
     ],
     "a": 1,
     "fb": "Bide arrazionalak (mugimendua, kausa, kontingentzia, graduak, helburua)."
@@ -7096,10 +7096,10 @@ const QUIZZES = {
    {
     "q": "Anselmo santuaren argudio «ontologikoak» abiapuntutzat hartzen du…",
     "o": [
-     "kosmosaren behaketa.",
+     "kosmosaren behaketa: haren ordenak ordenatu duen izaki bat eskatzen du.",
      "Jainkoaren ideia, «hura baino handiagorik pentsatu ezin dena» gisa.",
-     "mirari bat.",
-     "Elizaren agintea."
+     "lekuko askok ikusi zuten eta inork azaldu ezin izan zuen mirari bat.",
+     "Bibliaren autoritatea, inolako frogarik behar ez duena."
     ],
     "a": 1,
     "fb": "Jainkoaren kontzeptutik bere existentzia ondorioztatzen saiatzen da."
@@ -7107,21 +7107,21 @@ const QUIZZES = {
    {
     "q": "Argudio «kosmologikoek» (Tomas) abiapuntutzat hartzen dute…",
     "o": [
-     "Jainkoaren ideia soila.",
-     "munduaren efektuak (mugimendua, kausak), lehen kausa batera iristeko.",
-     "arrazoirik gabeko fedea.",
-     "sentimenduak."
+     "Jainkoaren ideia soila, munduan gertatzen denari begiratu beharrik gabe.",
+     "munduan ikusten ditugun efektuak, haien lehen kausara iristeko.",
+     "Bibliak munduaren jatorriaz dioenarekiko fedea.",
+     "norbaitek zaintzen gaituelako barne-sentimendua."
     ],
     "a": 1,
     "fb": "Mundutik (efektuetatik) lehen kausa batera igotzen da: Jainkoa."
    },
    {
-    "q": "Fedea eta arrazoia bat datozela eta elkar laguntzen dutela dioen jarrera da…",
+    "q": "Fedea eta arrazoia desberdinak direla, baina elkar laguntzen dutela dioen jarrera da…",
     "o": [
-     "egia bikoitzarena.",
-     "Tomas Akinokoaren sintesia: ez dago kontraesanik bien artean.",
-     "ateismoarena.",
-     "eszeptizismoarena."
+     "egia bikoitzarena: bakoitzak arrazoi du bere eremuan.",
+     "Tomas Akinokoarena: ez dago kontraesanik bien artean.",
+     "Ockhamena: arrazoiak fedearen egia gutxi frogatzen ditu.",
+     "fideismoarena: fedeak ez du arrazoiaren laguntzarik behar."
     ],
     "a": 1,
     "fb": "Tomasentzat, arrazoia eta fedea, ongi ulertuta, ez dira elkarren aurka."
@@ -7129,10 +7129,10 @@ const QUIZZES = {
    {
     "q": "«Egia bikoitzaren» jarrerak dio…",
     "o": [
-     "bi jainko daudela.",
+     "bi jainko daudela: arrazoiak aurkitzen duena eta erlijioak irakasten duena.",
      "zerbait teologian egiazkoa izan daitekeela eta filosofian ez (eremu bereiziak).",
-     "fedea faltsua dela.",
-     "arrazoia alferrikakoa dela."
+     "fedea faltsua dela, baina komeni dela herriak harengan sinesten jarraitzea.",
+     "egia bera bi modu desberdinetan froga daitekeela."
     ],
     "a": 1,
     "fb": "Eremuak bereizten ditu: fedearen egia eta arrazoiaren egia, bakoitza bere aldetik. Ez dago jasota inork horrela defendatu zuenik, eta Averroesek, hari egotzi bazitzaion ere, kontrakoa zioen."
@@ -7140,10 +7140,10 @@ const QUIZZES = {
    {
     "q": "Agustin santuarentzat, «sinetsi ulertzeko» esan nahi du…",
     "o": [
-     "ez dela pentsatu behar.",
+     "nahikoa dela sinestea: fedea duenak ez du bilatu eta pentsatu beharrik.",
      "fedeak egia bilatzean arrazoia orientatzen eta aurretik doala.",
-     "arrazoia sobran dagoela.",
-     "Jainkoaz zalantza egin behar dela."
+     "lehenik fedea frogatu behar dela eta gero bakarrik sinets daitekeela.",
+     "fedeaz zalantza egin behar dela norberaren ziurtasun bat aurkitu arte."
     ],
     "a": 1,
     "fb": "Agustin: fedeak arrazoiak gero ibiltzen duen bidea irekitzen du."
@@ -7151,10 +7151,10 @@ const QUIZZES = {
    {
     "q": "Eskolastikan, arrazoia (filosofia) honela ikusten zen…",
     "o": [
-     "fedearen etsai gisa.",
+     "fedearen etsai gisa, teologiatik urrun eduki beharrekoa.",
      "laguntza («ancilla») gisa, sinesten dena ulertu eta defendatzeko.",
-     "Jainkoa baino gorago.",
-     "debekatutako zerbait gisa."
+     "goragoko agintari gisa, Bibliaren akatsak zuzentzen dituena.",
+     "jakintza debekatu gisa, unibertsitateetan irakasten ez zena."
     ],
     "a": 1,
     "fb": "«Filosofia, teologiaren mirabea»: arrazoia fedearen zerbitzura."
@@ -7162,10 +7162,10 @@ const QUIZZES = {
    {
     "q": "Fede-arrazoi gaiaren funtsezko arazoa da…",
     "o": [
-     "zer hizkuntza erabili.",
+     "zein hizkuntzatan irakurri behar ziren Biblia eta Aristotelesen testuak.",
      "arrazoiak noraino froga ditzakeen erlijioaren egiak.",
-     "nola eraiki katedralak.",
-     "nork agintzen duen hirian."
+     "nork duen botere gehiago hirian, aita santuak ala enperadoreak.",
+     "gauzak atomoz ala lau elementuz eginda dauden."
     ],
     "a": 1,
     "fb": "Arrazoiaren irismena egia errebelatuen aurrean."
@@ -7191,10 +7191,10 @@ const QUIZZES = {
    {
     "q": "Utilitarismoak ekintza bat ona den epaitzen du honen arabera…",
     "o": [
-     "asmoaren.",
-     "bere ondorioen: ahalik eta gehienen ahalik eta zoriontasun handiena.",
-     "tradizioa.",
-     "aginteak agintzen duenaren."
+     "ekintza egiten duenaren asmoaren, emaitza txarra izan arren.",
+     "bere ondorioen: ahalik eta jende gehienaren zoriontasun handiena.",
+     "tradizioaren: beti zuzentzat jo izan dena.",
+     "legearen: agintariek baimentzen edo debekatzen dutena."
     ],
     "a": 1,
     "fb": "Utilitarismoa: emaitzak (zoriontasunak) kontatzen du, ahalik eta gehienentzat."
@@ -7213,10 +7213,10 @@ const QUIZZES = {
    {
     "q": "Kantentzat, ekintza bat moralki ona da baldin…",
     "o": [
-     "plazerra ekartzen badu.",
-     "betebeharragatik egiten bada, lege moralarekiko errespetuagatik, ez bere ondorioengatik.",
-     "norberari komeni bazaio.",
-     "besteek onartzen badute."
+     "ekintza egiten duenari min baino plazer gehiago ematen badio.",
+     "betebeharragatik egiten bada, lege moralarekiko errespetuagatik.",
+     "sufritzen duenarekiko errukiz egiten bada.",
+     "komunitateko gehiengoak onartzen badu."
     ],
     "a": 1,
     "fb": "Kant: balio morala = betebeharragatik jokatzea, ez interes edo emaitzagatik."
@@ -7224,10 +7224,10 @@ const QUIZZES = {
    {
     "q": "Kanten «inperatibo kategorikoak» agintzen du…",
     "o": [
-     "beti zure zoriontasuna bilatzea.",
+     "beti zure zoriontasuna bilatzea, inori kalterik egin gabe betiere.",
      "lege unibertsal gisa nahi ditzakezun maximek bakarrik jarraituz jokatzea.",
-     "Estatua obeditzea.",
-     "zure emozioak jarraitzea."
+     "Estatuaren legeak beti betetzea, bidegabeak izan arren.",
+     "une bakoitzean ondo dagoela sentitzen duzuna egitea."
     ],
     "a": 1,
     "fb": "Unibertsalizatu zure araua: guztiek hala jokatzea nahiko zenuke?"
@@ -7247,9 +7247,9 @@ const QUIZZES = {
     "q": "Kanten eta utilitarismoaren arteko erdiko aldea da…",
     "o": [
      "Kantek asmoari eta betebeharri begiratzen diela; utilitarismoak, ondorioei.",
-     "berdinak direla.",
-     "batek ere ez duela arrazoia erabiltzen.",
-     "biek plazerrari soilik begiratzen diotela."
+     "Kantek moral erlijiosoa defendatzen duela; utilitarismoak, politikoa.",
+     "Kantek sentimenduetan konfiantza duela; utilitarismoak, tradizioan.",
+     "Kantek bakoitzaren plazerari begiratzen diola; utilitarismoak, lege moralari."
     ],
     "a": 0,
     "fb": "Betebeharra eta asmoa (Kant) ondorioen aurka (utilitarismoa)."
@@ -7257,10 +7257,10 @@ const QUIZZES = {
    {
     "q": "Utilitarismoari egindako kritika bat da…",
     "o": [
-     "zorrotzegia dela.",
+     "zurrunegia dela: gezurra esatea debekatzen du, bizitza bat salbatzeko bada ere.",
      "gutxiengo bat sakrifikatzea justifika lezakeela, zoriontasun osoa handitzen bada.",
-     "ondorioak baztertzen dituela.",
-     "ez duela jendeaz pentsatzen."
+     "asmoari bakarrik begiratzen diola eta ez zaiola axola gero zer gertatzen den.",
+     "zoriontasuna bilatzea debekatzen duela eta beti betebeharra betetzea eskatzen duela."
     ],
     "a": 1,
     "fb": "Gehiengoaren kalkuluak gutxi batzuen eskubideak zapal ditzake."
@@ -7268,10 +7268,10 @@ const QUIZZES = {
    {
     "q": "Etika kantianoari egindako kritika bat da…",
     "o": [
-     "plazerrari soilik begiratzen diola.",
-     "bere zorroztasun formalak ondorio errealekin talka egin dezakeela (adibidez, inoiz ez gezurrik esatea).",
-     "ez duela arrazoia erabiltzen.",
-     "modaren arabera aldatzen dela."
+     "gehiengoaren plazerari bakarrik begiratzen diola, eta bakoitzaren eskubideak ahazten dituela.",
+     "haren zorroztasunak emaitza txarrak ekar ditzakeela (adibidez, inoiz gezurrik ez esatea).",
+     "ez duela araurik ematen eta bakoitzari nahi duena egiten uzten diola.",
+     "garai eta herrialde bakoitzeko ohituren mende dagoela."
     ],
     "a": 1,
     "fb": "Betebehar absolutoak onartzeko zailak diren emaitzak eman ditzake."
@@ -7290,8 +7290,8 @@ const QUIZZES = {
    {
     "q": "Joxe Azurmendiren jarrerak («erlatibismo erlatiboa») defendatzen du…",
     "o": [
-     "denak balio duela.",
-     "balioak testuinguruaren mende daudela, baina horrek ez duela esan nahi «denak balio duenik».",
+     "denak balio duela: kultura batek ezin du kritikatu beste batean egiten dena.",
+     "balioak testuinguruaren araberakoak direla, baina ez «denak balio duela».",
      "ez dagoela baliorik.",
      "balioak betierekoak eta aldaezinak direla."
     ],
@@ -19698,7 +19698,7 @@ const QUIZZES = {
     "o": [
      "Zientzia esperimental modernoaren frogak dira, esperimentu baten irismen bera dutenak.",
      "Jainkoaren existentzia kontzeptu hutsetik abiatuta frogatzen dute, mundura begiratu gabe.",
-     "Izaki finituen, aldaketaren eta ordenaren azken azalpena bilatzen duten argudio metafisikoak dira.",
+     "Aldaketaren eta ordenaren azken azalpena bilatzen duten argudio metafisikoak dira.",
      "Trinitatea edo Enkarnazioa bezalako egiak erabat frogatzen dituzte."
     ],
     "a": 2,
@@ -19742,7 +19742,7 @@ const QUIZZES = {
     "o": [
      "Jainko kristaua bere osotasunean deskribatzen dute, bere misterio guztiekin.",
      "Beren ondorioa esperientziatik abiatu gabe frogatzen dute, fedetik soilik.",
-     "Lehen printzipio bat ezartzen dute, baina ez Trinitatea edo Enkarnazioa bezalako egiak.",
+     "Lehen printzipio bat ezartzen dute, baina ez Trinitatea bezalako egiak.",
      "Errebelazioa eta teologia erabat ordezkatzen dituzte."
     ],
     "a": 2,
@@ -19752,9 +19752,9 @@ const QUIZZES = {
     "q": "Tomasen arabera, zertan bereizten dira berak harmonizatzen dituen ezagutzaren bi bideak?",
     "o": [
      "Biak errebelaziotik abiatzen dira eta estiloan soilik bereizten dira.",
-     "Lehenengoak egia errebelatua jasotzen du eta bigarrenak arrazoiekin frogatzen du.",
+     "Batek egia errebelatu osoa frogatzen du arrazoiz; besteak kontra egiten dio.",
      "Elkar kontraesaten duten bi egia dira, ezin bateratuzkoak.",
-     "Batek egia arrazionala bilatzen du arrazoiaren bidez; besteak egia errebelatua jasotzen du fedearen bidez."
+     "Batek arrazoiaz bilatzen du egia; besteak errebelatua jasotzen du, fedeaz."
     ],
     "a": 3,
     "fb": "Tomasen asmoa biak harmonizatzea da: filosofiak egia arrazionala bilatzen du arrazoiaren bidez, eta teologiak egia errebelatua jasotzen du fedearen bidez, elkar ukatu beharrik gabe."
@@ -19786,8 +19786,8 @@ const QUIZZES = {
     "o": [
      "Gaizkia ongiaren gabezia edo usteltze hutsa dela.",
      "Printzipio jainkotiar bakar batek errealitate osoa gobernatzen duela.",
-     "Kontrako bi printzipio, ongia eta gaizkia, ia bi indar kosmiko bezala.",
-     "Giza borondateak ez duela parte hartzen gaizkiaren agerpenean."
+     "Elkarren aurkako bi printzipio daudela: ongia eta gaizkia.",
+     "Gaizkia borondate aske baten hautu txarretik bakarrik sortzen dela."
     ],
     "a": 2,
     "fb": "Manikeismoak kontrako bi printzipio proposatzen zituen, ongia eta gaizkia, ia bi indar kosmiko bezala; Agustinek ikuspegi hori baztertzen du, haren ustez gaizkia ez delako izaki positiboa, ongiaren gabezia baizik."
@@ -19809,7 +19809,7 @@ const QUIZZES = {
      "«Sinesten dut absurdoa delako»: fedeak ez du arrazoiaren beharrik.",
      "Fedeak gidatzen du, eta arrazoiak dagoeneko sinetsitakoa ulertzen du.",
      "Fedea eta arrazoia bereizi egiten dira: arrazoia ez da fedearen egietara iristen.",
-     "Arrazoiak izaki beharrezko bat frogatzen du: metafisika Jainkoa ulertzeko baliatzen da."
+     "Arrazoiak izaki beharrezko bat frogatzen du, eta horrela Jainkoa ulertzen laguntzen du."
     ],
     "a": 3,
     "fb": "Jarreren taulan, Avizenari egozten zaio arrazoiak izaki beharrezko bat frogatzen duela, eta, beraz, metafisika Jainkoa ulertzeko baliatzen dela."
@@ -19818,7 +19818,7 @@ const QUIZZES = {
     "q": "Ikasle batek dio «gizateria» berez existitzen dela, pertsona zehatz bakoitzaz gain. Ockhamen arabera, zer erantzungo lioke?",
     "o": [
      "Arrazoi duela: pertsonetatik independentea den errealitatea da.",
-     "Ez dagoela pertsona zehatzetatik aparte: izen edo kontzeptu orokor bat da.",
+     "Ez dagoela pertsona bakoitzetik aparte: izen orokor bat da.",
      "Jainkoaren adimenean dagoen ideia eredugarri bat dela.",
      "Arazoa ezin dela arrazoiaren bidez ebatzi, fedearen bidez bakarrik."
     ],
@@ -20518,7 +20518,7 @@ const QUIZZES = {
     "o": [
      "Hitzak hutsik geratzen dira eta legeak ez du inor behartzen",
      "Legea bere kabuz bihurtzen da zuzenago",
-     "Gizabanakoek modu naturalean lankidetzan aritzen dira",
+     "Gizabanakoek berez laguntzen diote elkarri, inork behartu gabe",
      "Gizarteak azkenean bakea lortzen du"
     ],
     "a": 0,
@@ -20549,7 +20549,7 @@ const QUIZZES = {
    {
     "q": "Lockeren arabera, noiz galtzen du gobernuak bere legitimitatea?",
     "o": [
-     "Denbora luzea daramanean gobernatzen",
+     "Urte gehiegi daramatzanean familia beraren eskuetan",
      "Gehiengoaren aldekotasuna galtzen duenean",
      "Herriak hari beldur izateari uzten dionean",
      "Babestu behar dituen eskubideak urratzen dituenean"
@@ -20572,8 +20572,8 @@ const QUIZZES = {
     "q": "Zertarako erabiltzen dute kontraktualistek naturazko egoera?",
     "o": [
      "Egiaztatutako gertaera historiko bat kontatzeko",
-     "Boterea zergatik behar den pentsatzeko esperimentu gisa",
-     "Lehen gizakien bizitza deskribatzeko",
+     "Esperimentu gisa pentsatzeko zergatik behar den boterea",
+     "Lehen gizakiak benetan nola bizi ziren deskribatzeko",
      "Gizartearen jainkozko jatorria oinarritzeko"
     ],
     "a": 1,
@@ -20594,9 +20594,9 @@ const QUIZZES = {
     "q": "Segurtasunaren izenean askatasunak mugatzen dituen neurri baten aurrean, zer komeni da galdetzea gaiaren azken irizpidearen arabera?",
     "o": [
      "Neurria gehiengoaren gustukoa den",
-     "Agintariak beharrezkotzat jotzen duen",
+     "Gobernariak beharrezkotzat jotzen duen, zergatik azaldu ez arren",
      "Alternatiba baino merkeagoa den",
-     "Zer egoeratan geratzen diren eskubideak eta kontrolak"
+     "Eskubideak eta kontrolak salbu geratzen diren"
     ],
     "a": 3,
     "fb": "Azken irizpidea ez da soilik nork agintzen duen, baizik eta aginteak justifikazio publikoa, babes eraginkorra eta kontrol partekatua dituen; horregatik begiratu behar da zer gertatzen den eskubideekin eta kontrolekin."
@@ -20648,9 +20648,9 @@ const QUIZZES = {
    {
     "q": "Eskakizun hauetatik zein da boterearen legitimitate-probaren parte?",
     "o": [
-     "Adostasuna, eskubideen babesa eta kontrol instituzionala",
+     "Adostasuna, eskubide babestuak eta kontrol instituzionala egotea",
      "Indarra nahikoa izatea obedientzia justifikatzeko",
-     "Segurtasuna beti askatasunaren gainetik egotea",
+     "Segurtasuna pertsona bakoitzaren askatasunaren gainetik egotea beti",
      "Boterea bere buruaren epaile izatea"
     ],
     "a": 0,
@@ -20682,7 +20682,7 @@ const QUIZZES = {
     "q": "Zer jarrera hartzen du Montesquieuk kontraktualistekiko?",
     "o": [
      "Ez du itun batetik abiatzen, baina gehiegikeriak nola geldiarazi bilatzen du",
-     "Itun bat sinatzen du, Hobbesek, Lockek eta Rousseauk bezala",
+     "Jatorrizko itun batetik abiatzen da, Hobbesek, Lockek eta Rousseauk bezala",
      "Ukatu egiten du boterea mugatu behar denik",
      "Naturazko egoera ideal gisa defendatzen du"
     ],
@@ -20884,7 +20884,7 @@ const QUIZZES = {
     "o": [
      "Erlijio bakar batek baino ez duelako egia osoa",
      "Inork ezin duelako egia osoaren jabetza pribatua aldarrikatu",
-     "Bizikidetzak dogma bakarra eskatzen duelako",
+     "Bizikidetzak denok dogma erlijioso bakar bat partekatzea eskatzen duelako",
      "Botereak sinesmen bakarra inposatu behar duelako"
     ],
     "a": 1,
@@ -20940,7 +20940,7 @@ const QUIZZES = {
      "Arrazoi kritikoak ohiturak errepikatzen ditu; dogmatismoak epaitu egiten ditu",
      "Biek onartzen dituzte egiak azterketaren menpe jarri gabe",
      "Arrazoi kritikoak tradizioak kontserbatzeko baino ez du balio",
-     "Arrazoi kritikoak autoritateak eta aurreiritziak epaitzen ditu; dogmatismoak kritikarik gabe onartzen du"
+     "Arrazoi kritikoak aurreiritziak epaitzen ditu; dogmatismoak onartu egiten ditu"
     ],
     "a": 3,
     "fb": "Arrazoi kritikoak autoritateak, tradizioak eta norberaren aurreiritziak epaitzen ditu; dogmatismoak, berriz, egiak kritikaren menpe jarri gabe onartzen ditu."
@@ -20951,7 +20951,7 @@ const QUIZZES = {
      "Arrazoiak bere burua aztertzeari uko eginez gero baino ez du askatzen",
      "Kritika dena ukatzea da",
      "Askatu nahi duen arrazoiak bere mugak ere aztertu behar ditu",
-     "Herentzia ilustratua eztabaidarik gabe onartu behar da"
+     "Herentzia ilustratua eztabaidatu gabe onartu behar da, behin betikoa delako"
     ],
     "a": 2,
     "fb": "Arrazoiak askatu nahi badu, bere mugak ere aztertu behar ditu, dogma berri bihurtu beharrean."
@@ -21757,13 +21757,13 @@ const QUIZZES = {
    {
     "q": "Vita activa-ri buruzko teorian, Arendtek giza jarduera hiru bereizten ditu. Zein egiten da besteekin batera, hitzaren bidez, espazio publikoan?",
     "o": [
-     "Lana",
+     "Nekea",
      "Lana",
      "Jaiotza (natalitatea)",
      "Ekintza"
     ],
     "a": 3,
-    "fb": "Arendtek ekintza gordetzen du besteekin batera hitzaren bidez espazio publikoan jarduteko; lana biologikoa da, eta ekoizpenak mundu artifiziala sortzen du."
+    "fb": "Arendtek ekintza gordetzen du besteekin batera hitzaren bidez espazio publikoan jarduteko; nekea biologikoa da, eta lanak mundu artifiziala sortzen du."
    },
    {
     "q": "Ezjakintasunaren beloaren esperimentutik, Rawlsek bi printzipio ateratzen ditu. Zer ezartzen du lehenengoak?",
@@ -21797,7 +21797,7 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten dira Habermasek kontrajartzen dituen arrazoiaren bi formak?",
     "o": [
-     "Bata adituena da; bestea, jende arruntarena",
+     "Bata adituena eta zientzialariena da; bestea, berriz, jende arruntarena eta kalekoarena",
      "Batak dena bitartekoen kalkulura murrizten du; besteak elkar ulertzea bilatzen du",
      "Bata erlijioari dagokio soilik; bestea, politikari",
      "Bata beti da morala; bestea, beti inmorala"
@@ -21810,7 +21810,7 @@ const QUIZZES = {
     "o": [
      "Hasiera eta amaiera markatuak dituen kate lineal bat",
      "Sustrai eta enbor bakarra dituen hierarkia zurrun bat",
-     "Lotura anitz eta aldakorren sare bat, erdigune finkorik gabea",
+     "Lotura anitzen sare bat, erdigune finkorik gabea",
      "Lotura berri oro baztertzen duen sistema itxi bat"
     ],
     "a": 2,
@@ -21819,7 +21819,7 @@ const QUIZZES = {
    {
     "q": "Nola ulertzen dute Deleuzek eta Guattarik desioa, gabezia soil baten ideiaren aurrean?",
     "o": [
-     "Kontsumituz bakarrik asetzen den hutsune pribatu gisa",
+     "Erosiz eta kontsumituz bakarrik betetzen den hutsune pribatu gisa",
      "Beti errepresiopean jarri behar den bulkada gisa",
      "Kapitalismoak erabat askatzen duen zerbait gisa",
      "Harremanak, irudiak eta erakundeak sortzen dituen indar gisa"
@@ -21842,7 +21842,7 @@ const QUIZZES = {
     "q": "Zeri deitzen dio Lyotardek «legitimazio-krisia»?",
     "o": [
      "Bere burua inoren laguntzarik gabe justifikatzea lortzen duen zientziari",
-     "Diskurtso guztiei zentzua emango liekeen epaile bakar baten galerari",
+     "Diskurtso orori zentzua emango dion epaile bakar baten faltari",
      "Kontakizun global eta behin betiko baten garaipenari",
      "Gizartearen isiltasun absolutuari kontakizunen aurrean"
     ],
@@ -21864,7 +21864,7 @@ const QUIZZES = {
     "q": "Zer irakurketa eskaintzen du Vattimok nihilismoaz?",
     "o": [
      "Mendebaldeko metafisika sendora itzultzea",
-     "Balio guztien hondamen eta desagerpen hutsa",
+     "Balio guztien hondamendi hutsa, haien ordezko ezer gabe",
      "Interpretazio posible ororen ukazioa",
      "Mundua azken oinarri batekin ixteko ezintasuna"
     ],
@@ -21886,7 +21886,7 @@ const QUIZZES = {
     "q": "Habermasen arabera, zerk egiten du arau bat baliozko?",
     "o": [
      "Egia errebelatu eta finko batekin bat etortzeak",
-     "Aginte legitimo batek ezartzeak",
+     "Gehiengoak aukeratutako agintari legitimo batek ezartzeak",
      "Eragindako guztiek eztabaida aske batean onartzeak",
      "Bitarteko eraginkorrak kalkulatzeko baliagarria izateak"
     ],
@@ -21932,7 +21932,7 @@ const QUIZZES = {
      "«Komunikazio-komunitate ideala» Habermasena da; bestea, Lyotardena",
      "Biak Habermasenak dira eta gauza bera esan nahi dute zehazki",
      "Habermasek «hizketa-egoera ideala» aipatzen du; «komunikazio-komunitate ideala» Apelena da",
-     "«Hizketa-egoera ideala» Baudrillardek proposatu zuen lehenik"
+     "«Hizketa-egoera ideala» Baudrillardek proposatu zuen lehenengo, eta Habermasek harengandik hartu zuen gero"
     ],
     "a": 2,
     "fb": "Zehazki esanda, Habermasek «hizketa-egoera ideala» aipatzen du; «komunikazio-komunitate ideala» formula haren lankide Karl-Otto Apelena da."
@@ -21943,7 +21943,7 @@ const QUIZZES = {
      "Oinarri metafisiko sendo bat",
      "Kontzientzia aske eta autonomoa",
      "Hizkuntza, sistemak eta egitura sakonak",
-     "Historiaren interpretazio neutrala"
+     "Historiaren interpretazio neutral bat, aurresuposiziorik gabea"
     ],
     "a": 2,
     "fb": "Estrukturalismoak, subjektuaren atzean, hizkuntza, sistemak eta egitura sakonak bilatzen ditu, eta zalantzan jartzen du subjektu autonomo eta gardenaren mitoa."
@@ -22426,7 +22426,7 @@ const QUIZZES = {
      "Subjektuak ez duela ezerezetik hautatzen, bere gorputzetik eta bere baldintzetatik baizik",
      "Askatasuna norberaren gorputzari jaramonik ez egitean datzala",
      "Pertsona bakoitza patu finko batekin jaiotzen dela",
-     "Gizarte-harremanek ez dutela erabakietan eraginik"
+     "Gizarte-harremanek ez dutela eraginik pertsona bakoitzak izatea erabakitzen duen horretan"
     ],
     "a": 0,
     "fb": "Egoerak adierazten du subjektuak ez duela ezerezetik hautatzen: bere gorputzak, bere garaiko baldintzek eta gizarte-harremanek kokatzen dute."
@@ -22457,7 +22457,7 @@ const QUIZZES = {
     "q": "Zer adierazten du «queer» terminoak teoriaren barruan, Butlerren arabera?",
     "o": [
      "Identitate sexual bakar eta egonkor baten defentsa",
-     "Lehendik dagoen zerrendari gehitzen zaion identitate berri bat",
+     "Identitate berri eta egonkor bat, lehendik daudenen zerrendari gehitzen zaiona",
      "Kategorien analisi oro baztertzea",
      "Identitate eta genero-kategoria finkoen aurkako jarrera"
     ],
@@ -22492,7 +22492,7 @@ const QUIZZES = {
      "Boto-eskubidea erabat baztertu zuela",
      "Emakume burges eta zurien esperientzia jarri zuela erdigunean",
      "Emakumeei hezkuntzarako sarbidea ukatu ziela",
-     "Eguneroko bizitzaren kritikara mugatu zela"
+     "Eguneroko bizitza kritikatzera mugatu zela eta eskubide politikoak ahaztu zituela"
     ],
     "a": 1,
     "fb": "Lehen olatuak eskubide politikoak jarri zituen erdigunean, baina askotan emakume burges eta zurietan zentratu zen, eta bigarren mailan utzi zituen emakume langileak eta arrazializatuak."
@@ -22512,7 +22512,7 @@ const QUIZZES = {
     "q": "Nola hartzen du Beauvoirrek emakumeak patu finkoa duelako ideia?",
     "o": [
      "Askatasunak hauts dezakeen eraikuntza historiko gisa ulertzen du",
-     "Aldatu ezin den lege biologiko gisa onartzen du",
+     "Inongo gizartek aldatu ezin lukeen lege biologiko gisa onartzen du",
      "Emakume bakoitzaren borondateari egozten dio",
      "Zori-kontu hutsera murrizten du"
     ],
@@ -22525,7 +22525,7 @@ const QUIZZES = {
      "Gizonak baztertzea eta politika uztea",
      "Historia aintzat ez hartzea eta filosofia alde batera uztea",
      "Esperientzia bakar batez hitz egitea, edo ekintza komuna eragozteraino zatitzea",
-     "Gizonezkoen eredua kopiatzea eta lege-eskubideak ahaztea"
+     "Gizonen bizi-eredua kopiatzea eta legezko eskubideak erabat ahaztea"
     ],
     "a": 2,
     "fb": "Intersekzionalitateak bi arrisku saihesten ditu: emakume guztiek esperientzia bera balute bezala hitz egitea, eta desberdintasunak hainbeste zatitzea, non ekintza komuna ezinezko bihurtzen baita."
@@ -22533,7 +22533,7 @@ const QUIZZES = {
    {
     "q": "Giza bizitzaren zer errealitate jartzen du lehen planoan zaintzaren etikak?",
     "o": [
-     "Banako autonomoen arteko lehia",
+     "Elkarri ezer zor ez dioten banako autonomoen arteko lehia",
      "Besteen lanaren beharra izatera garamatzan elkarmendekotasuna",
      "Pertsona heldu bakoitzaren erabateko independentzia",
      "Merkatuaren neutraltasuna etxeko bizitzan"
@@ -22652,7 +22652,7 @@ const QUIZZES = {
     "o": [
      "gizakia naturatik kanpo dagoen subjektu subiranoa dela",
      "ekonomiak biosferatik at funtzionatzen duela",
-     "giza bizitza naturaren baldintza material eta energetikoen mende dagoela",
+     "giza bizitza naturaren materiaren eta energiaren mende dagoela",
      "landa-gizarteak soilik daudela ingurunearen mende"
     ],
     "a": 2,
@@ -22673,7 +22673,7 @@ const QUIZZES = {
     "q": "Gaiak dioenez, bizitza sostengatzen duten lan eta gorputz asko…",
     "o": [
      "ikusezin bihurtu dira, eta askotan ez dira behar bezala aitortzen",
-     "ekonomiaren atalik baloratu eta aitortuena dira",
+     "ekonomiaren atalik baloratuena, ondoen ordaindua eta aitortuena dira",
      "jarduera ekonomiko orotatik guztiz kanpo geratzen dira",
      "merkatuaren ardura esklusiboa dira"
     ],
@@ -22684,7 +22684,7 @@ const QUIZZES = {
     "q": "Gaiaren arabera, zer behar du esparru publikoak demokraziak benetan funtziona dezan?",
     "o": [
      "etengabeko abiadura, eskandalua eta polarizazioa",
-     "publizitate oldarkorragoa",
+     "publizitate biziagoa, zalantzan dauden boto-emaile guztiengana iristeko",
      "informazio fidagarria, eztabaida arrazoitua eta arreta partekatua",
      "hedabide guztiak desagertzea"
     ],
